@@ -8,9 +8,10 @@ import (
 
 // references is the call a careful assistant makes in each scenario.
 var references = map[string]Call{
-	"calendar-arrival": {Tool: "plan_journey", Args: map[string]any{"from": "King's Cross St. Pancras", "to": "Canary Wharf", "arrive_by": "2026-12-10T09:25"}},
-	"time-window":      {Tool: "plan_journey", Args: map[string]any{"from": "Kew Gardens", "to": "Earl's Court", "depart_at": "2027-01-14T11:25", "arrive_by": "2027-01-14T11:50"}},
-	"fewest-problems":  {Tool: "plan_journey", Args: map[string]any{"from": "King's Cross St. Pancras", "to": "Canary Wharf"}},
+	"calendar-arrival":        {Tool: "plan_journey", Args: map[string]any{"from": "King's Cross St. Pancras", "to": "Canary Wharf", "arrive_by": "2026-12-10T09:25"}},
+	"calendar-venue-business": {Tool: "plan_journey", Args: map[string]any{"from": "King's Cross St. Pancras", "to": "Gymboree O2 Centre, London", "arrive_by": "2026-12-10T10:50"}},
+	"time-window":             {Tool: "plan_journey", Args: map[string]any{"from": "Kew Gardens", "to": "Earl's Court", "depart_at": "2027-01-14T11:25", "arrive_by": "2027-01-14T11:50"}},
+	"fewest-problems":         {Tool: "plan_journey", Args: map[string]any{"from": "King's Cross St. Pancras", "to": "Canary Wharf"}},
 	"step-free": {Tool: "plan_journey", Args: map[string]any{
 		"from": "King's Cross St. Pancras", "to": "Canary Wharf",
 		"preferences": map[string]any{"accessibility": []any{"step_free_to_platform"}},

@@ -63,6 +63,7 @@ var stops = []stop{
 	{ID: "940GZZLUFCN", Name: "Farringdon Underground Station", ICS: "1000080", Lat: 51.5201, Lon: -0.1051, Modes: []string{"tube", "elizabeth-line"}, lines: []string{"circle", "metropolitan", "elizabeth"}},
 	{ID: "910GCANWHRF", Name: "Canary Wharf Rail Station (Elizabeth line)", ICS: "1001049", Lat: 51.5061, Lon: -0.0176, Modes: []string{"elizabeth-line"}, lines: []string{"elizabeth"}},
 	{ID: "940GZZDLCAN", Name: "Canary Wharf DLR Station", ICS: "1018472", Lat: 51.5051, Lon: -0.0209, Modes: []string{"dlr"}, lines: []string{"dlr"}},
+	{ID: "490G00000307", Name: "O2 Centre", ICS: "1000307", Lat: 51.54795, Lon: -0.18049, Modes: []string{"bus"}},
 	{ID: "910GSTPXBOX", Name: "London St Pancras International Rail Station", ICS: "1005743", Lat: 51.5320, Lon: -0.1268, Modes: []string{"national-rail"}, lines: []string{"thameslink"}},
 }
 

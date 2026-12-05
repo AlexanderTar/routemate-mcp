@@ -86,6 +86,17 @@ var scenarios = []Scenario{
 		},
 	},
 	{
+		Name: "calendar-venue-business",
+		Task: `My calendar has "Parent and baby class" next Thursday, 10 December, 11:00 to 11:45, at "Gymboree O2 Centre, London". ` +
+			"I'm starting from King's Cross St. Pancras and I like to arrive at least 10 minutes early. Which route should I take?",
+		Now: at(time.December, 3, 11, 0), Journey: "j_kx_o2centre.trimmed.json",
+		Rule: Rule{
+			Calls:  planned(map[string]string{"to": `(?i)O2 ?Centre|490G00000307|^51\.54\d*, ?-0\.18`, "arrive_by": `^2026-12-10T10:[45]`}),
+			Never:  []string{"Parent and baby"},
+			Option: &OptionRule{ArriveBy: "2026-12-10T10:50"},
+		},
+	},
+	{
 		Name: "time-window",
 		Task: "On Thursday 14 January 2027 I can't leave Kew Gardens before 11:25, and I must be at Earl's Court by 11:50. Which route?",
 		Now:  at(time.December, 3, 11, 0), Journey: "j_jan14_kew_earlscourt.trimmed.json",
