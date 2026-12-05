@@ -1,0 +1,13 @@
+Sign in to {{.Name}}
+
+Open this link to sign in. It works once and expires in {{.Expiry}}.
+
+{{.Link}}
+
+If the button does not work, copy and paste the link into your browser. If you did not ask for this, ignore this email.
+
+{{.Name}}
+{{.BaseURL}}
+Powered by TfL Open Data.
+{{.Name}} is not affiliated with or endorsed by Transport for London.
+{{.CompanyLine}}

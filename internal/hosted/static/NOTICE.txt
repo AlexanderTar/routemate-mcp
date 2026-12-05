@@ -1,0 +1,10 @@
+fonts/bricolage-grotesque.woff2: Bricolage Grotesque, SIL Open Font License 1.1
+(fonts/OFL-BricolageGrotesque.txt). Subset from github.com/google/fonts
+ofl/bricolagegrotesque, width axis fixed at 100, weights 600 to 700.
+
+fonts/atkinson-hyperlegible-next.woff2: Atkinson Hyperlegible Next, SIL Open
+Font License 1.1 (fonts/OFL-AtkinsonHyperlegibleNext.txt). Subset from
+github.com/google/fonts ofl/atkinsonhyperlegiblenext, weights 400 to 700.
+
+img/apple-logo-*.svg: Apple's logo artwork for Sign in with Apple buttons, used
+under Apple's Human Interface Guidelines. Not covered by this project's licence.

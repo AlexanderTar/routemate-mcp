@@ -1,0 +1,23 @@
+# Changelog
+
+All notable changes to this project are documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [Unreleased]
+
+## [0.1.0] - 2026-12-04
+
+First release.
+
+### Added
+
+- Six read-only tools: `plan_journey`, `check_route`, `find_places`, `get_departures`, `get_line_status`, and `get_station_access`.
+- Journey options for now or a later date, with the known issues on every leg: delays and closures, planned works, bus diversions, lift faults and step-free access, road works, and crowding.
+- Local use on your own TfL key: `routemate serve --stdio`, and `routemate serve --http` for streamable HTTP on loopback.
+- Hosted server (`routemate serve --hosted`) with OAuth, sign-in with Apple, Google, or an email link, API keys, paid plans through Stripe, account deletion, daily database snapshots, and operator commands (`routemate admin`). The public instance is at `https://routemate.city/mcp`.
+- A `Dockerfile` for self-hosting, and a guide for Railway.
+
+### Security
+
+- The TfL key is sent only as a request header, and keys, tokens, places, and coordinates are removed from logs.

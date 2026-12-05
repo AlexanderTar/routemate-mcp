@@ -1,0 +1,48 @@
+{{define "main"}}{{$site := .Site}}{{with .Body}}<div class="page-title card-head">
+<div><h1 class="h1">Your account</h1><p class="muted">Signed in as <strong>{{.Email}}</strong></p></div>
+<form method="post" action="/account/signout"><input type="hidden" name="csrf_token" value="{{.CSRF}}"><button class="btn btn--secondary" type="submit">Sign out</button></form>
+</div>
+{{with .Revoked}}<div class="alert alert--success" role="status">{{icon "check"}}<div><strong>{{.}} is disconnected.</strong><span>It can't use the journey tools any more. To reconnect it, add the connector again from {{.}}.</span></div></div>
+{{end}}{{with .Plan}}{{if eq .State "past_due"}}<div class="alert alert--warning" role="alert">{{icon "alert"}}<div><strong>Your last payment didn't go through.</strong><span>The journey tools keep working while Stripe retries. Update your card to keep your plan.</span></div></div>
+{{end}}<section class="card" aria-labelledby="plan-h">
+<div class="card-head"><h2 class="h3" id="plan-h">Plan</h2>
+{{- if eq .State "new"}}<span class="status">No plan</span>
+{{- else if eq .State "active"}}<span class="status status--active">{{icon "check"}}Active</span>
+{{- else if eq .State "past_due"}}<span class="status status--warning">{{icon "alert"}}Payment problem</span>
+{{- else if eq .State "cancelling"}}<span class="status">{{icon "clock"}}Ends {{.Date}}</span>
+{{- else}}<span class="status status--brand">{{icon "gift"}}Complimentary</span>{{end}}</div>
+{{if eq .State "new"}}<p>The journey tools work once you subscribe. Signing in and connecting apps are free.</p>
+<form method="post" action="/billing/checkout">
+<input type="hidden" name="csrf_token" value="{{$.Body.CSRF}}">
+<fieldset class="plan-picker"><legend>Choose how to pay</legend>{{template "plan-picker" (picker $site $.Body.Selected)}}</fieldset>
+<div class="btn-row"><button class="btn btn--primary" type="submit">Continue to payment {{icon "arrow"}}</button></div>
+<p class="hint">You pay on Stripe's secure page. Cancel any time.</p>
+</form>
+{{else if eq .State "complimentary"}}<dl class="facts"><dt>Plan</dt><dd>Complimentary, no charge</dd><dt>Until</dt><dd>No end date</dd></dl>
+<p class="hint">Your plan was given to you, so there is nothing to pay or manage.</p>
+{{else}}<dl class="facts"><dt>Plan</dt><dd>{{.Label}}</dd>{{if .Date}}<dt>{{.DateLabel}}</dt><dd>{{.Date}}{{if eq .State "past_due"}}, retrying{{end}}</dd>{{end}}</dl>
+<div class="btn-row"><form method="post" action="/billing/portal"><input type="hidden" name="csrf_token" value="{{$.Body.CSRF}}"><button class="btn {{if eq .State "past_due"}}btn--primary{{else}}btn--secondary{{end}}" type="submit">{{if eq .State "past_due"}}Update payment{{else}}Manage billing{{end}} {{icon "external"}}</button></form></div>
+<p class="hint">{{if eq .State "past_due"}}Opens Stripe's billing page, where you can change your card, see invoices, or cancel.{{else if eq .State "cancelling"}}You cancelled. The journey tools work until the date above. To keep your plan, renew it in Manage billing.{{else}}Opens Stripe's billing page, where you can switch plan, change your card, see invoices, or cancel.{{end}}</p>
+{{end}}</section>
+{{end}}<section class="card" aria-labelledby="apps-h">
+<h2 class="h3" id="apps-h">Connected apps</h2>
+<p class="muted small" style="margin-top:var(--space-2)">Assistants you've allowed to use the journey tools. Revoking cuts one off at once.</p>
+{{if .Apps}}<ul class="rows">{{range .Apps}}<li class="row"><span class="tile" aria-hidden="true">{{.Initial}}</span><div><span class="row-title">{{.Name}}</span><span class="row-meta">{{.Meta}}</span></div><form method="post" action="/apps/revoke"><input type="hidden" name="csrf_token" value="{{$.Body.CSRF}}"><input type="hidden" name="client_id" value="{{.ID}}"><button class="btn btn--secondary btn--sm" type="submit" aria-label="Revoke {{.Name}}">Revoke</button></form></li>{{end}}</ul>
+{{else}}<div class="empty">{{icon "plug"}}<p>No apps connected yet. Add {{$site.Name}} as a custom connector in your assistant to connect one. <a href="/#connect">How to connect</a></p></div>
+{{end}}</section>
+<section class="card" aria-labelledby="keys-h">
+<h2 class="h3" id="keys-h">Personal API keys</h2>
+<p class="muted small" style="margin-top:var(--space-2)">For MCP clients that can't sign in. Send a key as <code class="mono">Authorization: Bearer</code>. We show each key once.</p>
+{{if .Keys}}<ul class="rows">{{range .Keys}}<li class="row"><span class="tile" aria-hidden="true">{{icon "key"}}</span><div><span class="row-title">{{.Name}}</span><span class="row-meta">{{.Meta}}</span></div><form method="post" action="/account/keys/revoke"><input type="hidden" name="csrf_token" value="{{$.Body.CSRF}}"><input type="hidden" name="key_id" value="{{.ID}}"><button class="btn btn--secondary btn--sm" type="submit" aria-label="Revoke {{.Name}}">Revoke</button></form></li>{{end}}</ul>
+{{else}}<div class="empty">{{icon "key"}}<p>No API keys. Most assistants sign in on their own and don't need one.</p></div>
+{{end}}<form method="post" action="/account/keys" class="inline-form" autocomplete="off">
+<input type="hidden" name="csrf_token" value="{{.CSRF}}">
+<div class="field"><label for="key-name">New key name</label><input class="input" id="key-name" name="name" type="text" required maxlength="64" placeholder="For example, Home Assistant"{{with .KeyName}} value="{{.}}"{{end}}{{if .KeyError}} aria-invalid="true" aria-describedby="key-error"{{end}}>{{with .KeyError}}<p class="field-error" id="key-error">{{icon "alert"}}{{.}}</p>{{end}}</div>
+<button class="btn btn--primary" type="submit">Create key</button>
+</form>
+</section>
+<section class="card" aria-labelledby="del-h">
+<h2 class="h3" id="del-h">Delete account</h2>
+<p class="muted small" style="margin-top:var(--space-2)">Disconnects every app, revokes your API keys, ends any subscription, and deletes your account.</p>
+<div class="btn-row" style="margin-top:var(--space-4)"><a class="btn btn--danger-outline" href="/account/delete">{{icon "trash"}}Delete account</a></div>
+</section>{{end}}{{end}}

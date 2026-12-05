@@ -1,0 +1,520 @@
+{
+ "journeys": [
+  {
+   "startDateTime": "2026-12-04T23:55:00",
+   "duration": 16,
+   "arrivalDateTime": "2026-12-05T00:11:00",
+   "alternativeRoute": false,
+   "legs": [
+    {
+     "duration": 16,
+     "instruction": {
+      "summary": "Windrush line to Canada Water Rail Station",
+      "detailed": "Windrush line towards New Cross Gate",
+      "steps": []
+     },
+     "obstacles": [],
+     "departureTime": "2026-12-04T23:55:00",
+     "arrivalTime": "2026-12-05T00:11:00",
+     "departurePoint": {
+      "naptanId": "910GDALS",
+      "platformName": "",
+      "icsCode": "1001568",
+      "individualStopId": "9100DALS0",
+      "commonName": "Dalston Junction Rail Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.546087448573,
+      "lon": -0.075167534309
+     },
+     "arrivalPoint": {
+      "naptanId": "910GCNDAW",
+      "platformName": "",
+      "icsCode": "1000037",
+      "individualStopId": "9100CNDAW2",
+      "commonName": "Canada Water Rail Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.498018938239,
+      "lon": -0.049934643235000006
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "910GHAGGERS",
+        "name": "Haggerston Rail Station",
+        "uri": "/StopPoint/910GHAGGERS",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "910GHOXTON",
+        "name": "Hoxton Rail Station",
+        "uri": "/StopPoint/910GHOXTON",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "910GSHRDHST",
+        "name": "Shoreditch High Street Rail Station",
+        "uri": "/StopPoint/910GSHRDHST",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "910GWCHAPEL",
+        "name": "Whitechapel Rail Station",
+        "uri": "/StopPoint/910GWCHAPEL",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "910GSHADWEL",
+        "name": "Shadwell Rail Station",
+        "uri": "/StopPoint/910GSHADWEL",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "910GWAPPING",
+        "name": "Wapping Rail Station",
+        "uri": "/StopPoint/910GWAPPING",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "910GRTHERHI",
+        "name": "Rotherhithe Rail Station",
+        "uri": "/StopPoint/910GRTHERHI",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "910GCNDAW",
+        "name": "Canada Water Rail Station",
+        "uri": "/StopPoint/910GCNDAW",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "Windrush",
+       "directions": [
+        "New Cross Gate Rail Station"
+       ],
+       "lineIdentifier": {
+        "id": "windrush",
+        "name": "Windrush",
+        "uri": "/Line/windrush",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Outbound"
+      }
+     ],
+     "mode": {
+      "id": "overground",
+      "name": "overground",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "7",
+      "network": "nrc"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 26.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-04T23:55:00",
+     "scheduledArrivalTime": "2026-12-05T00:11:00"
+    }
+   ],
+   "fare": {
+    "totalCost": 310,
+    "_trimmed": true
+   }
+  },
+  {
+   "startDateTime": "2026-12-05T00:08:00",
+   "duration": 16,
+   "arrivalDateTime": "2026-12-05T00:24:00",
+   "alternativeRoute": false,
+   "legs": [
+    {
+     "duration": 16,
+     "instruction": {
+      "summary": "Windrush line to Canada Water Rail Station",
+      "detailed": "Windrush line towards Clapham Junction",
+      "steps": []
+     },
+     "obstacles": [],
+     "departureTime": "2026-12-05T00:08:00",
+     "arrivalTime": "2026-12-05T00:24:00",
+     "departurePoint": {
+      "naptanId": "910GDALS",
+      "platformName": "",
+      "icsCode": "1001568",
+      "individualStopId": "9100DALS0",
+      "commonName": "Dalston Junction Rail Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.546087448573,
+      "lon": -0.075167534309
+     },
+     "arrivalPoint": {
+      "naptanId": "910GCNDAW",
+      "platformName": "",
+      "icsCode": "1000037",
+      "individualStopId": "9100CNDAW2",
+      "commonName": "Canada Water Rail Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.498018938239,
+      "lon": -0.049934643235000006
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "910GHAGGERS",
+        "name": "Haggerston Rail Station",
+        "uri": "/StopPoint/910GHAGGERS",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "910GHOXTON",
+        "name": "Hoxton Rail Station",
+        "uri": "/StopPoint/910GHOXTON",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "910GSHRDHST",
+        "name": "Shoreditch High Street Rail Station",
+        "uri": "/StopPoint/910GSHRDHST",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "910GWCHAPEL",
+        "name": "Whitechapel Rail Station",
+        "uri": "/StopPoint/910GWCHAPEL",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "910GSHADWEL",
+        "name": "Shadwell Rail Station",
+        "uri": "/StopPoint/910GSHADWEL",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "910GWAPPING",
+        "name": "Wapping Rail Station",
+        "uri": "/StopPoint/910GWAPPING",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "910GRTHERHI",
+        "name": "Rotherhithe Rail Station",
+        "uri": "/StopPoint/910GRTHERHI",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "910GCNDAW",
+        "name": "Canada Water Rail Station",
+        "uri": "/StopPoint/910GCNDAW",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "Windrush",
+       "directions": [
+        "Clapham Junction Rail Station"
+       ],
+       "lineIdentifier": {
+        "id": "windrush",
+        "name": "Windrush",
+        "uri": "/Line/windrush",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Outbound"
+      }
+     ],
+     "mode": {
+      "id": "overground",
+      "name": "overground",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "7",
+      "network": "nrc"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 26.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-05T00:08:00",
+     "scheduledArrivalTime": "2026-12-05T00:24:00"
+    }
+   ],
+   "fare": {
+    "totalCost": 310,
+    "_trimmed": true
+   }
+  },
+  {
+   "startDateTime": "2026-12-05T00:15:00",
+   "duration": 16,
+   "arrivalDateTime": "2026-12-05T00:31:00",
+   "alternativeRoute": false,
+   "legs": [
+    {
+     "duration": 16,
+     "instruction": {
+      "summary": "Windrush line to Canada Water Rail Station",
+      "detailed": "Windrush line towards New Cross Gate",
+      "steps": []
+     },
+     "obstacles": [],
+     "departureTime": "2026-12-05T00:15:00",
+     "arrivalTime": "2026-12-05T00:31:00",
+     "departurePoint": {
+      "naptanId": "910GDALS",
+      "platformName": "",
+      "icsCode": "1001568",
+      "individualStopId": "9100DALS0",
+      "commonName": "Dalston Junction Rail Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.546087448573,
+      "lon": -0.075167534309
+     },
+     "arrivalPoint": {
+      "naptanId": "910GCNDAW",
+      "platformName": "",
+      "icsCode": "1000037",
+      "individualStopId": "9100CNDAW2",
+      "commonName": "Canada Water Rail Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.498018938239,
+      "lon": -0.049934643235000006
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "910GHAGGERS",
+        "name": "Haggerston Rail Station",
+        "uri": "/StopPoint/910GHAGGERS",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "910GHOXTON",
+        "name": "Hoxton Rail Station",
+        "uri": "/StopPoint/910GHOXTON",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "910GSHRDHST",
+        "name": "Shoreditch High Street Rail Station",
+        "uri": "/StopPoint/910GSHRDHST",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "910GWCHAPEL",
+        "name": "Whitechapel Rail Station",
+        "uri": "/StopPoint/910GWCHAPEL",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "910GSHADWEL",
+        "name": "Shadwell Rail Station",
+        "uri": "/StopPoint/910GSHADWEL",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "910GWAPPING",
+        "name": "Wapping Rail Station",
+        "uri": "/StopPoint/910GWAPPING",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "910GRTHERHI",
+        "name": "Rotherhithe Rail Station",
+        "uri": "/StopPoint/910GRTHERHI",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "910GCNDAW",
+        "name": "Canada Water Rail Station",
+        "uri": "/StopPoint/910GCNDAW",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "Windrush",
+       "directions": [
+        "New Cross Gate Rail Station"
+       ],
+       "lineIdentifier": {
+        "id": "windrush",
+        "name": "Windrush",
+        "uri": "/Line/windrush",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Outbound"
+      }
+     ],
+     "mode": {
+      "id": "overground",
+      "name": "overground",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "7",
+      "network": "nrc"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 26.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-05T00:15:00",
+     "scheduledArrivalTime": "2026-12-05T00:31:00"
+    }
+   ],
+   "fare": {
+    "totalCost": 310,
+    "_trimmed": true
+   }
+  }
+ ],
+ "lines": [
+  {
+   "id": "windrush",
+   "name": "Windrush",
+   "modeName": "overground",
+   "disruptions": [],
+   "created": "2026-11-25T12:58:43.277Z",
+   "modified": "2026-11-25T12:58:43.277Z",
+   "lineStatuses": [
+    {
+     "id": 0,
+     "statusSeverity": 10,
+     "statusSeverityDescription": "Good Service",
+     "created": "0001-01-01T00:00:00",
+     "validityPeriods": []
+    }
+   ],
+   "routeSections": [],
+   "serviceTypes": [
+    {
+     "name": "Regular",
+     "uri": "/Line/Route?ids=Windrush&serviceTypes=Regular"
+    },
+    {
+     "name": "Night",
+     "uri": "/Line/Route?ids=Windrush&serviceTypes=Night"
+    }
+   ],
+   "crowding": {}
+  }
+ ],
+ "stopMessages": [],
+ "recommendedMaxAgeMinutes": 5,
+ "searchCriteria": {
+  "dateTime": "2026-12-05T14:00:00",
+  "dateTimeType": "Arriving",
+  "timeAdjustments": {
+   "earliest": {
+    "date": "20261205",
+    "time": "0300",
+    "timeIs": "arriving",
+    "uri": "/journey/journeyresults/910gdals/to/910gcndaw?date=20261205&time=0300&timeIs=arriving&mode=overground"
+   },
+   "earlier": {
+    "date": "20261205",
+    "time": "0010",
+    "timeIs": "arriving",
+    "uri": "/journey/journeyresults/910gdals/to/910gcndaw?date=20261205&time=0010&timeIs=arriving&mode=overground"
+   },
+   "later": {
+    "date": "20261205",
+    "time": "1415",
+    "timeIs": "arriving",
+    "uri": "/journey/journeyresults/910gdals/to/910gcndaw?date=20261205&time=1415&timeIs=arriving&mode=overground"
+   },
+   "latest": {
+    "date": "20261206",
+    "time": "0300",
+    "timeIs": "arriving",
+    "uri": "/journey/journeyresults/910gdals/to/910gcndaw?date=20261206&time=0300&timeIs=arriving&mode=overground"
+   }
+  }
+ },
+ "journeyVector": {
+  "from": "1001568",
+  "to": "1000037",
+  "via": "",
+  "uri": "/journey/journeyresults/910gdals/to/910gcndaw?date=20261205&time=1400&timeis=arriving&mode=overground"
+ }
+}

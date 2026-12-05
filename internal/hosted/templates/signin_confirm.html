@@ -1,0 +1,10 @@
+{{define "main"}}{{with .Body}}<div class="card">
+{{if .NeedsEmail}}<div class="page-title"><h1 class="h2">Confirm your email</h1><p class="muted">You opened the sign-in link on a different device or browser from the one you started on. Enter the address it was sent to, to finish signing in.</p></div>
+{{else}}<div class="page-title"><h1 class="h2">Finish signing in</h1><p class="muted">One more step: confirm that it was you who asked for this link.</p></div>
+{{end}}<form method="post" action="/signin/email/finish" novalidate>
+<input type="hidden" name="csrf_token" value="{{.CSRF}}">
+<input type="hidden" name="token" value="{{.Token}}">
+{{if .NeedsEmail}}<div class="field"><label for="email">Email address</label><input class="input" id="email" name="email" type="email" inputmode="email" autocomplete="email" required maxlength="254"{{with .Email}} value="{{.}}"{{end}}{{if .Error}} aria-invalid="true" aria-describedby="email-error"{{end}}>{{with .Error}}<p class="field-error" id="email-error">{{icon "alert"}}{{.}}</p>{{end}}</div>
+{{end}}<button class="btn btn--primary btn--lg btn--block" type="submit" style="margin-top:var(--space-4)">Finish signing in</button>
+</form>
+</div>{{end}}{{end}}

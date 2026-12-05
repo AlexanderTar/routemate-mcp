@@ -1,0 +1,75 @@
+{
+ "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.DisambiguationResult, Tfl.Api.Presentation.Entities",
+ "toLocationDisambiguation": {
+  "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Disambiguation, Tfl.Api.Presentation.Entities",
+  "matchStatus": "identified"
+ },
+ "fromLocationDisambiguation": {
+  "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Disambiguation, Tfl.Api.Presentation.Entities",
+  "disambiguationOptions": [
+   {
+    "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.DisambiguationOption, Tfl.Api.Presentation.Entities",
+    "parameterValue": "51.52490333314,-0.072024602466",
+    "uri": "/journey/journeyresults/51.52490333314,-0.072024602466/to/940gzzluksx",
+    "place": {
+     "$type": "Tfl.Api.Presentation.Entities.Place, Tfl.Api.Presentation.Entities",
+     "url": "/Place/",
+     "commonName": "London Borough of Tower Hamlets, Shoreditch Fish & Chips",
+     "placeType": "PointOfInterest",
+     "additionalProperties": [],
+     "lat": 51.52490333314,
+     "lon": -0.072024602466
+    },
+    "matchQuality": 598
+   },
+   {
+    "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.DisambiguationOption, Tfl.Api.Presentation.Entities",
+    "parameterValue": "51.52503053496,-0.071010117177",
+    "uri": "/journey/journeyresults/51.52503053496,-0.071010117177/to/940gzzluksx",
+    "place": {
+     "$type": "Tfl.Api.Presentation.Entities.Place, Tfl.Api.Presentation.Entities",
+     "url": "/Place/",
+     "commonName": "London Borough of Tower Hamlets, Sushi Show Shoreditch",
+     "placeType": "PointOfInterest",
+     "additionalProperties": [],
+     "lat": 51.52503053496,
+     "lon": -0.071010117177
+    },
+    "matchQuality": 598
+   },
+   {
+    "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.DisambiguationOption, Tfl.Api.Presentation.Entities",
+    "parameterValue": "51.535495144247,-0.085664601677",
+    "uri": "/journey/journeyresults/51.535495144247,-0.085664601677/to/940gzzluksx",
+    "place": {
+     "$type": "Tfl.Api.Presentation.Entities.Place, Tfl.Api.Presentation.Entities",
+     "url": "/Place/",
+     "commonName": "London Borough of Hackney, Shoreditch Park Primary School",
+     "placeType": "PointOfInterest",
+     "additionalProperties": [],
+     "lat": 51.535495144247,
+     "lon": -0.085664601677
+    },
+    "matchQuality": 584
+   }
+  ],
+  "matchStatus": "list"
+ },
+ "viaLocationDisambiguation": {
+  "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Disambiguation, Tfl.Api.Presentation.Entities",
+  "matchStatus": "empty"
+ },
+ "recommendedMaxAgeMinutes": 1440,
+ "searchCriteria": {
+  "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.SearchCriteria, Tfl.Api.Presentation.Entities",
+  "dateTime": "2026-12-03T14:37:00",
+  "dateTimeType": "Departing"
+ },
+ "journeyVector": {
+  "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.JourneyVector, Tfl.Api.Presentation.Entities",
+  "from": "Dishoom Shoreditch",
+  "to": "1000129",
+  "via": "",
+  "uri": "/journey/journeyresults/dishoom%20shoreditch/to/940gzzluksx"
+ }
+}

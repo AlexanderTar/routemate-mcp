@@ -1,0 +1,29 @@
+{
+ "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.DisambiguationResult, Tfl.Api.Presentation.Entities",
+ "toLocationDisambiguation": {
+  "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Disambiguation, Tfl.Api.Presentation.Entities",
+  "matchStatus": "identified"
+ },
+ "fromLocationDisambiguation": {
+  "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Disambiguation, Tfl.Api.Presentation.Entities",
+  "disambiguationOptions": [],
+  "matchStatus": "list"
+ },
+ "viaLocationDisambiguation": {
+  "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Disambiguation, Tfl.Api.Presentation.Entities",
+  "matchStatus": "empty"
+ },
+ "recommendedMaxAgeMinutes": 1440,
+ "searchCriteria": {
+  "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.SearchCriteria, Tfl.Api.Presentation.Entities",
+  "dateTime": "2026-12-03T14:37:00",
+  "dateTimeType": "Departing"
+ },
+ "journeyVector": {
+  "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.JourneyVector, Tfl.Api.Presentation.Entities",
+  "from": "221B Baker Street",
+  "to": "1000129",
+  "via": "",
+  "uri": "/journey/journeyresults/221b%20baker%20street/to/940gzzluksx"
+ }
+}

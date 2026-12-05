@@ -1,0 +1,39 @@
+name: Bug report
+description: Something does not work as documented.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include a TfL key, a RouteMate API key, a token, or your home address. For a security problem, email security@routemate.city instead.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what you saw.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: The question you asked, the tool called, and the time you were travelling, with personal places replaced.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: RouteMate version
+      description: The release or commit you built, or "hosted connector".
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Operating system and MCP client
+      placeholder: macOS 15, Claude Code
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      render: text

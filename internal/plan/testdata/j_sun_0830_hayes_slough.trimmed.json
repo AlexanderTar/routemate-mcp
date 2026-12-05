@@ -1,0 +1,537 @@
+{
+ "journeys": [
+  {
+   "startDateTime": "2026-12-06T07:00:00",
+   "duration": 59,
+   "arrivalDateTime": "2026-12-06T07:59:00",
+   "alternativeRoute": false,
+   "legs": [
+    {
+     "duration": 18,
+     "instruction": {
+      "summary": "Elizabeth line to Paddington Station",
+      "detailed": "Elizabeth line towards Paddington Station",
+      "steps": []
+     },
+     "obstacles": [],
+     "departureTime": "2026-12-06T07:00:00",
+     "arrivalTime": "2026-12-06T07:18:00",
+     "departurePoint": {
+      "naptanId": "910GHAYESAH",
+      "platformName": "",
+      "icsCode": "1001144",
+      "individualStopId": "9100HAYESAH",
+      "commonName": "Hayes & Harlington Rail Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.502933356968,
+      "lon": -0.420112762557
+     },
+     "arrivalPoint": {
+      "naptanId": "910GPADTON",
+      "platformName": "",
+      "icsCode": "1001221",
+      "individualStopId": "9100PADTON0",
+      "commonName": "London Paddington Rail Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.516992853162,
+      "lon": -0.177388013804
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "910GSTHALL",
+        "name": "Southall Rail Station",
+        "uri": "/StopPoint/910GSTHALL",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "910GEALINGB",
+        "name": "Ealing Broadway Rail Station",
+        "uri": "/StopPoint/910GEALINGB",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "910GPADTON",
+        "name": "London Paddington Rail Station",
+        "uri": "/StopPoint/910GPADTON",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "Elizabeth line",
+       "directions": [
+        "Paddington Station"
+       ],
+       "lineIdentifier": {
+        "id": "elizabeth",
+        "name": "Elizabeth line",
+        "uri": "/Line/elizabeth",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Inbound"
+      }
+     ],
+     "mode": {
+      "id": "elizabeth-line",
+      "name": "elizabeth-line",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "9",
+      "network": "nrc"
+     },
+     "disruptions": [
+      {
+       "category": "Information",
+       "type": "stopInfo",
+       "categoryDescription": "Information",
+       "description": "HAYES & HARLINGTON STATION: Please travel in the front 8 coaches if alighting at this station (customers with buggies should travel in the front four coaches)",
+       "summary": "",
+       "additionalInfo": "",
+       "created": "2025-04-07T14:22:00",
+       "lastUpdate": "2025-04-07T14:31:00"
+      }
+     ],
+     "plannedWorks": [],
+     "distance": 109.0,
+     "isDisrupted": true,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-06T07:00:00",
+     "scheduledArrivalTime": "2026-12-06T07:18:00",
+     "interChangeDuration": "15",
+     "interChangePosition": "AFTER"
+    },
+    {
+     "duration": 21,
+     "instruction": {
+      "summary": "Great Western Railway to Slough",
+      "detailed": "Great Western Railway towards Didcot Parkway",
+      "steps": []
+     },
+     "obstacles": [],
+     "departureTime": "2026-12-06T07:38:00",
+     "arrivalTime": "2026-12-06T07:59:00",
+     "departurePoint": {
+      "naptanId": "910GPADTON",
+      "platformName": "",
+      "icsCode": "1001221",
+      "individualStopId": "9100PADTON0",
+      "commonName": "London Paddington Rail Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.516992853162,
+      "lon": -0.177388013804
+     },
+     "arrivalPoint": {
+      "naptanId": "910GSLOUGH",
+      "platformName": "",
+      "icsCode": "1000951",
+      "individualStopId": "9100SLOUGH2",
+      "commonName": "Slough Rail Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.511823050341,
+      "lon": -0.591368027554
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "910GSLOUGH",
+        "name": "Slough Rail Station",
+        "uri": "/StopPoint/910GSLOUGH",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "Great Western Railway",
+       "directions": [
+        "Didcot Parkway Rail Station"
+       ],
+       "lineIdentifier": {
+        "id": "great-western-railway",
+        "name": "Great Western Railway",
+        "uri": "/Line/great-western-railway",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Outbound"
+      }
+     ],
+     "mode": {
+      "id": "national-rail",
+      "name": "national-rail",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "6",
+      "network": "nrc"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 100.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-06T07:38:00",
+     "scheduledArrivalTime": "2026-12-06T07:59:00"
+    }
+   ],
+   "fare": {
+    "totalCost": 330,
+    "_trimmed": true
+   }
+  },
+  {
+   "startDateTime": "2026-12-06T07:20:00",
+   "duration": 42,
+   "arrivalDateTime": "2026-12-06T08:02:00",
+   "alternativeRoute": false,
+   "legs": [
+    {
+     "duration": 42,
+     "instruction": {
+      "summary": "Elizabeth line to Slough",
+      "detailed": "Elizabeth line towards Slough",
+      "steps": []
+     },
+     "obstacles": [],
+     "departureTime": "2026-12-06T07:20:00",
+     "arrivalTime": "2026-12-06T08:02:00",
+     "departurePoint": {
+      "naptanId": "910GHAYESAH",
+      "platformName": "",
+      "icsCode": "1001144",
+      "individualStopId": "9100HAYESAH",
+      "commonName": "Hayes & Harlington Rail Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.502933356968,
+      "lon": -0.420112762557
+     },
+     "arrivalPoint": {
+      "naptanId": "910GSLOUGH",
+      "platformName": "",
+      "icsCode": "1000951",
+      "individualStopId": "9100SLOUGH0",
+      "commonName": "Slough Rail Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.511878712396005,
+      "lon": -0.59151041967
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "910GWDRYTON",
+        "name": "West Drayton Rail Station",
+        "uri": "/StopPoint/910GWDRYTON",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "910GLANGLEY",
+        "name": "Langley (Berks) Rail Station",
+        "uri": "/StopPoint/910GLANGLEY",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "910GSLOUGH",
+        "name": "Slough Rail Station",
+        "uri": "/StopPoint/910GSLOUGH",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "Elizabeth line",
+       "directions": [
+        "Slough Rail Station"
+       ],
+       "lineIdentifier": {
+        "id": "elizabeth",
+        "name": "Elizabeth line",
+        "uri": "/Line/elizabeth",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Outbound"
+      }
+     ],
+     "mode": {
+      "id": "replacement-bus",
+      "name": "replacement-bus",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "12",
+      "network": "nrc"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 92.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-06T07:20:00",
+     "scheduledArrivalTime": "2026-12-06T08:02:00"
+    }
+   ],
+   "fare": {
+    "totalCost": 185,
+    "_trimmed": true
+   }
+  },
+  {
+   "startDateTime": "2026-12-06T08:09:00",
+   "duration": 12,
+   "arrivalDateTime": "2026-12-06T08:21:00",
+   "alternativeRoute": false,
+   "legs": [
+    {
+     "duration": 12,
+     "instruction": {
+      "summary": "Elizabeth line to Slough Rail Station",
+      "detailed": "Elizabeth line towards Reading",
+      "steps": []
+     },
+     "obstacles": [],
+     "departureTime": "2026-12-06T08:09:00",
+     "arrivalTime": "2026-12-06T08:21:00",
+     "departurePoint": {
+      "naptanId": "910GHAYESAH",
+      "platformName": "",
+      "icsCode": "1001144",
+      "individualStopId": "9100HAYESAH",
+      "commonName": "Hayes & Harlington Rail Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.502933356968,
+      "lon": -0.420112762557
+     },
+     "arrivalPoint": {
+      "naptanId": "910GSLOUGH",
+      "platformName": "",
+      "icsCode": "1000951",
+      "individualStopId": "9100SLOUGH0",
+      "commonName": "Slough Rail Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.511878712396005,
+      "lon": -0.59151041967
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "910GWDRYTON",
+        "name": "West Drayton Rail Station",
+        "uri": "/StopPoint/910GWDRYTON",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "910GIVER",
+        "name": "Iver Rail Station",
+        "uri": "/StopPoint/910GIVER",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "910GLANGLEY",
+        "name": "Langley (Berks) Rail Station",
+        "uri": "/StopPoint/910GLANGLEY",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "910GSLOUGH",
+        "name": "Slough Rail Station",
+        "uri": "/StopPoint/910GSLOUGH",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "Elizabeth line",
+       "directions": [
+        "Reading Rail Station"
+       ],
+       "lineIdentifier": {
+        "id": "elizabeth",
+        "name": "Elizabeth line",
+        "uri": "/Line/elizabeth",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Outbound"
+      }
+     ],
+     "mode": {
+      "id": "elizabeth-line",
+      "name": "elizabeth-line",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "9",
+      "network": "nrc"
+     },
+     "disruptions": [
+      {
+       "category": "PlannedWork",
+       "type": "routeInfo",
+       "categoryDescription": "PlannedWork",
+       "description": "ELIZABETH LINE: Sunday 6 December, until 0900, no service between West Drayton and Slough. Replacement bus service W1 operates between Hayes & Harlington and Slough via West Drayton and Langley (not serving Iver).",
+       "summary": "",
+       "additionalInfo": "",
+       "created": "2026-10-23T16:28:00",
+       "lastUpdate": "2026-11-17T11:43:00"
+      },
+      {
+       "category": "Information",
+       "type": "stopInfo",
+       "categoryDescription": "Information",
+       "description": "HAYES & HARLINGTON STATION: Please travel in the front 8 coaches if alighting at this station (customers with buggies should travel in the front four coaches)",
+       "summary": "",
+       "additionalInfo": "",
+       "created": "2025-04-07T14:22:00",
+       "lastUpdate": "2025-04-07T14:31:00"
+      }
+     ],
+     "plannedWorks": [],
+     "distance": 92.0,
+     "isDisrupted": true,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-06T08:09:00",
+     "scheduledArrivalTime": "2026-12-06T08:21:00"
+    }
+   ],
+   "fare": {
+    "totalCost": 330,
+    "_trimmed": true
+   }
+  }
+ ],
+ "lines": [
+  {
+   "id": "elizabeth",
+   "name": "Elizabeth line",
+   "modeName": "elizabeth-line",
+   "disruptions": [],
+   "created": "2026-11-25T12:58:43.277Z",
+   "modified": "2026-11-25T12:58:43.277Z",
+   "lineStatuses": [
+    {
+     "id": 0,
+     "lineId": "elizabeth",
+     "statusSeverity": 5,
+     "statusSeverityDescription": "Part Closure",
+     "reason": "ELIZABETH LINE: Sunday 6 December, until 0900, no service between West Drayton and Slough. Replacement bus service W1 operates between Hayes & Harlington and Slough via West Drayton and Langley (not serving Iver).",
+     "created": "0001-01-01T00:00:00",
+     "validityPeriods": [
+      {
+       "fromDate": "2026-12-06T04:30:00Z",
+       "toDate": "2026-12-06T09:00:00Z",
+       "isNow": false
+      }
+     ],
+     "disruption": {
+      "category": "PlannedWork",
+      "categoryDescription": "PlannedWork",
+      "description": "ELIZABETH LINE: Sunday 6 December, until 0900, no service between West Drayton and Slough. Replacement bus service W1 operates between Hayes & Harlington and Slough via West Drayton and Langley (not serving Iver).",
+      "created": "2026-10-23T16:28:00Z",
+      "affectedRoutes": [],
+      "affectedStops": []
+     }
+    }
+   ],
+   "routeSections": [],
+   "serviceTypes": [
+    {
+     "name": "Regular",
+     "uri": "/Line/Route?ids=Elizabeth line&serviceTypes=Regular"
+    }
+   ],
+   "crowding": {}
+  }
+ ],
+ "stopMessages": [
+  "HAYES & HARLINGTON STATION: Please travel in the front 8 coaches if alighting at this station (customers with buggies should travel in the front four coaches)"
+ ],
+ "recommendedMaxAgeMinutes": 5,
+ "searchCriteria": {
+  "dateTime": "2026-12-06T08:30:00",
+  "dateTimeType": "Arriving",
+  "timeAdjustments": {
+   "earliest": {
+    "date": "20261206",
+    "time": "0300",
+    "timeIs": "arriving",
+    "uri": "/journey/journeyresults/910ghayesah/to/910gslough?date=20261206&time=0300&timeIs=arriving"
+   },
+   "earlier": {
+    "date": "20261206",
+    "time": "0758",
+    "timeIs": "arriving",
+    "uri": "/journey/journeyresults/910ghayesah/to/910gslough?date=20261206&time=0758&timeIs=arriving"
+   },
+   "later": {
+    "date": "20261206",
+    "time": "0845",
+    "timeIs": "arriving",
+    "uri": "/journey/journeyresults/910ghayesah/to/910gslough?date=20261206&time=0845&timeIs=arriving"
+   },
+   "latest": {
+    "date": "20261207",
+    "time": "0300",
+    "timeIs": "arriving",
+    "uri": "/journey/journeyresults/910ghayesah/to/910gslough?date=20261207&time=0300&timeIs=arriving"
+   }
+  }
+ },
+ "journeyVector": {
+  "from": "1001144",
+  "to": "1000951",
+  "via": "",
+  "uri": "/journey/journeyresults/910ghayesah/to/910gslough?date=20261206&time=0830&timeis=arriving"
+ }
+}

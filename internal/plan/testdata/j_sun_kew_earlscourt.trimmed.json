@@ -1,0 +1,1491 @@
+{
+ "journeys": [
+  {
+   "startDateTime": "2026-12-06T11:03:00",
+   "duration": 45,
+   "arrivalDateTime": "2026-12-06T11:48:00",
+   "alternativeRoute": false,
+   "legs": [
+    {
+     "duration": 5,
+     "instruction": {
+      "summary": "Transfer to Kew Road / Victoria Gate",
+      "detailed": "Transfer to Kew Road / Victoria Gate",
+      "steps": []
+     },
+     "obstacles": [
+      {
+       "type": "WALKWAY",
+       "incline": "LEVEL",
+       "stopId": 1000125,
+       "position": "IDEST"
+      }
+     ],
+     "departureTime": "2026-12-06T11:03:00",
+     "arrivalTime": "2026-12-06T11:08:00",
+     "departurePoint": {
+      "platformName": "",
+      "icsCode": "1000125",
+      "individualStopId": "9400ZZLUKWG",
+      "commonName": "Kew Gardens Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.477412500694,
+      "lon": -0.286840863078
+     },
+     "arrivalPoint": {
+      "platformName": "R",
+      "stopLetter": "R",
+      "icsCode": "1008693",
+      "individualStopId": "490008693F",
+      "commonName": "Kew Road / Victoria Gate",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.478239406536,
+      "lon": -0.290510869234
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "name": "Kew Road / Victoria Gate",
+        "uri": "/StopPoint/",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "",
+       "directions": [
+        ""
+       ],
+       "direction": ""
+      }
+     ],
+     "mode": {
+      "id": "walking",
+      "name": "walking",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "99",
+      "network": ""
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 265.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-06T11:03:00",
+     "scheduledArrivalTime": "2026-12-06T11:08:00",
+     "interChangeDuration": "5",
+     "interChangePosition": "IDEST"
+    },
+    {
+     "duration": 11,
+     "instruction": {
+      "summary": "Replacement Bus DL-3 to Gunnersbury Station",
+      "detailed": "Replacement Bus DL-3 towards Acton Central Station",
+      "steps": []
+     },
+     "obstacles": [],
+     "departureTime": "2026-12-06T11:08:00",
+     "arrivalTime": "2026-12-06T11:19:00",
+     "departurePoint": {
+      "platformName": "R",
+      "stopLetter": "R",
+      "icsCode": "1008693",
+      "individualStopId": "490008693F",
+      "commonName": "Kew Road / Victoria Gate",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.478239406536,
+      "lon": -0.290510869234
+     },
+     "arrivalPoint": {
+      "platformName": "",
+      "stopLetter": "B",
+      "icsCode": "1000094",
+      "individualStopId": "490000094B",
+      "commonName": "Gunnersbury Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.492438486314,
+      "lon": -0.27577623992600003
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "name": "Gunnersbury Station",
+        "uri": "/StopPoint/",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "Replacement Bus DL-3",
+       "directions": [
+        "Acton Central Station"
+       ],
+       "direction": "Outbound"
+      }
+     ],
+     "mode": {
+      "id": "replacement-bus",
+      "name": "replacement-bus",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "12",
+      "network": "tfl"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 16.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-06T11:08:00",
+     "scheduledArrivalTime": "2026-12-06T11:19:00"
+    },
+    {
+     "duration": 7,
+     "instruction": {
+      "summary": "Walk to Chiswick Business Park",
+      "detailed": "Walk to Chiswick Business Park",
+      "steps": "[trimmed 4 steps]"
+     },
+     "obstacles": [
+      {
+       "type": "WALKWAY",
+       "incline": "LEVEL",
+       "stopId": 1000094,
+       "position": "IDEST"
+      }
+     ],
+     "departureTime": "2026-12-06T11:19:00",
+     "arrivalTime": "2026-12-06T11:26:00",
+     "departurePoint": {
+      "platformName": "",
+      "stopLetter": "B",
+      "icsCode": "1000094",
+      "individualStopId": "490000094B",
+      "commonName": "Gunnersbury Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.492438486314,
+      "lon": -0.27577623992600003
+     },
+     "arrivalPoint": {
+      "naptanId": "490G00020107",
+      "platformName": "",
+      "stopLetter": "->E",
+      "icsCode": "1020107",
+      "individualStopId": "490020325E",
+      "commonName": "Chiswick Business Park",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.496630575600996,
+      "lon": -0.27344266724099997
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "name": "Chiswick Business Park",
+        "uri": "/StopPoint/",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "",
+       "directions": [
+        ""
+       ],
+       "direction": ""
+      }
+     ],
+     "mode": {
+      "id": "walking",
+      "name": "walking",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "99",
+      "network": ""
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 647.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-06T11:19:00",
+     "scheduledArrivalTime": "2026-12-06T11:26:00",
+     "interChangeDuration": "7",
+     "interChangePosition": "IDEST"
+    },
+    {
+     "duration": 4,
+     "instruction": {
+      "summary": "70 bus to Acton Town Station",
+      "detailed": "70 bus towards South Kensington",
+      "steps": []
+     },
+     "obstacles": [],
+     "departureTime": "2026-12-06T11:27:00",
+     "arrivalTime": "2026-12-06T11:31:00",
+     "departurePoint": {
+      "naptanId": "490G00020107",
+      "platformName": "",
+      "stopLetter": "->E",
+      "icsCode": "1020107",
+      "individualStopId": "490020325E",
+      "commonName": "Chiswick Business Park",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.496630575600996,
+      "lon": -0.27344266724099997
+     },
+     "arrivalPoint": {
+      "naptanId": "490000002B",
+      "platformName": "S",
+      "stopLetter": "S",
+      "icsCode": "1000002",
+      "individualStopId": "490000002B",
+      "commonName": "Acton Town Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.504017739938,
+      "lon": -0.279863607332
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "490G00015579",
+        "name": "Stanhope Way / Acton Works",
+        "uri": "/StopPoint/490G00015579",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00011708",
+        "name": "Roslin Road",
+        "uri": "/StopPoint/490G00011708",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490000002B",
+        "name": "Acton Town Station",
+        "uri": "/StopPoint/490000002B",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "70",
+       "directions": [
+        "South Kensington"
+       ],
+       "lineIdentifier": {
+        "id": "70",
+        "name": "70",
+        "uri": "/Line/70",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Outbound"
+      }
+     ],
+     "mode": {
+      "id": "bus",
+      "name": "bus",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "3",
+      "network": "tfl"
+     },
+     "disruptions": [
+      {
+       "category": "PlannedWork",
+       "type": "lineInfo",
+       "categoryDescription": "PlannedWork",
+       "description": "BOLLO LANE, W3: ROUTE 70 will be on diversion from 23:00 Saturday 05 December until 06:00 Monday 07 December due to level crossing works. Towards Chiswick, buses will divert via Roslin Road, Stirling Road, Colville Road and Bollo Lane to terminate at 'Roslin Road' (Z). Towards South Kensington, buses will start service at 'Roslin Road' (R). STOPS NOT SERVED: 'Roslin Road' (M), 'Colville Road' (N), 'Stanhope Way / Acton Works' (P & Q) and 'Chiswick Business Park'. Please allow extra time for your journey.",
+       "summary": "CE26/88260 - BOLLO LANE, W3 - ROUTE 70 - LEVEL CROSSING WORKS",
+       "additionalInfo": "",
+       "created": "2026-11-26T08:36:00",
+       "lastUpdate": "2026-11-26T08:37:00"
+      }
+     ],
+     "plannedWorks": [],
+     "distance": 29.0,
+     "isDisrupted": true,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-06T11:27:00",
+     "scheduledArrivalTime": "2026-12-06T11:31:00"
+    },
+    {
+     "duration": 11,
+     "instruction": {
+      "summary": "Piccadilly line to Earl's Court",
+      "detailed": "Piccadilly line towards Arnos Grove",
+      "steps": []
+     },
+     "obstacles": [],
+     "departureTime": "2026-12-06T11:37:00",
+     "arrivalTime": "2026-12-06T11:48:00",
+     "departurePoint": {
+      "naptanId": "940GZZLUACT",
+      "platformName": "",
+      "icsCode": "1000002",
+      "individualStopId": "9400ZZLUACT4",
+      "commonName": "Acton Town Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.502741950998,
+      "lon": -0.27994046266399997
+     },
+     "arrivalPoint": {
+      "naptanId": "940GZZLUECT",
+      "platformName": "",
+      "icsCode": "1000064",
+      "individualStopId": "9400ZZLUECT3",
+      "commonName": "Earl's Court Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.49179007030099,
+      "lon": -0.193864515057
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "940GZZLUHSD",
+        "name": "Hammersmith (Dist&Picc Line) Underground Station",
+        "uri": "/StopPoint/940GZZLUHSD",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUBSC",
+        "name": "Barons Court Underground Station",
+        "uri": "/StopPoint/940GZZLUBSC",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUECT",
+        "name": "Earl's Court Underground Station",
+        "uri": "/StopPoint/940GZZLUECT",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "Piccadilly",
+       "directions": [
+        "Arnos Grove Underground Station"
+       ],
+       "lineIdentifier": {
+        "id": "piccadilly",
+        "name": "Piccadilly",
+        "uri": "/Line/piccadilly",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Outbound"
+      }
+     ],
+     "mode": {
+      "id": "tube",
+      "name": "tube",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "1",
+      "network": "tfl"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 96.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-06T11:37:00",
+     "scheduledArrivalTime": "2026-12-06T11:48:00"
+    }
+   ]
+  },
+  {
+   "startDateTime": "2026-12-06T11:13:00",
+   "duration": 44,
+   "arrivalDateTime": "2026-12-06T11:57:00",
+   "alternativeRoute": false,
+   "legs": [
+    {
+     "duration": 31,
+     "instruction": {
+      "summary": "110 bus to Hammersmith (H&C and Circle Lines)",
+      "detailed": "110 bus towards Hammersmith",
+      "steps": []
+     },
+     "obstacles": [],
+     "departureTime": "2026-12-06T11:13:00",
+     "arrivalTime": "2026-12-06T11:44:00",
+     "departurePoint": {
+      "platformName": "N",
+      "stopLetter": "N",
+      "icsCode": "1000125",
+      "individualStopId": "490000125D",
+      "commonName": "Kew Gardens Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.477799382712995,
+      "lon": -0.286855168971
+     },
+     "arrivalPoint": {
+      "naptanId": "490000097T",
+      "platformName": "W",
+      "stopLetter": "W",
+      "icsCode": "1000097",
+      "individualStopId": "490000097T",
+      "commonName": "Hammersmith Stn / H&c and Circle Lines",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.493338705477,
+      "lon": -0.22520757825399998
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "490G00008695",
+        "name": "Kew Gardens Road",
+        "uri": "/StopPoint/490G00008695",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00010048",
+        "name": "Mortlake Road",
+        "uri": "/StopPoint/490G00010048",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G000617",
+        "name": "Kew Bridge",
+        "uri": "/StopPoint/490G000617",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490001167X",
+        "name": "Kew Bridge Station",
+        "uri": "/StopPoint/490001167X",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00004290",
+        "name": "Brentford Fountain Leisure Centre",
+        "uri": "/StopPoint/490G00004290",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G000750",
+        "name": "Thorney Hedge Road",
+        "uri": "/StopPoint/490G000750",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "name": "Gunnersbury Station",
+        "uri": "/StopPoint/",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00005211",
+        "name": "Chiswick Road",
+        "uri": "/StopPoint/490G00005211",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G000807",
+        "name": "Turnham Green Church",
+        "uri": "/StopPoint/490G000807",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00005423",
+        "name": "Clifton Gardens",
+        "uri": "/StopPoint/490G00005423",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00000498",
+        "name": "Windmill Road",
+        "uri": "/StopPoint/490G00000498",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00013850",
+        "name": "Chiswick Lane",
+        "uri": "/StopPoint/490G00013850",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00012521",
+        "name": "Stamford Brook Bus Garage",
+        "uri": "/StopPoint/490G00012521",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G000535",
+        "name": "Goldhawk Road / Young's Corner",
+        "uri": "/StopPoint/490G000535",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00002280",
+        "name": "Westcroft Square",
+        "uri": "/StopPoint/490G00002280",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00012533",
+        "name": "Ravenscourt Park",
+        "uri": "/StopPoint/490G00012533",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00005937",
+        "name": "Dalling Road",
+        "uri": "/StopPoint/490G00005937",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00015588",
+        "name": "Lamington Street",
+        "uri": "/StopPoint/490G00015588",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00007239",
+        "name": "Iffley Road",
+        "uri": "/StopPoint/490G00007239",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490000097T",
+        "name": "Hammersmith Stn / H&c and Circle Lines",
+        "uri": "/StopPoint/490000097T",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "110",
+       "directions": [
+        "Hammersmith"
+       ],
+       "lineIdentifier": {
+        "id": "110",
+        "name": "110",
+        "uri": "/Line/110",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Outbound"
+      }
+     ],
+     "mode": {
+      "id": "bus",
+      "name": "bus",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "3",
+      "network": "tfl"
+     },
+     "disruptions": [
+      {
+       "category": "PlannedWork",
+       "type": "lineInfo",
+       "categoryDescription": "PlannedWork",
+       "description": "Chertsey Road TW1  Routes 110  490: Road will be closed due to works nightly 21:00-05:00 4-8 December. Buses towards Hammersmith will be diverted and will miss stops between Cole Park Road and Poplar Court.",
+       "summary": "SO26/87742 Chertsey Road TW1  Routes 110  490",
+       "additionalInfo": "",
+       "created": "2026-11-16T08:59:00",
+       "lastUpdate": "2026-11-16T09:00:00"
+      }
+     ],
+     "plannedWorks": [],
+     "distance": 14.0,
+     "isDisrupted": true,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-06T11:13:00",
+     "scheduledArrivalTime": "2026-12-06T11:44:00"
+    },
+    {
+     "duration": 7,
+     "instruction": {
+      "summary": "Walk to Hammersmith (District and Piccadilly) Station",
+      "detailed": "Walk to Hammersmith (District and Piccadilly) Station",
+      "steps": "[trimmed 4 steps]"
+     },
+     "obstacles": [
+      {
+       "type": "WALKWAY",
+       "incline": "LEVEL",
+       "stopId": 1000097,
+       "position": "IDEST"
+      },
+      {
+       "type": "WALKWAY",
+       "incline": "LEVEL",
+       "stopId": 1000097,
+       "position": "IDEST"
+      },
+      {
+       "type": "WALKWAY",
+       "incline": "LEVEL",
+       "stopId": 1000096,
+       "position": "IDEST"
+      },
+      {
+       "type": "STAIRS",
+       "incline": "DOWN",
+       "stopId": 1000096,
+       "position": "IDEST"
+      }
+     ],
+     "departureTime": "2026-12-06T11:45:00",
+     "arrivalTime": "2026-12-06T11:52:00",
+     "departurePoint": {
+      "naptanId": "490000097T",
+      "platformName": "W",
+      "stopLetter": "W",
+      "icsCode": "1000097",
+      "individualStopId": "490000097T",
+      "commonName": "Hammersmith Stn / H&c and Circle Lines",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.493338705477,
+      "lon": -0.22520757825399998
+     },
+     "arrivalPoint": {
+      "naptanId": "940GZZLUHSD",
+      "platformName": "",
+      "icsCode": "1000096",
+      "individualStopId": "9400ZZLUHSD4",
+      "commonName": "Hammersmith (Dist&Picc Line) Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.492248573557,
+      "lon": -0.223290799948
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "name": "Hammersmith (District and Piccadilly) Station",
+        "uri": "/StopPoint/",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "",
+       "directions": [
+        ""
+       ],
+       "direction": ""
+      }
+     ],
+     "mode": {
+      "id": "walking",
+      "name": "walking",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "99",
+      "network": ""
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 223.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-06T11:45:00",
+     "scheduledArrivalTime": "2026-12-06T11:52:00",
+     "interChangeDuration": "7",
+     "interChangePosition": "IDEST"
+    },
+    {
+     "duration": 5,
+     "instruction": {
+      "summary": "Piccadilly line to Earl's Court",
+      "detailed": "Piccadilly line towards Cockfosters",
+      "steps": []
+     },
+     "obstacles": [],
+     "departureTime": "2026-12-06T11:52:00",
+     "arrivalTime": "2026-12-06T11:57:00",
+     "departurePoint": {
+      "naptanId": "940GZZLUHSD",
+      "platformName": "",
+      "icsCode": "1000096",
+      "individualStopId": "9400ZZLUHSD4",
+      "commonName": "Hammersmith (Dist&Picc Line) Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.492248573557,
+      "lon": -0.223290799948
+     },
+     "arrivalPoint": {
+      "naptanId": "940GZZLUECT",
+      "platformName": "",
+      "icsCode": "1000064",
+      "individualStopId": "9400ZZLUECT3",
+      "commonName": "Earl's Court Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.49179007030099,
+      "lon": -0.193864515057
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "940GZZLUBSC",
+        "name": "Barons Court Underground Station",
+        "uri": "/StopPoint/940GZZLUBSC",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUECT",
+        "name": "Earl's Court Underground Station",
+        "uri": "/StopPoint/940GZZLUECT",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "Piccadilly",
+       "directions": [
+        "Cockfosters Underground Station"
+       ],
+       "lineIdentifier": {
+        "id": "piccadilly",
+        "name": "Piccadilly",
+        "uri": "/Line/piccadilly",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Outbound"
+      }
+     ],
+     "mode": {
+      "id": "tube",
+      "name": "tube",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "1",
+      "network": "tfl"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 96.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-06T11:52:00",
+     "scheduledArrivalTime": "2026-12-06T11:57:00"
+    }
+   ]
+  },
+  {
+   "startDateTime": "2026-12-06T11:18:00",
+   "duration": 42,
+   "arrivalDateTime": "2026-12-06T12:00:00",
+   "alternativeRoute": false,
+   "legs": [
+    {
+     "duration": 5,
+     "instruction": {
+      "summary": "Transfer to Kew Road / Victoria Gate",
+      "detailed": "Transfer to Kew Road / Victoria Gate",
+      "steps": []
+     },
+     "obstacles": [
+      {
+       "type": "WALKWAY",
+       "incline": "LEVEL",
+       "stopId": 1000125,
+       "position": "IDEST"
+      }
+     ],
+     "departureTime": "2026-12-06T11:18:00",
+     "arrivalTime": "2026-12-06T11:23:00",
+     "departurePoint": {
+      "platformName": "",
+      "icsCode": "1000125",
+      "individualStopId": "9400ZZLUKWG",
+      "commonName": "Kew Gardens Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.477412500694,
+      "lon": -0.286840863078
+     },
+     "arrivalPoint": {
+      "platformName": "R",
+      "stopLetter": "R",
+      "icsCode": "1008693",
+      "individualStopId": "490008693F",
+      "commonName": "Kew Road / Victoria Gate",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.478239406536,
+      "lon": -0.290510869234
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "name": "Kew Road / Victoria Gate",
+        "uri": "/StopPoint/",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "",
+       "directions": [
+        ""
+       ],
+       "direction": ""
+      }
+     ],
+     "mode": {
+      "id": "walking",
+      "name": "walking",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "99",
+      "network": ""
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 265.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-06T11:18:00",
+     "scheduledArrivalTime": "2026-12-06T11:23:00",
+     "interChangeDuration": "5",
+     "interChangePosition": "IDEST"
+    },
+    {
+     "duration": 11,
+     "instruction": {
+      "summary": "Replacement Bus DL-3 to Gunnersbury Station",
+      "detailed": "Replacement Bus DL-3 towards Acton Central Station",
+      "steps": []
+     },
+     "obstacles": [],
+     "departureTime": "2026-12-06T11:23:00",
+     "arrivalTime": "2026-12-06T11:34:00",
+     "departurePoint": {
+      "platformName": "R",
+      "stopLetter": "R",
+      "icsCode": "1008693",
+      "individualStopId": "490008693F",
+      "commonName": "Kew Road / Victoria Gate",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.478239406536,
+      "lon": -0.290510869234
+     },
+     "arrivalPoint": {
+      "platformName": "",
+      "stopLetter": "B",
+      "icsCode": "1000094",
+      "individualStopId": "490000094B",
+      "commonName": "Gunnersbury Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.492438486314,
+      "lon": -0.27577623992600003
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "name": "Gunnersbury Station",
+        "uri": "/StopPoint/",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "Replacement Bus DL-3",
+       "directions": [
+        "Acton Central Station"
+       ],
+       "direction": "Outbound"
+      }
+     ],
+     "mode": {
+      "id": "replacement-bus",
+      "name": "replacement-bus",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "12",
+      "network": "tfl"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 16.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-06T11:23:00",
+     "scheduledArrivalTime": "2026-12-06T11:34:00"
+    },
+    {
+     "duration": 7,
+     "instruction": {
+      "summary": "Walk to Chiswick Business Park",
+      "detailed": "Walk to Chiswick Business Park",
+      "steps": "[trimmed 4 steps]"
+     },
+     "obstacles": [
+      {
+       "type": "WALKWAY",
+       "incline": "LEVEL",
+       "stopId": 1000094,
+       "position": "IDEST"
+      }
+     ],
+     "departureTime": "2026-12-06T11:34:00",
+     "arrivalTime": "2026-12-06T11:41:00",
+     "departurePoint": {
+      "platformName": "",
+      "stopLetter": "B",
+      "icsCode": "1000094",
+      "individualStopId": "490000094B",
+      "commonName": "Gunnersbury Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.492438486314,
+      "lon": -0.27577623992600003
+     },
+     "arrivalPoint": {
+      "naptanId": "490G00020107",
+      "platformName": "",
+      "stopLetter": "->E",
+      "icsCode": "1020107",
+      "individualStopId": "490020325E",
+      "commonName": "Chiswick Business Park",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.496630575600996,
+      "lon": -0.27344266724099997
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "name": "Chiswick Business Park",
+        "uri": "/StopPoint/",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "",
+       "directions": [
+        ""
+       ],
+       "direction": ""
+      }
+     ],
+     "mode": {
+      "id": "walking",
+      "name": "walking",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "99",
+      "network": ""
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 647.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-06T11:34:00",
+     "scheduledArrivalTime": "2026-12-06T11:41:00",
+     "interChangeDuration": "7",
+     "interChangePosition": "IDEST"
+    },
+    {
+     "duration": 4,
+     "instruction": {
+      "summary": "70 bus to Acton Town Station",
+      "detailed": "70 bus towards South Kensington",
+      "steps": []
+     },
+     "obstacles": [],
+     "departureTime": "2026-12-06T11:41:00",
+     "arrivalTime": "2026-12-06T11:45:00",
+     "departurePoint": {
+      "naptanId": "490G00020107",
+      "platformName": "",
+      "stopLetter": "->E",
+      "icsCode": "1020107",
+      "individualStopId": "490020325E",
+      "commonName": "Chiswick Business Park",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.496630575600996,
+      "lon": -0.27344266724099997
+     },
+     "arrivalPoint": {
+      "naptanId": "490000002B",
+      "platformName": "S",
+      "stopLetter": "S",
+      "icsCode": "1000002",
+      "individualStopId": "490000002B",
+      "commonName": "Acton Town Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.504017739938,
+      "lon": -0.279863607332
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "490G00015579",
+        "name": "Stanhope Way / Acton Works",
+        "uri": "/StopPoint/490G00015579",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00011708",
+        "name": "Roslin Road",
+        "uri": "/StopPoint/490G00011708",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490000002B",
+        "name": "Acton Town Station",
+        "uri": "/StopPoint/490000002B",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "70",
+       "directions": [
+        "South Kensington"
+       ],
+       "lineIdentifier": {
+        "id": "70",
+        "name": "70",
+        "uri": "/Line/70",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Outbound"
+      }
+     ],
+     "mode": {
+      "id": "bus",
+      "name": "bus",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "3",
+      "network": "tfl"
+     },
+     "disruptions": [
+      {
+       "category": "PlannedWork",
+       "type": "lineInfo",
+       "categoryDescription": "PlannedWork",
+       "description": "BOLLO LANE, W3: ROUTE 70 will be on diversion from 23:00 Saturday 05 December until 06:00 Monday 07 December due to level crossing works. Towards Chiswick, buses will divert via Roslin Road, Stirling Road, Colville Road and Bollo Lane to terminate at 'Roslin Road' (Z). Towards South Kensington, buses will start service at 'Roslin Road' (R). STOPS NOT SERVED: 'Roslin Road' (M), 'Colville Road' (N), 'Stanhope Way / Acton Works' (P & Q) and 'Chiswick Business Park'. Please allow extra time for your journey.",
+       "summary": "CE26/88260 - BOLLO LANE, W3 - ROUTE 70 - LEVEL CROSSING WORKS",
+       "additionalInfo": "",
+       "created": "2026-11-26T08:36:00",
+       "lastUpdate": "2026-11-26T08:37:00"
+      }
+     ],
+     "plannedWorks": [],
+     "distance": 29.0,
+     "isDisrupted": true,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-06T11:41:00",
+     "scheduledArrivalTime": "2026-12-06T11:45:00"
+    },
+    {
+     "duration": 11,
+     "instruction": {
+      "summary": "Piccadilly line to Earl's Court",
+      "detailed": "Piccadilly line towards Arnos Grove",
+      "steps": []
+     },
+     "obstacles": [],
+     "departureTime": "2026-12-06T11:49:00",
+     "arrivalTime": "2026-12-06T12:00:00",
+     "departurePoint": {
+      "naptanId": "940GZZLUACT",
+      "platformName": "",
+      "icsCode": "1000002",
+      "individualStopId": "9400ZZLUACT4",
+      "commonName": "Acton Town Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.502741950998,
+      "lon": -0.27994046266399997
+     },
+     "arrivalPoint": {
+      "naptanId": "940GZZLUECT",
+      "platformName": "",
+      "icsCode": "1000064",
+      "individualStopId": "9400ZZLUECT3",
+      "commonName": "Earl's Court Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.49179007030099,
+      "lon": -0.193864515057
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "940GZZLUHSD",
+        "name": "Hammersmith (Dist&Picc Line) Underground Station",
+        "uri": "/StopPoint/940GZZLUHSD",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUBSC",
+        "name": "Barons Court Underground Station",
+        "uri": "/StopPoint/940GZZLUBSC",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUECT",
+        "name": "Earl's Court Underground Station",
+        "uri": "/StopPoint/940GZZLUECT",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "Piccadilly",
+       "directions": [
+        "Arnos Grove Underground Station"
+       ],
+       "lineIdentifier": {
+        "id": "piccadilly",
+        "name": "Piccadilly",
+        "uri": "/Line/piccadilly",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Outbound"
+      }
+     ],
+     "mode": {
+      "id": "tube",
+      "name": "tube",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "1",
+      "network": "tfl"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 96.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-06T11:49:00",
+     "scheduledArrivalTime": "2026-12-06T12:00:00"
+    }
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "110",
+   "name": "110",
+   "modeName": "bus",
+   "disruptions": [],
+   "created": "2026-11-25T12:58:43.277Z",
+   "modified": "2026-11-25T12:58:43.277Z",
+   "lineStatuses": [
+    {
+     "id": 0,
+     "lineId": "110",
+     "statusSeverity": 0,
+     "statusSeverityDescription": "Special Service",
+     "reason": "Chertsey Road TW1  Routes 110  490: Road will be closed due to works nightly 21:00-05:00 4-8 December. Buses towards Hammersmith will be diverted and will miss stops between Cole Park Road and Poplar Court.",
+     "created": "0001-01-01T00:00:00",
+     "validityPeriods": [
+      {
+       "fromDate": "2026-11-16T08:59:00Z",
+       "toDate": "2026-12-08T05:00:00Z",
+       "isNow": false
+      }
+     ],
+     "disruption": {
+      "category": "PlannedWork",
+      "categoryDescription": "PlannedWork",
+      "description": "Chertsey Road TW1  Routes 110  490: Road will be closed due to works nightly 21:00-05:00 4-8 December. Buses towards Hammersmith will be diverted and will miss stops between Cole Park Road and Poplar Court.",
+      "created": "2026-11-16T08:59:00Z",
+      "affectedRoutes": [],
+      "affectedStops": []
+     }
+    }
+   ],
+   "routeSections": [],
+   "serviceTypes": [
+    {
+     "name": "Regular",
+     "uri": "/Line/Route?ids=110&serviceTypes=Regular"
+    }
+   ],
+   "crowding": {}
+  },
+  {
+   "id": "70",
+   "name": "70",
+   "modeName": "bus",
+   "disruptions": [],
+   "created": "2026-11-25T12:58:43.277Z",
+   "modified": "2026-11-25T12:58:43.277Z",
+   "lineStatuses": [
+    {
+     "id": 0,
+     "lineId": "70",
+     "statusSeverity": 0,
+     "statusSeverityDescription": "Special Service",
+     "reason": "BOLLO LANE, W3: ROUTE 70 will be on diversion from 23:00 Saturday 05 December until 06:00 Monday 07 December due to level crossing works. Towards Chiswick, buses will divert via Roslin Road, Stirling Road, Colville Road and Bollo Lane to terminate at 'Roslin Road' (Z). Towards South Kensington, buses will start service at 'Roslin Road' (R). STOPS NOT SERVED: 'Roslin Road' (M), 'Colville Road' (N), 'Stanhope Way / Acton Works' (P & Q) and 'Chiswick Business Park'. Please allow extra time for your journey.",
+     "created": "0001-01-01T00:00:00",
+     "validityPeriods": [
+      {
+       "fromDate": "2026-12-05T23:00:00Z",
+       "toDate": "2026-12-07T06:00:00Z",
+       "isNow": false
+      }
+     ],
+     "disruption": {
+      "category": "PlannedWork",
+      "categoryDescription": "PlannedWork",
+      "description": "BOLLO LANE, W3: ROUTE 70 will be on diversion from 23:00 Saturday 05 December until 06:00 Monday 07 December due to level crossing works. Towards Chiswick, buses will divert via Roslin Road, Stirling Road, Colville Road and Bollo Lane to terminate at 'Roslin Road' (Z). Towards South Kensington, buses will start service at 'Roslin Road' (R). STOPS NOT SERVED: 'Roslin Road' (M), 'Colville Road' (N), 'Stanhope Way / Acton Works' (P & Q) and 'Chiswick Business Park'. Please allow extra time for your journey.",
+      "created": "2026-11-26T08:36:00Z",
+      "affectedRoutes": [],
+      "affectedStops": []
+     }
+    }
+   ],
+   "routeSections": [],
+   "serviceTypes": [
+    {
+     "name": "Regular",
+     "uri": "/Line/Route?ids=70&serviceTypes=Regular"
+    }
+   ],
+   "crowding": {}
+  },
+  {
+   "id": "piccadilly",
+   "name": "Piccadilly",
+   "modeName": "tube",
+   "disruptions": [],
+   "created": "2026-11-25T12:58:43.277Z",
+   "modified": "2026-11-25T12:58:43.277Z",
+   "lineStatuses": [
+    {
+     "id": 0,
+     "statusSeverity": 10,
+     "statusSeverityDescription": "Good Service",
+     "created": "0001-01-01T00:00:00",
+     "validityPeriods": []
+    }
+   ],
+   "routeSections": [],
+   "serviceTypes": [
+    {
+     "name": "Regular",
+     "uri": "/Line/Route?ids=Piccadilly&serviceTypes=Regular"
+    },
+    {
+     "name": "Night",
+     "uri": "/Line/Route?ids=Piccadilly&serviceTypes=Night"
+    }
+   ],
+   "crowding": {}
+  }
+ ],
+ "stopMessages": [
+  "MILDMAY LINE: Sunday 6 December, no service between Willesden Junction and Richmond. There will also be no DISTRICT LINE service between Turnham Green and Richmond. Replacement bus service DL3 operates between Willesden Junction and Richmond via Acton Central (The Vale), South Acton (Acton Lane), Turnham Green Station, Chiswick Park (Chiswick High Road), Gunnersbury and Kew Gardens (Royal Botanic Gardens).",
+  "DISTRICT LINE: Sunday 6 December, no service between Turnham Green and Richmond. There will also be no MILDMAY LINE service between Willesden Junction and Richmond. Replacement bus service R operates between Willesden Junction and Richmond via Acton Central (The Vale), South Acton (Acton Lane), Turnham Green Station, Chiswick Park (Chiswick High Road), Gunnersbury and Kew Gardens (Royal Botanic Gardens).",
+  "KEW GARDENS STATION: Step-free platform interchange between platforms requires a 600m journey via street. Use the North End entrance for the westbound platform. Use the Station Approach entrance for the eastbound platform. To avoid the street level journey, please take a westbound train to Richmond and change to eastbound services there."
+ ],
+ "recommendedMaxAgeMinutes": 5,
+ "searchCriteria": {
+  "dateTime": "2026-12-06T12:00:00",
+  "dateTimeType": "Arriving",
+  "timeAdjustments": {
+   "earliest": {
+    "date": "20261206",
+    "time": "0300",
+    "timeIs": "arriving",
+    "uri": "/journey/journeyresults/940gzzlukwg/to/940gzzluect?date=20261206&time=0300&timeIs=arriving"
+   },
+   "earlier": {
+    "date": "20261206",
+    "time": "1147",
+    "timeIs": "arriving",
+    "uri": "/journey/journeyresults/940gzzlukwg/to/940gzzluect?date=20261206&time=1147&timeIs=arriving"
+   },
+   "later": {
+    "date": "20261206",
+    "time": "1215",
+    "timeIs": "arriving",
+    "uri": "/journey/journeyresults/940gzzlukwg/to/940gzzluect?date=20261206&time=1215&timeIs=arriving"
+   },
+   "latest": {
+    "date": "20261207",
+    "time": "0300",
+    "timeIs": "arriving",
+    "uri": "/journey/journeyresults/940gzzlukwg/to/940gzzluect?date=20261207&time=0300&timeIs=arriving"
+   }
+  }
+ },
+ "journeyVector": {
+  "from": "1000125",
+  "to": "1000064",
+  "via": "",
+  "uri": "/journey/journeyresults/940gzzlukwg/to/940gzzluect?date=20261206&time=1200&timeis=arriving"
+ }
+}

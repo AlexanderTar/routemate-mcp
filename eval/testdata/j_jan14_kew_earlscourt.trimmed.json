@@ -1,0 +1,516 @@
+{
+ "journeys": [
+  {
+   "startDateTime": "2027-01-14T11:17:00",
+   "duration": 19,
+   "arrivalDateTime": "2027-01-14T11:36:00",
+   "alternativeRoute": false,
+   "legs": [
+    {
+     "duration": 19,
+     "instruction": {
+      "summary": "District line to Earl's Court",
+      "detailed": "District line towards Upminster",
+      "steps": []
+     },
+     "obstacles": [],
+     "departureTime": "2027-01-14T11:17:00",
+     "arrivalTime": "2027-01-14T11:36:00",
+     "departurePoint": {
+      "naptanId": "940GZZLUKWG",
+      "platformName": "",
+      "icsCode": "1000125",
+      "individualStopId": "9400ZZLUKWG1",
+      "commonName": "Kew Gardens Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.477349832116,
+      "lon": -0.28501435306
+     },
+     "arrivalPoint": {
+      "naptanId": "940GZZLUECT",
+      "platformName": "",
+      "icsCode": "1000064",
+      "individualStopId": "9400ZZLUECT1",
+      "commonName": "Earl's Court Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.491902244740004,
+      "lon": -0.193557572407
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "940GZZLUGBY",
+        "name": "Gunnersbury Underground Station",
+        "uri": "/StopPoint/940GZZLUGBY",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUTNG",
+        "name": "Turnham Green Underground Station",
+        "uri": "/StopPoint/940GZZLUTNG",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUSFB",
+        "name": "Stamford Brook Underground Station",
+        "uri": "/StopPoint/940GZZLUSFB",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLURVP",
+        "name": "Ravenscourt Park Underground Station",
+        "uri": "/StopPoint/940GZZLURVP",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUHSD",
+        "name": "Hammersmith (Dist&Picc Line) Underground Station",
+        "uri": "/StopPoint/940GZZLUHSD",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUBSC",
+        "name": "Barons Court Underground Station",
+        "uri": "/StopPoint/940GZZLUBSC",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUWKN",
+        "name": "West Kensington Underground Station",
+        "uri": "/StopPoint/940GZZLUWKN",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUECT",
+        "name": "Earl's Court Underground Station",
+        "uri": "/StopPoint/940GZZLUECT",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "District",
+       "directions": [
+        "Upminster Underground Station"
+       ],
+       "lineIdentifier": {
+        "id": "district",
+        "name": "District",
+        "uri": "/Line/district",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Outbound"
+      }
+     ],
+     "mode": {
+      "id": "tube",
+      "name": "tube",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "1",
+      "network": "tfl"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 50.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2027-01-14T11:17:00",
+     "scheduledArrivalTime": "2027-01-14T11:36:00"
+    }
+   ],
+   "fare": {
+    "totalCost": 230,
+    "_trimmed": true
+   }
+  },
+  {
+   "startDateTime": "2027-01-14T11:29:00",
+   "duration": 17,
+   "arrivalDateTime": "2027-01-14T11:46:00",
+   "alternativeRoute": false,
+   "legs": [
+    {
+     "duration": 17,
+     "instruction": {
+      "summary": "District line to Earl's Court",
+      "detailed": "District line towards Upminster",
+      "steps": []
+     },
+     "obstacles": [],
+     "departureTime": "2027-01-14T11:29:00",
+     "arrivalTime": "2027-01-14T11:46:00",
+     "departurePoint": {
+      "naptanId": "940GZZLUKWG",
+      "platformName": "",
+      "icsCode": "1000125",
+      "individualStopId": "9400ZZLUKWG1",
+      "commonName": "Kew Gardens Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.477349832116,
+      "lon": -0.28501435306
+     },
+     "arrivalPoint": {
+      "naptanId": "940GZZLUECT",
+      "platformName": "",
+      "icsCode": "1000064",
+      "individualStopId": "9400ZZLUECT1",
+      "commonName": "Earl's Court Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.491902244740004,
+      "lon": -0.193557572407
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "940GZZLUGBY",
+        "name": "Gunnersbury Underground Station",
+        "uri": "/StopPoint/940GZZLUGBY",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUTNG",
+        "name": "Turnham Green Underground Station",
+        "uri": "/StopPoint/940GZZLUTNG",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUSFB",
+        "name": "Stamford Brook Underground Station",
+        "uri": "/StopPoint/940GZZLUSFB",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLURVP",
+        "name": "Ravenscourt Park Underground Station",
+        "uri": "/StopPoint/940GZZLURVP",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUHSD",
+        "name": "Hammersmith (Dist&Picc Line) Underground Station",
+        "uri": "/StopPoint/940GZZLUHSD",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUBSC",
+        "name": "Barons Court Underground Station",
+        "uri": "/StopPoint/940GZZLUBSC",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUWKN",
+        "name": "West Kensington Underground Station",
+        "uri": "/StopPoint/940GZZLUWKN",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUECT",
+        "name": "Earl's Court Underground Station",
+        "uri": "/StopPoint/940GZZLUECT",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "District",
+       "directions": [
+        "Upminster Underground Station"
+       ],
+       "lineIdentifier": {
+        "id": "district",
+        "name": "District",
+        "uri": "/Line/district",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Outbound"
+      }
+     ],
+     "mode": {
+      "id": "tube",
+      "name": "tube",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "1",
+      "network": "tfl"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 50.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2027-01-14T11:29:00",
+     "scheduledArrivalTime": "2027-01-14T11:46:00"
+    }
+   ],
+   "fare": {
+    "totalCost": 230,
+    "_trimmed": true
+   }
+  },
+  {
+   "startDateTime": "2027-01-14T11:39:00",
+   "duration": 17,
+   "arrivalDateTime": "2027-01-14T11:56:00",
+   "alternativeRoute": false,
+   "legs": [
+    {
+     "duration": 17,
+     "instruction": {
+      "summary": "District line to Earl's Court",
+      "detailed": "District line towards Upminster",
+      "steps": []
+     },
+     "obstacles": [],
+     "departureTime": "2027-01-14T11:39:00",
+     "arrivalTime": "2027-01-14T11:56:00",
+     "departurePoint": {
+      "naptanId": "940GZZLUKWG",
+      "platformName": "",
+      "icsCode": "1000125",
+      "individualStopId": "9400ZZLUKWG1",
+      "commonName": "Kew Gardens Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.477349832116,
+      "lon": -0.28501435306
+     },
+     "arrivalPoint": {
+      "naptanId": "940GZZLUECT",
+      "platformName": "",
+      "icsCode": "1000064",
+      "individualStopId": "9400ZZLUECT1",
+      "commonName": "Earl's Court Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.491902244740004,
+      "lon": -0.193557572407
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "940GZZLUGBY",
+        "name": "Gunnersbury Underground Station",
+        "uri": "/StopPoint/940GZZLUGBY",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUTNG",
+        "name": "Turnham Green Underground Station",
+        "uri": "/StopPoint/940GZZLUTNG",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUSFB",
+        "name": "Stamford Brook Underground Station",
+        "uri": "/StopPoint/940GZZLUSFB",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLURVP",
+        "name": "Ravenscourt Park Underground Station",
+        "uri": "/StopPoint/940GZZLURVP",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUHSD",
+        "name": "Hammersmith (Dist&Picc Line) Underground Station",
+        "uri": "/StopPoint/940GZZLUHSD",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUBSC",
+        "name": "Barons Court Underground Station",
+        "uri": "/StopPoint/940GZZLUBSC",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUWKN",
+        "name": "West Kensington Underground Station",
+        "uri": "/StopPoint/940GZZLUWKN",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUECT",
+        "name": "Earl's Court Underground Station",
+        "uri": "/StopPoint/940GZZLUECT",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "District",
+       "directions": [
+        "Upminster Underground Station"
+       ],
+       "lineIdentifier": {
+        "id": "district",
+        "name": "District",
+        "uri": "/Line/district",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Outbound"
+      }
+     ],
+     "mode": {
+      "id": "tube",
+      "name": "tube",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "1",
+      "network": "tfl"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 50.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2027-01-14T11:39:00",
+     "scheduledArrivalTime": "2027-01-14T11:56:00"
+    }
+   ],
+   "fare": {
+    "totalCost": 230,
+    "_trimmed": true
+   }
+  }
+ ],
+ "lines": [
+  {
+   "id": "district",
+   "name": "District",
+   "modeName": "tube",
+   "disruptions": [],
+   "created": "2026-11-25T12:58:43.277Z",
+   "modified": "2026-11-25T12:58:43.277Z",
+   "lineStatuses": [
+    {
+     "id": 0,
+     "statusSeverity": 10,
+     "statusSeverityDescription": "Good Service",
+     "created": "0001-01-01T00:00:00",
+     "validityPeriods": []
+    }
+   ],
+   "routeSections": [],
+   "serviceTypes": [
+    {
+     "name": "Regular",
+     "uri": "/Line/Route?ids=District&serviceTypes=Regular"
+    }
+   ],
+   "crowding": {}
+  }
+ ],
+ "stopMessages": [],
+ "recommendedMaxAgeMinutes": 5,
+ "searchCriteria": {
+  "dateTime": "2027-01-14T12:00:00",
+  "dateTimeType": "Arriving",
+  "timeAdjustments": {
+   "earliest": {
+    "date": "20270114",
+    "time": "0300",
+    "timeIs": "arriving",
+    "uri": "/journey/journeyresults/940gzzlukwg/to/940gzzluect?date=20270114&time=0300&timeIs=arriving"
+   },
+   "earlier": {
+    "date": "20270114",
+    "time": "1135",
+    "timeIs": "arriving",
+    "uri": "/journey/journeyresults/940gzzlukwg/to/940gzzluect?date=20270114&time=1135&timeIs=arriving"
+   },
+   "later": {
+    "date": "20270114",
+    "time": "1215",
+    "timeIs": "arriving",
+    "uri": "/journey/journeyresults/940gzzlukwg/to/940gzzluect?date=20270114&time=1215&timeIs=arriving"
+   },
+   "latest": {
+    "date": "20270115",
+    "time": "0300",
+    "timeIs": "arriving",
+    "uri": "/journey/journeyresults/940gzzlukwg/to/940gzzluect?date=20270115&time=0300&timeIs=arriving"
+   }
+  }
+ },
+ "journeyVector": {
+  "from": "1000125",
+  "to": "1000064",
+  "via": "",
+  "uri": "/journey/journeyresults/940gzzlukwg/to/940gzzluect?date=20270114&time=1200&timeis=arriving"
+ }
+}

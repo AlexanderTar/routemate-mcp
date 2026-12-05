@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.AlexanderTar/routemate",
+  "title": "RouteMate",
+  "description": "London journey options with live and planned disruption, lift and step-free issues on each leg.",
+  "version": "0.1.0",
+  "websiteUrl": "https://routemate.city",
+  "repository": {
+    "url": "https://github.com/AlexanderTar/routemate-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://routemate.city/mcp"
+    }
+  ]
+}

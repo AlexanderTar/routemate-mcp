@@ -1,0 +1,28 @@
+{{define "main"}}{{$site := .Site}}<article class="card prose-card">
+<h1 class="h1">Terms of use</h1>
+<p class="muted" style="margin-top:var(--space-2)">Effective {{$site.Effective}}</p>
+<nav class="toc" aria-label="Contents"><strong>Contents</strong><ol><li><a href="#s1">The service</a></li><li><a href="#s2">Your account</a></li><li><a href="#s3">Plans and billing</a></li><li><a href="#s4">Cancelling and refunds</a></li><li><a href="#s5">Journey data and accuracy</a></li><li><a href="#s6">Acceptable use</a></li><li><a href="#s7">Suspension</a></li><li><a href="#s8">Liability</a></li><li><a href="#s9">Changes</a></li><li><a href="#s10">Contact</a></li></ol></nav>
+<div class="prose">
+<h2 id="s1">1. The service</h2>
+<p>{{$site.Name}} gives AI assistants journey planning for London through the Model Context Protocol. These terms cover the hosted service at {{$site.Host}}. The open-source server you run yourself is covered by its Apache-2.0 licence instead. By using the hosted service you agree to these terms.</p>
+<p>{{$site.Name}} is provided by Endurance Intelligence Ltd, a company registered in England and Wales (company number 16803435), whose registered office is at 3rd Floor, 86&#8209;90 Paul Street, London, England, EC2A 4NE. “We” and “us” in these terms mean Endurance Intelligence Ltd. These terms are an agreement between you and Endurance Intelligence Ltd.</p>
+<h2 id="s2">2. Your account</h2>
+<p>You need an account to use the hosted service. Keep your sign-in email, connected apps, and API keys secure. What is done with them counts as done by you.</p>
+<h2 id="s3">3. Plans and billing</h2>
+<p>A plan costs {{$site.Monthly}} a month or {{$site.Yearly}} a year, including VAT where it applies. It renews by itself until you cancel. Payments are handled by Stripe, which is the seller of record through its Managed Payments: it charges your card, collects and pays the tax, and handles refunds under its own policy, shown at checkout. We will tell you before a price changes, and the new price applies from your next renewal. Plans have fair-use limits on how many requests can be made in a minute and in a day.</p>
+<h2 id="s4">4. Cancelling and refunds</h2>
+<p>Cancel at any time with Manage billing on your <a href="/account">account page</a>. Your plan then runs to the end of the period you paid for. To ask for a refund, use the receipt Stripe emails you, or write to <a href="mailto:{{$site.SupportEmail}}">{{$site.SupportEmail}}</a>. Deleting your account ends the plan at once, and the time left is not refunded automatically. Nothing here limits the refund and cancellation rights the law gives you.</p>
+<h2 id="s5">5. Journey data and accuracy</h2>
+<p>{{$site.Name}} uses TfL open data, and journey times and issues can be wrong or late. Check before you travel. Do not rely on it where being wrong could put someone at risk, including for step-free access you cannot do without.</p>
+<h2 id="s6">6. Acceptable use</h2>
+<p>Do not break the law with the service, get around its limits, resell it, disrupt it, or copy its data in bulk. Do not share your API keys.</p>
+<h2 id="s7">7. Suspension</h2>
+<p>We may suspend or close an account that breaks these terms or puts the service or other people at risk. We will tell you why where we can.</p>
+<h2 id="s8">8. Liability</h2>
+<p>We provide the service with reasonable care, but we cannot promise it is always available or correct. As far as the law allows, we are not liable for indirect losses, or for more than you paid us in the 12 months before a claim. Nothing in these terms limits liability that cannot legally be limited, such as for death or personal injury caused by negligence, or for fraud.</p>
+<h2 id="s9">9. Changes</h2>
+<p>We may change these terms. We will publish the new version here with its date, and tell you about important changes by email. The law of England and Wales applies to these terms.</p>
+<h2 id="s10">10. Contact</h2>
+<p>Email <a href="mailto:{{$site.SupportEmail}}">{{$site.SupportEmail}}</a> about these terms.</p>
+</div>
+</article>{{end}}

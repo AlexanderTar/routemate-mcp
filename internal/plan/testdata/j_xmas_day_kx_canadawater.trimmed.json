@@ -1,0 +1,2046 @@
+{
+ "journeys": [
+  {
+   "startDateTime": "2026-12-25T03:37:00",
+   "duration": 42,
+   "arrivalDateTime": "2026-12-25T04:19:00",
+   "alternativeRoute": false,
+   "legs": [
+    {
+     "duration": 14,
+     "instruction": {
+      "summary": "N63 bus to Southwark Station",
+      "detailed": "N63 bus towards Crystal Palace",
+      "steps": []
+     },
+     "obstacles": [],
+     "departureTime": "2026-12-25T03:37:00",
+     "arrivalTime": "2026-12-25T03:51:00",
+     "departurePoint": {
+      "naptanId": "490000129D",
+      "platformName": "D",
+      "stopLetter": "D",
+      "icsCode": "1000129",
+      "individualStopId": "490000129D",
+      "commonName": "King's Cross Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.530446599619005,
+      "lon": -0.123275488114
+     },
+     "arrivalPoint": {
+      "platformName": "SB",
+      "stopLetter": "SB",
+      "icsCode": "1000215",
+      "individualStopId": "490013323SB",
+      "commonName": "Southwark Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.503256210795996,
+      "lon": -0.104450855132
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "490G000700",
+        "name": "King's Cross Road / Pentonville Road",
+        "uri": "/StopPoint/490G000700",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00003087",
+        "name": "Acton Street",
+        "uri": "/StopPoint/490G00003087",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00007613",
+        "name": "Gwynne Place",
+        "uri": "/StopPoint/490G00007613",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00010089",
+        "name": "Rosebery Avenue / Mount Pleasant",
+        "uri": "/StopPoint/490G00010089",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00004217",
+        "name": "Bowling Green Lane",
+        "uri": "/StopPoint/490G00004217",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00015104",
+        "name": "Clerkenwell Road",
+        "uri": "/StopPoint/490G00015104",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "name": "Farringdon Station",
+        "uri": "/StopPoint/",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G000747",
+        "name": "Snow Hill",
+        "uri": "/StopPoint/490G000747",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00012640",
+        "name": "Fleet Street / City Thameslink",
+        "uri": "/StopPoint/490G00012640",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00020084",
+        "name": "Blackfriars Station  / North Entrance",
+        "uri": "/StopPoint/490G00020084",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00013934",
+        "name": "Blackfriars Station   / South Entrance",
+        "uri": "/StopPoint/490G00013934",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00012526",
+        "name": "Stamford Street",
+        "uri": "/StopPoint/490G00012526",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "name": "Southwark Station",
+        "uri": "/StopPoint/",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "N63",
+       "directions": [
+        "Crystal Palace"
+       ],
+       "lineIdentifier": {
+        "id": "n63",
+        "name": "N63",
+        "uri": "/Line/n63",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Inbound"
+      }
+     ],
+     "mode": {
+      "id": "bus",
+      "name": "bus",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "3",
+      "network": "tfl"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 67.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-25T03:37:00",
+     "scheduledArrivalTime": "2026-12-25T03:51:00"
+    },
+    {
+     "duration": 5,
+     "instruction": {
+      "summary": "Walk to Kings Reach Building",
+      "detailed": "Walk to Kings Reach Building",
+      "steps": "[trimmed 8 steps]"
+     },
+     "obstacles": [
+      {
+       "type": "WALKWAY",
+       "incline": "LEVEL",
+       "stopId": 1000215,
+       "position": "IDEST"
+      }
+     ],
+     "departureTime": "2026-12-25T03:51:00",
+     "arrivalTime": "2026-12-25T03:56:00",
+     "departurePoint": {
+      "platformName": "SB",
+      "stopLetter": "SB",
+      "icsCode": "1000215",
+      "individualStopId": "490013323SB",
+      "commonName": "Southwark Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.503256210795996,
+      "lon": -0.104450855132
+     },
+     "arrivalPoint": {
+      "naptanId": "490G000626",
+      "platformName": "",
+      "stopLetter": "SF",
+      "icsCode": "1008808",
+      "individualStopId": "490008808SF",
+      "commonName": "Kings Reach Building",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.507212721098,
+      "lon": -0.106664334055
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "name": "Kings Reach Building",
+        "uri": "/StopPoint/",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "",
+       "directions": [
+        ""
+       ],
+       "direction": ""
+      }
+     ],
+     "mode": {
+      "id": "walking",
+      "name": "walking",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "99",
+      "network": ""
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 472.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-25T03:51:00",
+     "scheduledArrivalTime": "2026-12-25T03:56:00",
+     "interChangeDuration": "5",
+     "interChangePosition": "IDEST"
+    },
+    {
+     "duration": 13,
+     "instruction": {
+      "summary": "N381 bus to Bermondsey Station",
+      "detailed": "N381 bus towards Peckham",
+      "steps": []
+     },
+     "obstacles": [],
+     "departureTime": "2026-12-25T03:57:00",
+     "arrivalTime": "2026-12-25T04:10:00",
+     "departurePoint": {
+      "naptanId": "490G000626",
+      "platformName": "",
+      "stopLetter": "SF",
+      "icsCode": "1008808",
+      "individualStopId": "490008808SF",
+      "commonName": "Kings Reach Building",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.507212721098,
+      "lon": -0.106664334055
+     },
+     "arrivalPoint": {
+      "platformName": "D",
+      "stopLetter": "D",
+      "icsCode": "1000021",
+      "individualStopId": "490012729D",
+      "commonName": "Bermondsey Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.498078772213,
+      "lon": -0.06549208473200001
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "490G00004063",
+        "name": "Blackfriars Road",
+        "uri": "/StopPoint/490G00004063",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00009011",
+        "name": "Lavington Street",
+        "uri": "/StopPoint/490G00009011",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G000754",
+        "name": "Southwark Street / Southwark Bridge Road",
+        "uri": "/StopPoint/490G000754",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00013424",
+        "name": "The Hop Exchange",
+        "uri": "/StopPoint/490G00013424",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "name": "London Bridge Station",
+        "uri": "/StopPoint/",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00007964",
+        "name": "Hay's Galleria",
+        "uri": "/StopPoint/490G00007964",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00018666",
+        "name": "Abbots Lane",
+        "uri": "/StopPoint/490G00018666",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00019766",
+        "name": "Unicorn Theatre",
+        "uri": "/StopPoint/490G00019766",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00013746",
+        "name": "Tower Bridge Road",
+        "uri": "/StopPoint/490G00013746",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00013745",
+        "name": "Boss Street",
+        "uri": "/StopPoint/490G00013745",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00006091",
+        "name": "Dockhead",
+        "uri": "/StopPoint/490G00006091",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00003034",
+        "name": "Jamaica Road / Abbey Street",
+        "uri": "/StopPoint/490G00003034",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "name": "Bermondsey Station",
+        "uri": "/StopPoint/",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "N381",
+       "directions": [
+        "Peckham"
+       ],
+       "lineIdentifier": {
+        "id": "n381",
+        "name": "N381",
+        "uri": "/Line/n381",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Inbound"
+      }
+     ],
+     "mode": {
+      "id": "bus",
+      "name": "bus",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "3",
+      "network": "tfl"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 28.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-25T03:57:00",
+     "scheduledArrivalTime": "2026-12-25T04:10:00",
+     "interChangeDuration": "2",
+     "interChangePosition": "AFTER"
+    },
+    {
+     "duration": 5,
+     "instruction": {
+      "summary": "N199 bus to Canada Water Bus Station",
+      "detailed": "N199 bus towards St Mary Cray Station",
+      "steps": []
+     },
+     "obstacles": [],
+     "departureTime": "2026-12-25T04:13:00",
+     "arrivalTime": "2026-12-25T04:18:00",
+     "departurePoint": {
+      "platformName": "D",
+      "stopLetter": "D",
+      "icsCode": "1000021",
+      "individualStopId": "490012729D",
+      "commonName": "Bermondsey Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.498078772213,
+      "lon": -0.06549208473200001
+     },
+     "arrivalPoint": {
+      "naptanId": "490G000438",
+      "platformName": "B2",
+      "stopLetter": "B2",
+      "icsCode": "1004733",
+      "individualStopId": "490000037S",
+      "commonName": "Canada Water Bus Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.497948005822,
+      "lon": -0.049995300404
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "490G00006202",
+        "name": "Drummond Road",
+        "uri": "/StopPoint/490G00006202",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00012349",
+        "name": "Southwark Park",
+        "uri": "/StopPoint/490G00012349",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G000670",
+        "name": "Neptune Street / St Olaves Estate",
+        "uri": "/StopPoint/490G000670",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00013041",
+        "name": "Surrey Quays Road",
+        "uri": "/StopPoint/490G00013041",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G000438",
+        "name": "Canada Water Bus Station",
+        "uri": "/StopPoint/490G000438",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "N199",
+       "directions": [
+        "St Mary Cray Station"
+       ],
+       "lineIdentifier": {
+        "id": "n199",
+        "name": "N199",
+        "uri": "/Line/n199",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Outbound"
+      }
+     ],
+     "mode": {
+      "id": "bus",
+      "name": "bus",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "3",
+      "network": "tfl"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 61.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-25T04:13:00",
+     "scheduledArrivalTime": "2026-12-25T04:18:00"
+    },
+    {
+     "duration": 1,
+     "instruction": {
+      "summary": "Walk to Canada Water Station",
+      "detailed": "Walk to Canada Water Station",
+      "steps": "[trimmed 2 steps]"
+     },
+     "obstacles": [
+      {
+       "type": "WALKWAY",
+       "incline": "LEVEL",
+       "stopId": 1004733,
+       "position": "IDEST"
+      }
+     ],
+     "departureTime": "2026-12-25T04:18:00",
+     "arrivalTime": "2026-12-25T04:19:00",
+     "departurePoint": {
+      "naptanId": "490G000438",
+      "platformName": "B2",
+      "stopLetter": "B2",
+      "icsCode": "1004733",
+      "individualStopId": "490000037S",
+      "commonName": "Canada Water Bus Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.497948005822,
+      "lon": -0.049995300404
+     },
+     "arrivalPoint": {
+      "platformName": "",
+      "icsCode": "1000037",
+      "individualStopId": "4900CNDAW1",
+      "commonName": "Canada Water Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.49806339069,
+      "lon": -0.049903931005
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "name": "Canada Water Station",
+        "uri": "/StopPoint/",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "",
+       "directions": [
+        ""
+       ],
+       "direction": ""
+      }
+     ],
+     "mode": {
+      "id": "walking",
+      "name": "walking",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "99",
+      "network": ""
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 14.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-25T04:18:00",
+     "scheduledArrivalTime": "2026-12-25T04:19:00",
+     "interChangeDuration": "1",
+     "interChangePosition": "IDEST"
+    }
+   ],
+   "fare": {
+    "totalCost": 185,
+    "_trimmed": true
+   }
+  },
+  {
+   "startDateTime": "2026-12-25T04:07:00",
+   "duration": 42,
+   "arrivalDateTime": "2026-12-25T04:49:00",
+   "alternativeRoute": false,
+   "legs": [
+    {
+     "duration": 14,
+     "instruction": {
+      "summary": "N63 bus to Southwark Station",
+      "detailed": "N63 bus towards Crystal Palace",
+      "steps": []
+     },
+     "obstacles": [],
+     "departureTime": "2026-12-25T04:07:00",
+     "arrivalTime": "2026-12-25T04:21:00",
+     "departurePoint": {
+      "naptanId": "490000129D",
+      "platformName": "D",
+      "stopLetter": "D",
+      "icsCode": "1000129",
+      "individualStopId": "490000129D",
+      "commonName": "King's Cross Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.530446599619005,
+      "lon": -0.123275488114
+     },
+     "arrivalPoint": {
+      "platformName": "SB",
+      "stopLetter": "SB",
+      "icsCode": "1000215",
+      "individualStopId": "490013323SB",
+      "commonName": "Southwark Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.503256210795996,
+      "lon": -0.104450855132
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "490G000700",
+        "name": "King's Cross Road / Pentonville Road",
+        "uri": "/StopPoint/490G000700",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00003087",
+        "name": "Acton Street",
+        "uri": "/StopPoint/490G00003087",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00007613",
+        "name": "Gwynne Place",
+        "uri": "/StopPoint/490G00007613",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00010089",
+        "name": "Rosebery Avenue / Mount Pleasant",
+        "uri": "/StopPoint/490G00010089",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00004217",
+        "name": "Bowling Green Lane",
+        "uri": "/StopPoint/490G00004217",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00015104",
+        "name": "Clerkenwell Road",
+        "uri": "/StopPoint/490G00015104",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "name": "Farringdon Station",
+        "uri": "/StopPoint/",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G000747",
+        "name": "Snow Hill",
+        "uri": "/StopPoint/490G000747",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00012640",
+        "name": "Fleet Street / City Thameslink",
+        "uri": "/StopPoint/490G00012640",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00020084",
+        "name": "Blackfriars Station  / North Entrance",
+        "uri": "/StopPoint/490G00020084",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00013934",
+        "name": "Blackfriars Station   / South Entrance",
+        "uri": "/StopPoint/490G00013934",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00012526",
+        "name": "Stamford Street",
+        "uri": "/StopPoint/490G00012526",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "name": "Southwark Station",
+        "uri": "/StopPoint/",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "N63",
+       "directions": [
+        "Crystal Palace"
+       ],
+       "lineIdentifier": {
+        "id": "n63",
+        "name": "N63",
+        "uri": "/Line/n63",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Inbound"
+      }
+     ],
+     "mode": {
+      "id": "bus",
+      "name": "bus",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "3",
+      "network": "tfl"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 67.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-25T04:07:00",
+     "scheduledArrivalTime": "2026-12-25T04:21:00"
+    },
+    {
+     "duration": 5,
+     "instruction": {
+      "summary": "Walk to Kings Reach Building",
+      "detailed": "Walk to Kings Reach Building",
+      "steps": "[trimmed 8 steps]"
+     },
+     "obstacles": [
+      {
+       "type": "WALKWAY",
+       "incline": "LEVEL",
+       "stopId": 1000215,
+       "position": "IDEST"
+      }
+     ],
+     "departureTime": "2026-12-25T04:21:00",
+     "arrivalTime": "2026-12-25T04:26:00",
+     "departurePoint": {
+      "platformName": "SB",
+      "stopLetter": "SB",
+      "icsCode": "1000215",
+      "individualStopId": "490013323SB",
+      "commonName": "Southwark Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.503256210795996,
+      "lon": -0.104450855132
+     },
+     "arrivalPoint": {
+      "naptanId": "490G000626",
+      "platformName": "",
+      "stopLetter": "SF",
+      "icsCode": "1008808",
+      "individualStopId": "490008808SF",
+      "commonName": "Kings Reach Building",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.507212721098,
+      "lon": -0.106664334055
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "name": "Kings Reach Building",
+        "uri": "/StopPoint/",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "",
+       "directions": [
+        ""
+       ],
+       "direction": ""
+      }
+     ],
+     "mode": {
+      "id": "walking",
+      "name": "walking",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "99",
+      "network": ""
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 472.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-25T04:21:00",
+     "scheduledArrivalTime": "2026-12-25T04:26:00",
+     "interChangeDuration": "5",
+     "interChangePosition": "IDEST"
+    },
+    {
+     "duration": 13,
+     "instruction": {
+      "summary": "N381 bus to Bermondsey Station",
+      "detailed": "N381 bus towards Peckham",
+      "steps": []
+     },
+     "obstacles": [],
+     "departureTime": "2026-12-25T04:27:00",
+     "arrivalTime": "2026-12-25T04:40:00",
+     "departurePoint": {
+      "naptanId": "490G000626",
+      "platformName": "",
+      "stopLetter": "SF",
+      "icsCode": "1008808",
+      "individualStopId": "490008808SF",
+      "commonName": "Kings Reach Building",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.507212721098,
+      "lon": -0.106664334055
+     },
+     "arrivalPoint": {
+      "platformName": "D",
+      "stopLetter": "D",
+      "icsCode": "1000021",
+      "individualStopId": "490012729D",
+      "commonName": "Bermondsey Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.498078772213,
+      "lon": -0.06549208473200001
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "490G00004063",
+        "name": "Blackfriars Road",
+        "uri": "/StopPoint/490G00004063",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00009011",
+        "name": "Lavington Street",
+        "uri": "/StopPoint/490G00009011",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G000754",
+        "name": "Southwark Street / Southwark Bridge Road",
+        "uri": "/StopPoint/490G000754",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00013424",
+        "name": "The Hop Exchange",
+        "uri": "/StopPoint/490G00013424",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "name": "London Bridge Station",
+        "uri": "/StopPoint/",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00007964",
+        "name": "Hay's Galleria",
+        "uri": "/StopPoint/490G00007964",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00018666",
+        "name": "Abbots Lane",
+        "uri": "/StopPoint/490G00018666",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00019766",
+        "name": "Unicorn Theatre",
+        "uri": "/StopPoint/490G00019766",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00013746",
+        "name": "Tower Bridge Road",
+        "uri": "/StopPoint/490G00013746",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00013745",
+        "name": "Boss Street",
+        "uri": "/StopPoint/490G00013745",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00006091",
+        "name": "Dockhead",
+        "uri": "/StopPoint/490G00006091",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00003034",
+        "name": "Jamaica Road / Abbey Street",
+        "uri": "/StopPoint/490G00003034",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "name": "Bermondsey Station",
+        "uri": "/StopPoint/",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "N381",
+       "directions": [
+        "Peckham"
+       ],
+       "lineIdentifier": {
+        "id": "n381",
+        "name": "N381",
+        "uri": "/Line/n381",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Inbound"
+      }
+     ],
+     "mode": {
+      "id": "bus",
+      "name": "bus",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "3",
+      "network": "tfl"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 28.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-25T04:27:00",
+     "scheduledArrivalTime": "2026-12-25T04:40:00",
+     "interChangeDuration": "2",
+     "interChangePosition": "AFTER"
+    },
+    {
+     "duration": 5,
+     "instruction": {
+      "summary": "N199 bus to Canada Water Bus Station",
+      "detailed": "N199 bus towards St Mary Cray Station",
+      "steps": []
+     },
+     "obstacles": [],
+     "departureTime": "2026-12-25T04:43:00",
+     "arrivalTime": "2026-12-25T04:48:00",
+     "departurePoint": {
+      "platformName": "D",
+      "stopLetter": "D",
+      "icsCode": "1000021",
+      "individualStopId": "490012729D",
+      "commonName": "Bermondsey Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.498078772213,
+      "lon": -0.06549208473200001
+     },
+     "arrivalPoint": {
+      "naptanId": "490G000438",
+      "platformName": "B2",
+      "stopLetter": "B2",
+      "icsCode": "1004733",
+      "individualStopId": "490000037S",
+      "commonName": "Canada Water Bus Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.497948005822,
+      "lon": -0.049995300404
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "490G00006202",
+        "name": "Drummond Road",
+        "uri": "/StopPoint/490G00006202",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00012349",
+        "name": "Southwark Park",
+        "uri": "/StopPoint/490G00012349",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G000670",
+        "name": "Neptune Street / St Olaves Estate",
+        "uri": "/StopPoint/490G000670",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00013041",
+        "name": "Surrey Quays Road",
+        "uri": "/StopPoint/490G00013041",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G000438",
+        "name": "Canada Water Bus Station",
+        "uri": "/StopPoint/490G000438",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "N199",
+       "directions": [
+        "St Mary Cray Station"
+       ],
+       "lineIdentifier": {
+        "id": "n199",
+        "name": "N199",
+        "uri": "/Line/n199",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Outbound"
+      }
+     ],
+     "mode": {
+      "id": "bus",
+      "name": "bus",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "3",
+      "network": "tfl"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 61.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-25T04:43:00",
+     "scheduledArrivalTime": "2026-12-25T04:48:00"
+    },
+    {
+     "duration": 1,
+     "instruction": {
+      "summary": "Walk to Canada Water Station",
+      "detailed": "Walk to Canada Water Station",
+      "steps": "[trimmed 2 steps]"
+     },
+     "obstacles": [
+      {
+       "type": "WALKWAY",
+       "incline": "LEVEL",
+       "stopId": 1004733,
+       "position": "IDEST"
+      }
+     ],
+     "departureTime": "2026-12-25T04:48:00",
+     "arrivalTime": "2026-12-25T04:49:00",
+     "departurePoint": {
+      "naptanId": "490G000438",
+      "platformName": "B2",
+      "stopLetter": "B2",
+      "icsCode": "1004733",
+      "individualStopId": "490000037S",
+      "commonName": "Canada Water Bus Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.497948005822,
+      "lon": -0.049995300404
+     },
+     "arrivalPoint": {
+      "platformName": "",
+      "icsCode": "1000037",
+      "individualStopId": "4900CNDAW1",
+      "commonName": "Canada Water Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.49806339069,
+      "lon": -0.049903931005
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "name": "Canada Water Station",
+        "uri": "/StopPoint/",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "",
+       "directions": [
+        ""
+       ],
+       "direction": ""
+      }
+     ],
+     "mode": {
+      "id": "walking",
+      "name": "walking",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "99",
+      "network": ""
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 14.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-25T04:48:00",
+     "scheduledArrivalTime": "2026-12-25T04:49:00",
+     "interChangeDuration": "1",
+     "interChangePosition": "IDEST"
+    }
+   ],
+   "fare": {
+    "totalCost": 185,
+    "_trimmed": true
+   }
+  },
+  {
+   "startDateTime": "2026-12-25T04:37:00",
+   "duration": 46,
+   "arrivalDateTime": "2026-12-25T05:23:00",
+   "alternativeRoute": false,
+   "legs": [
+    {
+     "duration": 14,
+     "instruction": {
+      "summary": "N63 bus to Southwark Station",
+      "detailed": "N63 bus towards Crystal Palace",
+      "steps": []
+     },
+     "obstacles": [],
+     "departureTime": "2026-12-25T04:37:00",
+     "arrivalTime": "2026-12-25T04:51:00",
+     "departurePoint": {
+      "naptanId": "490000129D",
+      "platformName": "D",
+      "stopLetter": "D",
+      "icsCode": "1000129",
+      "individualStopId": "490000129D",
+      "commonName": "King's Cross Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.530446599619005,
+      "lon": -0.123275488114
+     },
+     "arrivalPoint": {
+      "platformName": "SB",
+      "stopLetter": "SB",
+      "icsCode": "1000215",
+      "individualStopId": "490013323SB",
+      "commonName": "Southwark Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.503256210795996,
+      "lon": -0.104450855132
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "490G000700",
+        "name": "King's Cross Road / Pentonville Road",
+        "uri": "/StopPoint/490G000700",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00003087",
+        "name": "Acton Street",
+        "uri": "/StopPoint/490G00003087",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00007613",
+        "name": "Gwynne Place",
+        "uri": "/StopPoint/490G00007613",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00010089",
+        "name": "Rosebery Avenue / Mount Pleasant",
+        "uri": "/StopPoint/490G00010089",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00004217",
+        "name": "Bowling Green Lane",
+        "uri": "/StopPoint/490G00004217",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00015104",
+        "name": "Clerkenwell Road",
+        "uri": "/StopPoint/490G00015104",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "name": "Farringdon Station",
+        "uri": "/StopPoint/",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G000747",
+        "name": "Snow Hill",
+        "uri": "/StopPoint/490G000747",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00012640",
+        "name": "Fleet Street / City Thameslink",
+        "uri": "/StopPoint/490G00012640",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00020084",
+        "name": "Blackfriars Station  / North Entrance",
+        "uri": "/StopPoint/490G00020084",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00013934",
+        "name": "Blackfriars Station   / South Entrance",
+        "uri": "/StopPoint/490G00013934",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00012526",
+        "name": "Stamford Street",
+        "uri": "/StopPoint/490G00012526",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "name": "Southwark Station",
+        "uri": "/StopPoint/",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "N63",
+       "directions": [
+        "Crystal Palace"
+       ],
+       "lineIdentifier": {
+        "id": "n63",
+        "name": "N63",
+        "uri": "/Line/n63",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Inbound"
+      }
+     ],
+     "mode": {
+      "id": "bus",
+      "name": "bus",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "3",
+      "network": "tfl"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 67.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-25T04:37:00",
+     "scheduledArrivalTime": "2026-12-25T04:51:00"
+    },
+    {
+     "duration": 5,
+     "instruction": {
+      "summary": "Walk to Kings Reach Building",
+      "detailed": "Walk to Kings Reach Building",
+      "steps": "[trimmed 8 steps]"
+     },
+     "obstacles": [
+      {
+       "type": "WALKWAY",
+       "incline": "LEVEL",
+       "stopId": 1000215,
+       "position": "IDEST"
+      }
+     ],
+     "departureTime": "2026-12-25T04:51:00",
+     "arrivalTime": "2026-12-25T04:56:00",
+     "departurePoint": {
+      "platformName": "SB",
+      "stopLetter": "SB",
+      "icsCode": "1000215",
+      "individualStopId": "490013323SB",
+      "commonName": "Southwark Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.503256210795996,
+      "lon": -0.104450855132
+     },
+     "arrivalPoint": {
+      "naptanId": "490G000626",
+      "platformName": "",
+      "stopLetter": "SF",
+      "icsCode": "1008808",
+      "individualStopId": "490008808SF",
+      "commonName": "Kings Reach Building",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.507212721098,
+      "lon": -0.106664334055
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "name": "Kings Reach Building",
+        "uri": "/StopPoint/",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "",
+       "directions": [
+        ""
+       ],
+       "direction": ""
+      }
+     ],
+     "mode": {
+      "id": "walking",
+      "name": "walking",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "99",
+      "network": ""
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 472.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-25T04:51:00",
+     "scheduledArrivalTime": "2026-12-25T04:56:00",
+     "interChangeDuration": "5",
+     "interChangePosition": "IDEST"
+    },
+    {
+     "duration": 25,
+     "instruction": {
+      "summary": "N381 bus to Canada Water Bus Station",
+      "detailed": "N381 bus towards Peckham",
+      "steps": []
+     },
+     "obstacles": [],
+     "departureTime": "2026-12-25T04:57:00",
+     "arrivalTime": "2026-12-25T05:22:00",
+     "departurePoint": {
+      "naptanId": "490G000626",
+      "platformName": "",
+      "stopLetter": "SF",
+      "icsCode": "1008808",
+      "individualStopId": "490008808SF",
+      "commonName": "Kings Reach Building",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.507212721098,
+      "lon": -0.106664334055
+     },
+     "arrivalPoint": {
+      "naptanId": "490G000438",
+      "platformName": "C",
+      "stopLetter": "C",
+      "icsCode": "1004733",
+      "individualStopId": "490004733C",
+      "commonName": "Canada Water Bus Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.497774633436,
+      "lon": -0.049844219773
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "490G00004063",
+        "name": "Blackfriars Road",
+        "uri": "/StopPoint/490G00004063",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00009011",
+        "name": "Lavington Street",
+        "uri": "/StopPoint/490G00009011",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G000754",
+        "name": "Southwark Street / Southwark Bridge Road",
+        "uri": "/StopPoint/490G000754",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00013424",
+        "name": "The Hop Exchange",
+        "uri": "/StopPoint/490G00013424",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "name": "London Bridge Station",
+        "uri": "/StopPoint/",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00007964",
+        "name": "Hay's Galleria",
+        "uri": "/StopPoint/490G00007964",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00018666",
+        "name": "Abbots Lane",
+        "uri": "/StopPoint/490G00018666",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00019766",
+        "name": "Unicorn Theatre",
+        "uri": "/StopPoint/490G00019766",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00013746",
+        "name": "Tower Bridge Road",
+        "uri": "/StopPoint/490G00013746",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00013745",
+        "name": "Boss Street",
+        "uri": "/StopPoint/490G00013745",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00006091",
+        "name": "Dockhead",
+        "uri": "/StopPoint/490G00006091",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00003034",
+        "name": "Jamaica Road / Abbey Street",
+        "uri": "/StopPoint/490G00003034",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "name": "Bermondsey Station",
+        "uri": "/StopPoint/",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00006202",
+        "name": "Drummond Road",
+        "uri": "/StopPoint/490G00006202",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00012349",
+        "name": "Southwark Park",
+        "uri": "/StopPoint/490G00012349",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G000729",
+        "name": "Rotherhithe Tunnel",
+        "uri": "/StopPoint/490G000729",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "name": "Rotherhithe Station",
+        "uri": "/StopPoint/",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00012208",
+        "name": "Smith Close",
+        "uri": "/StopPoint/490G00012208",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00010964",
+        "name": "Peter Hills School",
+        "uri": "/StopPoint/490G00010964",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00004671",
+        "name": "Bywater Place",
+        "uri": "/StopPoint/490G00004671",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00011817",
+        "name": "Russia Dock Road",
+        "uri": "/StopPoint/490G00011817",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00006186",
+        "name": "Downtown Road",
+        "uri": "/StopPoint/490G00006186",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G000260",
+        "name": "Shipwright Road",
+        "uri": "/StopPoint/490G000260",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00010596",
+        "name": "Onega Gate",
+        "uri": "/StopPoint/490G00010596",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00004531",
+        "name": "Brunswick Quay",
+        "uri": "/StopPoint/490G00004531",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00013040",
+        "name": "Surrey Quays Leisure Park",
+        "uri": "/StopPoint/490G00013040",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G000912",
+        "name": "Canada Street",
+        "uri": "/StopPoint/490G000912",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G000438",
+        "name": "Canada Water Bus Station",
+        "uri": "/StopPoint/490G000438",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "N381",
+       "directions": [
+        "Peckham"
+       ],
+       "lineIdentifier": {
+        "id": "n381",
+        "name": "N381",
+        "uri": "/Line/n381",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Inbound"
+      }
+     ],
+     "mode": {
+      "id": "bus",
+      "name": "bus",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "3",
+      "network": "tfl"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 19.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-25T04:57:00",
+     "scheduledArrivalTime": "2026-12-25T05:22:00"
+    },
+    {
+     "duration": 1,
+     "instruction": {
+      "summary": "Walk to Canada Water Station",
+      "detailed": "Walk to Canada Water Station",
+      "steps": "[trimmed 2 steps]"
+     },
+     "obstacles": [
+      {
+       "type": "WALKWAY",
+       "incline": "LEVEL",
+       "stopId": 1004733,
+       "position": "IDEST"
+      }
+     ],
+     "departureTime": "2026-12-25T05:22:00",
+     "arrivalTime": "2026-12-25T05:23:00",
+     "departurePoint": {
+      "naptanId": "490G000438",
+      "platformName": "C",
+      "stopLetter": "C",
+      "icsCode": "1004733",
+      "individualStopId": "490004733C",
+      "commonName": "Canada Water Bus Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.497774633436,
+      "lon": -0.049844219773
+     },
+     "arrivalPoint": {
+      "platformName": "",
+      "icsCode": "1000037",
+      "individualStopId": "4900CNDAW1",
+      "commonName": "Canada Water Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.49806339069,
+      "lon": -0.049903931005
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "name": "Canada Water Station",
+        "uri": "/StopPoint/",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "",
+       "directions": [
+        ""
+       ],
+       "direction": ""
+      }
+     ],
+     "mode": {
+      "id": "walking",
+      "name": "walking",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "99",
+      "network": ""
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 31.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-25T05:22:00",
+     "scheduledArrivalTime": "2026-12-25T05:23:00",
+     "interChangeDuration": "1",
+     "interChangePosition": "IDEST"
+    }
+   ],
+   "fare": {
+    "totalCost": 185,
+    "_trimmed": true
+   }
+  }
+ ],
+ "lines": [
+  {
+   "id": "n199",
+   "name": "N199",
+   "modeName": "bus",
+   "disruptions": [],
+   "created": "2026-11-25T12:58:43.277Z",
+   "modified": "2026-11-25T12:58:43.277Z",
+   "lineStatuses": [
+    {
+     "id": 0,
+     "statusSeverity": 10,
+     "statusSeverityDescription": "Good Service",
+     "created": "0001-01-01T00:00:00",
+     "validityPeriods": []
+    }
+   ],
+   "routeSections": [],
+   "serviceTypes": [
+    {
+     "name": "Regular",
+     "uri": "/Line/Route?ids=N199&serviceTypes=Regular"
+    }
+   ],
+   "crowding": {}
+  },
+  {
+   "id": "n381",
+   "name": "N381",
+   "modeName": "bus",
+   "disruptions": [],
+   "created": "2026-11-25T12:58:43.277Z",
+   "modified": "2026-11-25T12:58:43.277Z",
+   "lineStatuses": [
+    {
+     "id": 0,
+     "statusSeverity": 10,
+     "statusSeverityDescription": "Good Service",
+     "created": "0001-01-01T00:00:00",
+     "validityPeriods": []
+    }
+   ],
+   "routeSections": [],
+   "serviceTypes": [
+    {
+     "name": "Regular",
+     "uri": "/Line/Route?ids=N381&serviceTypes=Regular"
+    }
+   ],
+   "crowding": {}
+  },
+  {
+   "id": "n63",
+   "name": "N63",
+   "modeName": "bus",
+   "disruptions": [],
+   "created": "2026-11-25T12:58:43.277Z",
+   "modified": "2026-11-25T12:58:43.277Z",
+   "lineStatuses": [
+    {
+     "id": 0,
+     "statusSeverity": 10,
+     "statusSeverityDescription": "Good Service",
+     "created": "0001-01-01T00:00:00",
+     "validityPeriods": []
+    }
+   ],
+   "routeSections": [],
+   "serviceTypes": [
+    {
+     "name": "Regular",
+     "uri": "/Line/Route?ids=N63&serviceTypes=Regular"
+    }
+   ],
+   "crowding": {}
+  }
+ ],
+ "stopMessages": [],
+ "recommendedMaxAgeMinutes": 5,
+ "searchCriteria": {
+  "dateTime": "2026-12-25T12:00:00",
+  "dateTimeType": "Arriving",
+  "timeAdjustments": {
+   "earliest": {
+    "date": "20261225",
+    "time": "0300",
+    "timeIs": "arriving",
+    "uri": "/journey/journeyresults/940gzzluksx/to/940gzzlucwr?date=20261225&time=0300&timeIs=arriving"
+   },
+   "earlier": {
+    "date": "20261225",
+    "time": "0418",
+    "timeIs": "arriving",
+    "uri": "/journey/journeyresults/940gzzluksx/to/940gzzlucwr?date=20261225&time=0418&timeIs=arriving"
+   },
+   "later": {
+    "date": "20261225",
+    "time": "1215",
+    "timeIs": "arriving",
+    "uri": "/journey/journeyresults/940gzzluksx/to/940gzzlucwr?date=20261225&time=1215&timeIs=arriving"
+   },
+   "latest": {
+    "date": "20261226",
+    "time": "0300",
+    "timeIs": "arriving",
+    "uri": "/journey/journeyresults/940gzzluksx/to/940gzzlucwr?date=20261226&time=0300&timeIs=arriving"
+   }
+  }
+ },
+ "journeyVector": {
+  "from": "1000129",
+  "to": "1000037",
+  "via": "",
+  "uri": "/journey/journeyresults/940gzzluksx/to/940gzzlucwr?date=20261225&time=1200&timeis=arriving"
+ }
+}

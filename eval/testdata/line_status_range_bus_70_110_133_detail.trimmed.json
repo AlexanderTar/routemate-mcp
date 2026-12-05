@@ -1,0 +1,1665 @@
+[
+ {
+  "id": "110",
+  "name": "110",
+  "modeName": "bus",
+  "disruptions": [],
+  "created": "2026-11-25T12:58:43.277Z",
+  "modified": "2026-11-25T12:58:43.277Z",
+  "lineStatuses": [
+   {
+    "id": 0,
+    "lineId": "110",
+    "statusSeverity": 0,
+    "statusSeverityDescription": "Special Service",
+    "reason": "Chertsey Road TW1  Routes 110  490: Road will be closed due to works nightly 21:00-05:00 4-8 December. Buses towards Hammersmith will be diverted and will miss stops between Cole Park Road and Poplar Court.",
+    "created": "0001-01-01T00:00:00",
+    "validityPeriods": [
+     {
+      "fromDate": "2026-11-16T08:59:00Z",
+      "toDate": "2026-12-08T05:00:00Z",
+      "isNow": false
+     }
+    ],
+    "disruption": {
+     "category": "PlannedWork",
+     "categoryDescription": "PlannedWork",
+     "description": "Chertsey Road TW1  Routes 110  490: Road will be closed due to works nightly 21:00-05:00 4-8 December. Buses towards Hammersmith will be diverted and will miss stops between Cole Park Road and Poplar Court.",
+     "created": "2026-11-16T08:59:00Z",
+     "affectedRoutes": [
+      {
+       "id": "265",
+       "name": "School Road - Hammersmith Bus Station",
+       "direction": "outbound",
+       "originationName": "School Road",
+       "destinationName": "Hammersmith Bus Station",
+       "isEntireRouteSection": true,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 0,
+         "stopPoint": {
+          "naptanId": "490015241B",
+          "commonName": "School Road"
+         }
+        },
+        {
+         "ordinal": 1,
+         "stopPoint": {
+          "naptanId": "490007766M",
+          "commonName": "Douglas Road"
+         }
+        },
+        {
+         "ordinal": 2,
+         "stopPoint": {
+          "naptanId": "490007573N",
+          "commonName": "Grove Road"
+         }
+        },
+        {
+         "ordinal": 3,
+         "stopPoint": {
+          "naptanId": "490008126E",
+          "commonName": "Hibernia Road"
+         }
+        },
+        {
+         "ordinal": 4,
+         "stopPoint": {
+          "naptanId": "490005798S",
+          "commonName": "Cromwell Road"
+         }
+        },
+        {
+         "ordinal": 5,
+         "stopPoint": {
+          "naptanId": "490010173S",
+          "commonName": "Nelson Road"
+         }
+        },
+        {
+         "ordinal": 6,
+         "stopPoint": {
+          "naptanId": "490012168S",
+          "commonName": "Simpson Road"
+         }
+        },
+        {
+         "ordinal": 7,
+         "stopPoint": {
+          "naptanId": "490007767S",
+          "commonName": "Godfrey Way"
+         }
+        },
+        {
+         "ordinal": 8,
+         "stopPoint": {
+          "naptanId": "490005124E",
+          "commonName": "Chester Avenue"
+         }
+        },
+        {
+         "ordinal": 9,
+         "stopPoint": {
+          "naptanId": "490005151E",
+          "commonName": "Cheyne Avenue"
+         }
+        },
+        {
+         "ordinal": 10,
+         "stopPoint": {
+          "naptanId": "490009310E",
+          "commonName": "Longford Road"
+         }
+        },
+        {
+         "ordinal": 11,
+         "stopPoint": {
+          "naptanId": "490007995Z",
+          "commonName": "Whitton Corner Health & Social Care Ctr"
+         }
+        },
+        {
+         "ordinal": 12,
+         "stopPoint": {
+          "naptanId": "490011836E",
+          "commonName": "Ryecroft Avenue"
+         }
+        },
+        {
+         "ordinal": 13,
+         "stopPoint": {
+          "naptanId": "490010866N",
+          "commonName": "Pauline Crescent"
+         }
+        },
+        {
+         "ordinal": 14,
+         "stopPoint": {
+          "naptanId": "490001336A",
+          "commonName": "Whitton Station"
+         }
+        },
+        {
+         "ordinal": 15,
+         "stopPoint": {
+          "naptanId": "490014636N",
+          "commonName": "Whitton High Street"
+         }
+        },
+        {
+         "ordinal": 16,
+         "stopPoint": {
+          "naptanId": "490014629C",
+          "commonName": "The Admiral Nelson / Whitton"
+         }
+        },
+        {
+         "ordinal": 17,
+         "stopPoint": {
+          "naptanId": "490014241E",
+          "commonName": "Warren Road"
+         }
+        },
+        {
+         "ordinal": 18,
+         "stopPoint": {
+          "naptanId": "490008869E",
+          "commonName": "Kneller Hall"
+         }
+        },
+        {
+         "ordinal": 19,
+         "stopPoint": {
+          "naptanId": "490013875E",
+          "commonName": "Tayben Avenue"
+         }
+        },
+        {
+         "ordinal": 20,
+         "stopPoint": {
+          "naptanId": "490013873W2",
+          "commonName": "Twickenham Stadium"
+         }
+        },
+        {
+         "ordinal": 21,
+         "stopPoint": {
+          "naptanId": "490002235Z",
+          "commonName": "Marlow Crescent"
+         }
+        },
+        {
+         "ordinal": 22,
+         "stopPoint": {
+          "naptanId": "490002234Z",
+          "commonName": "Cole Park Road"
+         }
+        },
+        {
+         "ordinal": 23,
+         "stopPoint": {
+          "naptanId": "490002233Z",
+          "commonName": "St Stephen's C of E Primary School"
+         }
+        },
+        {
+         "ordinal": 24,
+         "stopPoint": {
+          "naptanId": "490001270A",
+          "commonName": "St Margaret's Station"
+         }
+        },
+        {
+         "ordinal": 25,
+         "stopPoint": {
+          "naptanId": "490011922E",
+          "commonName": "Sandycoombe Road"
+         }
+        },
+        {
+         "ordinal": 26,
+         "stopPoint": {
+          "naptanId": "490011109E",
+          "commonName": "Poplar Court"
+         }
+        },
+        {
+         "ordinal": 27,
+         "stopPoint": {
+          "naptanId": "490005755E",
+          "commonName": "Cresswell Road"
+         }
+        },
+        {
+         "ordinal": 28,
+         "stopPoint": {
+          "naptanId": "490007166B",
+          "commonName": "George Street"
+         }
+        },
+        {
+         "ordinal": 29,
+         "stopPoint": {
+          "naptanId": "490013511C",
+          "commonName": "Richmond Station"
+         }
+        },
+        {
+         "ordinal": 30,
+         "stopPoint": {
+          "naptanId": "490011557E",
+          "commonName": "Richmond Circus"
+         }
+        },
+        {
+         "ordinal": 31,
+         "stopPoint": {
+          "naptanId": "490012048E",
+          "commonName": "Sheendale Road"
+         }
+        },
+        {
+         "ordinal": 32,
+         "stopPoint": {
+          "naptanId": "490009547SA",
+          "commonName": "Manor Circus"
+         }
+        },
+        {
+         "ordinal": 33,
+         "stopPoint": {
+          "naptanId": "490007080N",
+          "commonName": "Gainsborough Road"
+         }
+        },
+        {
+         "ordinal": 34,
+         "stopPoint": {
+          "naptanId": "490006220N",
+          "commonName": "Dudley Road"
+         }
+        },
+        {
+         "ordinal": 35,
+         "stopPoint": {
+          "naptanId": "490008694C",
+          "commonName": "Kew Gardens Hotel"
+         }
+        },
+        {
+         "ordinal": 36,
+         "stopPoint": {
+          "naptanId": "490000125D",
+          "commonName": "Kew Gardens Station"
+         }
+        },
+        {
+         "ordinal": 37,
+         "stopPoint": {
+          "naptanId": "490008695J",
+          "commonName": "Kew Gardens Road"
+         }
+        },
+        {
+         "ordinal": 38,
+         "stopPoint": {
+          "naptanId": "490010048L",
+          "commonName": "Mortlake Road"
+         }
+        },
+        {
+         "ordinal": 39,
+         "stopPoint": {
+          "naptanId": "490008696N",
+          "commonName": "Kew Bridge"
+         }
+        },
+        {
+         "ordinal": 40,
+         "stopPoint": {
+          "naptanId": "490001167X",
+          "commonName": "Kew Bridge Station"
+         }
+        },
+        {
+         "ordinal": 41,
+         "stopPoint": {
+          "naptanId": "490004290Q",
+          "commonName": "Brentford Fountain Leisure Centre"
+         }
+        },
+        {
+         "ordinal": 42,
+         "stopPoint": {
+          "naptanId": "490010687K",
+          "commonName": "Thorney Hedge Road"
+         }
+        },
+        {
+         "ordinal": 43,
+         "stopPoint": {
+          "naptanId": "490000094B",
+          "commonName": "Gunnersbury Station"
+         }
+        },
+        {
+         "ordinal": 44,
+         "stopPoint": {
+          "naptanId": "490005211E",
+          "commonName": "Chiswick Road"
+         }
+        },
+        {
+         "ordinal": 45,
+         "stopPoint": {
+          "naptanId": "490013848DD",
+          "commonName": "Turnham Green Church"
+         }
+        },
+        {
+         "ordinal": 46,
+         "stopPoint": {
+          "naptanId": "490005423GG",
+          "commonName": "Clifton Gardens"
+         }
+        },
+        {
+         "ordinal": 47,
+         "stopPoint": {
+          "naptanId": "490005210HH",
+          "commonName": "Windmill Road"
+         }
+        },
+        {
+         "ordinal": 48,
+         "stopPoint": {
+          "naptanId": "490013850OO",
+          "commonName": "Chiswick Lane"
+         }
+        },
+        {
+         "ordinal": 49,
+         "stopPoint": {
+          "naptanId": "490012521E",
+          "commonName": "Stamford Brook Bus Garage"
+         }
+        },
+        {
+         "ordinal": 50,
+         "stopPoint": {
+          "naptanId": "490007273M",
+          "commonName": "Goldhawk Road / Young's Corner"
+         }
+        },
+        {
+         "ordinal": 51,
+         "stopPoint": {
+          "naptanId": "490002280ZZ",
+          "commonName": "Westcroft Square"
+         }
+        },
+        {
+         "ordinal": 52,
+         "stopPoint": {
+          "naptanId": "490015027F",
+          "commonName": "Ravenscourt Park"
+         }
+        },
+        {
+         "ordinal": 53,
+         "stopPoint": {
+          "naptanId": "490005937E",
+          "commonName": "Dalling Road"
+         }
+        },
+        {
+         "ordinal": 54,
+         "stopPoint": {
+          "naptanId": "490015588E",
+          "commonName": "Lamington Street"
+         }
+        },
+        {
+         "ordinal": 55,
+         "stopPoint": {
+          "naptanId": "490007239E",
+          "commonName": "Iffley Road"
+         }
+        },
+        {
+         "ordinal": 56,
+         "stopPoint": {
+          "naptanId": "490000097T",
+          "commonName": "Hammersmith Stn / H&c and Circle Lines"
+         }
+        },
+        {
+         "ordinal": 57,
+         "stopPoint": {
+          "naptanId": "490007705J",
+          "commonName": "Hammersmith Bus Station"
+         }
+        }
+       ]
+      }
+     ],
+     "affectedStops": []
+    }
+   }
+  ],
+  "routeSections": [
+   {
+    "name": "School Road - Hammersmith Bus Station",
+    "direction": "outbound",
+    "originationName": "School Road",
+    "destinationName": "Hammersmith Bus Station",
+    "originator": "490015241B",
+    "destination": "490007705J",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Hammersmith Bus Station - Hounslow Bus Station",
+    "direction": "inbound",
+    "originationName": "Hammersmith Bus Station",
+    "destinationName": "Hounslow Bus Station",
+    "originator": "490007705C",
+    "destination": "490015241C",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   }
+  ],
+  "serviceTypes": [
+   {
+    "name": "Regular",
+    "uri": "/Line/Route?ids=110&serviceTypes=Regular"
+   }
+  ],
+  "crowding": {}
+ },
+ {
+  "id": "133",
+  "name": "133",
+  "modeName": "bus",
+  "disruptions": [],
+  "created": "2026-11-25T12:58:43.293Z",
+  "modified": "2026-11-25T12:58:43.293Z",
+  "lineStatuses": [
+   {
+    "id": 0,
+    "lineId": "133",
+    "statusSeverity": 0,
+    "statusSeverityDescription": "Special Service",
+    "reason": "KING WILLIAM STREET, City of London: Route 133 is on diversion towards Streatham only until 19:00 on 1 February 2027 due to major roadworks. Buses are diverted via New Change and Cannon Street, missing stops St Paul's Station (SY), Bank Station / Poultry (K) and King William Street / Monument Station (G).",
+    "created": "0001-01-01T00:00:00",
+    "validityPeriods": [
+     {
+      "fromDate": "2024-07-08T07:00:00Z",
+      "toDate": "2027-02-01T19:00:00Z",
+      "isNow": false
+     }
+    ],
+    "disruption": {
+     "category": "PlannedWork",
+     "categoryDescription": "PlannedWork",
+     "description": "KING WILLIAM STREET, City of London: Route 133 is on diversion towards Streatham only until 19:00 on 1 February 2027 due to major roadworks. Buses are diverted via New Change and Cannon Street, missing stops St Paul's Station (SY), Bank Station / Poultry (K) and King William Street / Monument Station (G).",
+     "created": "2024-07-06T14:55:00Z",
+     "affectedRoutes": [
+      {
+       "id": "533",
+       "name": "Procter Street - Streatham Station",
+       "direction": "inbound",
+       "originationName": "Procter Street",
+       "destinationName": "Streatham Station",
+       "isEntireRouteSection": true,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 0,
+         "stopPoint": {
+          "naptanId": "490011244J",
+          "commonName": "Procter Street"
+         }
+        },
+        {
+         "ordinal": 1,
+         "stopPoint": {
+          "naptanId": "490004514E",
+          "commonName": "Brownlow Street"
+         }
+        },
+        {
+         "ordinal": 2,
+         "stopPoint": {
+          "naptanId": "490000044E",
+          "commonName": "Chancery Lane Station"
+         }
+        },
+        {
+         "ordinal": 3,
+         "stopPoint": {
+          "naptanId": "490008275D",
+          "commonName": "Holborn Circus / Fetter Lane"
+         }
+        },
+        {
+         "ordinal": 4,
+         "stopPoint": {
+          "naptanId": "490008275K",
+          "commonName": "Holborn Circus"
+         }
+        },
+        {
+         "ordinal": 5,
+         "stopPoint": {
+          "naptanId": "490001067Q",
+          "commonName": "City Thameslink Station"
+         }
+        },
+        {
+         "ordinal": 6,
+         "stopPoint": {
+          "naptanId": "490000225S",
+          "commonName": "King Edward Street"
+         }
+        },
+        {
+         "ordinal": 7,
+         "stopPoint": {
+          "naptanId": "490010199E",
+          "commonName": "New Change / Cannon Street"
+         }
+        },
+        {
+         "ordinal": 8,
+         "stopPoint": {
+          "naptanId": "490000143E",
+          "commonName": "Mansion House Station"
+         }
+        },
+        {
+         "ordinal": 9,
+         "stopPoint": {
+          "naptanId": "490000040B",
+          "commonName": "Cannon Street Station"
+         }
+        },
+        {
+         "ordinal": 10,
+         "stopPoint": {
+          "naptanId": "490009267E",
+          "commonName": "Monument Station"
+         }
+        },
+        {
+         "ordinal": 11,
+         "stopPoint": {
+          "naptanId": "490000139Y",
+          "commonName": "London Bridge"
+         }
+        },
+        {
+         "ordinal": 12,
+         "stopPoint": {
+          "naptanId": "490013910S",
+          "commonName": "Southwark Street"
+         }
+        },
+        {
+         "ordinal": 13,
+         "stopPoint": {
+          "naptanId": "490013910H",
+          "commonName": "Union Street"
+         }
+        },
+        {
+         "ordinal": 14,
+         "stopPoint": {
+          "naptanId": "490000026A",
+          "commonName": "Borough Station"
+         }
+        },
+        {
+         "ordinal": 15,
+         "stopPoint": {
+          "naptanId": "490003548B",
+          "commonName": "Inner London Crown Court"
+         }
+        },
+        {
+         "ordinal": 16,
+         "stopPoint": {
+          "naptanId": "490000073G",
+          "commonName": "Elephant & Castle / Newington Causeway"
+         }
+        },
+        {
+         "ordinal": 17,
+         "stopPoint": {
+          "naptanId": "490000073P",
+          "commonName": "Elephant & Castle Station"
+         }
+        },
+        {
+         "ordinal": 18,
+         "stopPoint": {
+          "naptanId": "490010223S1",
+          "commonName": "Newington Butts"
+         }
+        },
+        {
+         "ordinal": 19,
+         "stopPoint": {
+          "naptanId": "490010925S",
+          "commonName": "Penton Place"
+         }
+        },
+        {
+         "ordinal": 20,
+         "stopPoint": {
+          "naptanId": "490000121S",
+          "commonName": "Kennington Station"
+         }
+        },
+        {
+         "ordinal": 21,
+         "stopPoint": {
+          "naptanId": "490008645Z",
+          "commonName": "Kennington Road"
+         }
+        },
+        {
+         "ordinal": 22,
+         "stopPoint": {
+          "naptanId": "490008642J",
+          "commonName": "St Mark's Church"
+         }
+        },
+        {
+         "ordinal": 23,
+         "stopPoint": {
+          "naptanId": "490014013S",
+          "commonName": "Vassall Road"
+         }
+        },
+        {
+         "ordinal": 24,
+         "stopPoint": {
+          "naptanId": "490007587S",
+          "commonName": "Groveway"
+         }
+        },
+        {
+         "ordinal": 25,
+         "stopPoint": {
+          "naptanId": "490009373S1",
+          "commonName": "Loughborough Road"
+         }
+        },
+        {
+         "ordinal": 26,
+         "stopPoint": {
+          "naptanId": "490014085S",
+          "commonName": "Villa Road"
+         }
+        },
+        {
+         "ordinal": 27,
+         "stopPoint": {
+          "naptanId": "490007523G",
+          "commonName": "Brixton Road / Brixton Police Station"
+         }
+        },
+        {
+         "ordinal": 28,
+         "stopPoint": {
+          "naptanId": "490000031P",
+          "commonName": "Brixton Station"
+         }
+        },
+        {
+         "ordinal": 29,
+         "stopPoint": {
+          "naptanId": "490011793S",
+          "commonName": "Rush Common"
+         }
+        },
+        {
+         "ordinal": 30,
+         "stopPoint": {
+          "naptanId": "490004362S1",
+          "commonName": "Brixton Water Lane"
+         }
+        },
+        {
+         "ordinal": 31,
+         "stopPoint": {
+          "naptanId": "490004101S",
+          "commonName": "Blenheim Gardens"
+         }
+        },
+        {
+         "ordinal": 32,
+         "stopPoint": {
+          "naptanId": "490008544S",
+          "commonName": "Jebb Avenue / Brixton Prison"
+         }
+        },
+        {
+         "ordinal": 33,
+         "stopPoint": {
+          "naptanId": "490015218S",
+          "commonName": "New Park Road"
+         }
+        },
+        {
+         "ordinal": 34,
+         "stopPoint": {
+          "naptanId": "490008310S",
+          "commonName": "Holmewood Road"
+         }
+        },
+        {
+         "ordinal": 35,
+         "stopPoint": {
+          "naptanId": "490005234S",
+          "commonName": "Streatham Hill / Christchurch Road"
+         }
+        },
+        {
+         "ordinal": 36,
+         "stopPoint": {
+          "naptanId": "490013186S",
+          "commonName": "Telford Avenue"
+         }
+        },
+        {
+         "ordinal": 37,
+         "stopPoint": {
+          "naptanId": "490001281D",
+          "commonName": "Streatham Hill Stn  / Streatham Hill"
+         }
+        },
+        {
+         "ordinal": 38,
+         "stopPoint": {
+          "naptanId": "490009076E",
+          "commonName": "Leigham Court Road"
+         }
+        },
+        {
+         "ordinal": 39,
+         "stopPoint": {
+          "naptanId": "490010078J",
+          "commonName": "Mount Ephraim Road"
+         }
+        },
+        {
+         "ordinal": 40,
+         "stopPoint": {
+          "naptanId": "490008765L",
+          "commonName": "Kingscourt Road"
+         }
+        },
+        {
+         "ordinal": 41,
+         "stopPoint": {
+          "naptanId": "490003758NA",
+          "commonName": "Becmead Avenue"
+         }
+        },
+        {
+         "ordinal": 42,
+         "stopPoint": {
+          "naptanId": "490012761U",
+          "commonName": "St Leonard's Church"
+         }
+        },
+        {
+         "ordinal": 43,
+         "stopPoint": {
+          "naptanId": "490001279W",
+          "commonName": "Streatham Station"
+         }
+        }
+       ]
+      }
+     ],
+     "affectedStops": []
+    }
+   }
+  ],
+  "routeSections": [
+   {
+    "name": "Streatham Station - Drake Street",
+    "direction": "outbound",
+    "originationName": "Streatham Station",
+    "destinationName": "Drake Street",
+    "originator": "490001279E",
+    "destination": "490002402ZW",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-21T00:00:00Z"
+   },
+   {
+    "name": "Procter Street - Streatham Station",
+    "direction": "inbound",
+    "originationName": "Procter Street",
+    "destinationName": "Streatham Station",
+    "originator": "490011244J",
+    "destination": "490001279W",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-21T00:00:00Z"
+   }
+  ],
+  "serviceTypes": [
+   {
+    "name": "Regular",
+    "uri": "/Line/Route?ids=133&serviceTypes=Regular"
+   }
+  ],
+  "crowding": {}
+ },
+ {
+  "id": "70",
+  "name": "70",
+  "modeName": "bus",
+  "disruptions": [],
+  "created": "2026-11-25T12:58:43.277Z",
+  "modified": "2026-11-25T12:58:43.277Z",
+  "lineStatuses": [
+   {
+    "id": 0,
+    "lineId": "70",
+    "statusSeverity": 0,
+    "statusSeverityDescription": "Special Service",
+    "reason": "BOLLO LANE, W3: ROUTE 70 will be on diversion from 23:00 Saturday 05 December until 06:00 Monday 07 December due to level crossing works. Towards Chiswick, buses will divert via Roslin Road, Stirling Road, Colville Road and Bollo Lane to terminate at 'Roslin Road' (Z). Towards South Kensington, buses will start service at 'Roslin Road' (R). STOPS NOT SERVED: 'Roslin Road' (M), 'Colville Road' (N), 'Stanhope Way / Acton Works' (P & Q) and 'Chiswick Business Park'. Please allow extra time for your journey.",
+    "created": "0001-01-01T00:00:00",
+    "validityPeriods": [
+     {
+      "fromDate": "2026-12-05T23:00:00Z",
+      "toDate": "2026-12-07T06:00:00Z",
+      "isNow": false
+     }
+    ],
+    "disruption": {
+     "category": "PlannedWork",
+     "categoryDescription": "PlannedWork",
+     "description": "BOLLO LANE, W3: ROUTE 70 will be on diversion from 23:00 Saturday 05 December until 06:00 Monday 07 December due to level crossing works. Towards Chiswick, buses will divert via Roslin Road, Stirling Road, Colville Road and Bollo Lane to terminate at 'Roslin Road' (Z). Towards South Kensington, buses will start service at 'Roslin Road' (R). STOPS NOT SERVED: 'Roslin Road' (M), 'Colville Road' (N), 'Stanhope Way / Acton Works' (P & Q) and 'Chiswick Business Park'. Please allow extra time for your journey.",
+     "created": "2026-11-26T08:36:00Z",
+     "affectedRoutes": [
+      {
+       "id": "2312",
+       "name": "South Kensington Station - Chiswick Business Park",
+       "direction": "inbound",
+       "originationName": "South Kensington Station",
+       "destinationName": "Chiswick Business Park",
+       "isEntireRouteSection": true,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 0,
+         "stopPoint": {
+          "naptanId": "490000212S",
+          "commonName": "South Kensington Station"
+         }
+        },
+        {
+         "ordinal": 1,
+         "stopPoint": {
+          "naptanId": "490011324W",
+          "commonName": "Queensberry Place"
+         }
+        },
+        {
+         "ordinal": 2,
+         "stopPoint": {
+          "naptanId": "490005797N",
+          "commonName": "Natural History Museum / Cromwell Road"
+         }
+        },
+        {
+         "ordinal": 3,
+         "stopPoint": {
+          "naptanId": "490006552N",
+          "commonName": "Imperial College / Elvaston Place"
+         }
+        },
+        {
+         "ordinal": 4,
+         "stopPoint": {
+          "naptanId": "490011334W",
+          "commonName": "Kensington Road / Royal Albert Hall"
+         }
+        },
+        {
+         "ordinal": 5,
+         "stopPoint": {
+          "naptanId": "490010728W",
+          "commonName": "Palace Gate"
+         }
+        },
+        {
+         "ordinal": 6,
+         "stopPoint": {
+          "naptanId": "490011761N",
+          "commonName": "Kensington Palace"
+         }
+        },
+        {
+         "ordinal": 7,
+         "stopPoint": {
+          "naptanId": "490008288H",
+          "commonName": "Kensington Church Street / Holland St"
+         }
+        },
+        {
+         "ordinal": 8,
+         "stopPoint": {
+          "naptanId": "490012055N",
+          "commonName": "Sheffield Terrace"
+         }
+        },
+        {
+         "ordinal": 9,
+         "stopPoint": {
+          "naptanId": "490000167F",
+          "commonName": "Notting Hill Gate Station"
+         }
+        },
+        {
+         "ordinal": 10,
+         "stopPoint": {
+          "naptanId": "490015463M",
+          "commonName": "Palace Garden"
+         }
+        },
+        {
+         "ordinal": 11,
+         "stopPoint": {
+          "naptanId": "490010632T",
+          "commonName": "Orme Square"
+         }
+        },
+        {
+         "ordinal": 12,
+         "stopPoint": {
+          "naptanId": "490000187B",
+          "commonName": "Queensway Station"
+         }
+        },
+        {
+         "ordinal": 13,
+         "stopPoint": {
+          "naptanId": "490000018P",
+          "commonName": "Bayswater Station"
+         }
+        },
+        {
+         "ordinal": 14,
+         "stopPoint": {
+          "naptanId": "490011365G",
+          "commonName": "Westbourne Grove / Queensway"
+         }
+        },
+        {
+         "ordinal": 15,
+         "stopPoint": {
+          "naptanId": "490014402A",
+          "commonName": "Artesian Road"
+         }
+        },
+        {
+         "ordinal": 16,
+         "stopPoint": {
+          "naptanId": "490012948N",
+          "commonName": "St Stephens Gardens"
+         }
+        },
+        {
+         "ordinal": 17,
+         "stopPoint": {
+          "naptanId": "490007420M",
+          "commonName": "Great Western Road"
+         }
+        },
+        {
+         "ordinal": 18,
+         "stopPoint": {
+          "naptanId": "490011158W",
+          "commonName": "Powis Gardens"
+         }
+        },
+        {
+         "ordinal": 19,
+         "stopPoint": {
+          "naptanId": "490011137W",
+          "commonName": "Portobello Road"
+         }
+        },
+        {
+         "ordinal": 20,
+         "stopPoint": {
+          "naptanId": "490000131A",
+          "commonName": "Ladbroke Grove Station"
+         }
+        },
+        {
+         "ordinal": 21,
+         "stopPoint": {
+          "naptanId": "490005139D",
+          "commonName": "Chesterton Road"
+         }
+        },
+        {
+         "ordinal": 22,
+         "stopPoint": {
+          "naptanId": "490008898F",
+          "commonName": "St Charles Square"
+         }
+        },
+        {
+         "ordinal": 23,
+         "stopPoint": {
+          "naptanId": "490003619M",
+          "commonName": "Barlby Road"
+         }
+        },
+        {
+         "ordinal": 24,
+         "stopPoint": {
+          "naptanId": "490004737R",
+          "commonName": "Kensal House"
+         }
+        },
+        {
+         "ordinal": 25,
+         "stopPoint": {
+          "naptanId": "490008897T",
+          "commonName": "Ladbroke Grove Sainsbury's"
+         }
+        },
+        {
+         "ordinal": 26,
+         "stopPoint": {
+          "naptanId": "490004737S",
+          "commonName": "Kensal House"
+         }
+        },
+        {
+         "ordinal": 27,
+         "stopPoint": {
+          "naptanId": "490003618Q",
+          "commonName": "Barlby Gardens"
+         }
+        },
+        {
+         "ordinal": 28,
+         "stopPoint": {
+          "naptanId": "490005936W",
+          "commonName": "Dalgarno Gardens"
+         }
+        },
+        {
+         "ordinal": 29,
+         "stopPoint": {
+          "naptanId": "490008175W",
+          "commonName": "Highlever Road"
+         }
+        },
+        {
+         "ordinal": 30,
+         "stopPoint": {
+          "naptanId": "490011962W",
+          "commonName": "North Pole Road"
+         }
+        },
+        {
+         "ordinal": 31,
+         "stopPoint": {
+          "naptanId": "490004895S",
+          "commonName": "Caverswall Street"
+         }
+        },
+        {
+         "ordinal": 32,
+         "stopPoint": {
+          "naptanId": "490014869W",
+          "commonName": "Du Cane Road / Wood Lane"
+         }
+        },
+        {
+         "ordinal": 33,
+         "stopPoint": {
+          "naptanId": "490007707FF",
+          "commonName": "Hammersmith Hospital"
+         }
+        },
+        {
+         "ordinal": 34,
+         "stopPoint": {
+          "naptanId": "490014971G",
+          "commonName": "Wulfstan Street"
+         }
+        },
+        {
+         "ordinal": 35,
+         "stopPoint": {
+          "naptanId": "490000065H",
+          "commonName": "East Acton Station"
+         }
+        },
+        {
+         "ordinal": 36,
+         "stopPoint": {
+          "naptanId": "490014446I",
+          "commonName": "Westway"
+         }
+        },
+        {
+         "ordinal": 37,
+         "stopPoint": {
+          "naptanId": "490011937J",
+          "commonName": "East Acton Lane / Old Oak Road"
+         }
+        },
+        {
+         "ordinal": 38,
+         "stopPoint": {
+          "naptanId": "490008744X",
+          "commonName": "King Fahad Academy"
+         }
+        },
+        {
+         "ordinal": 39,
+         "stopPoint": {
+          "naptanId": "490012067W",
+          "commonName": "Beechwood Grove"
+         }
+        },
+        {
+         "ordinal": 40,
+         "stopPoint": {
+          "naptanId": "490012016S",
+          "commonName": "Shaa Road"
+         }
+        },
+        {
+         "ordinal": 41,
+         "stopPoint": {
+          "naptanId": "490015431S",
+          "commonName": "Acton Park / Greenview Close"
+         }
+        },
+        {
+         "ordinal": 42,
+         "stopPoint": {
+          "naptanId": "490003084W",
+          "commonName": "Acton Park"
+         }
+        },
+        {
+         "ordinal": 43,
+         "stopPoint": {
+          "naptanId": "490001002J",
+          "commonName": "Acton Central Station"
+         }
+        },
+        {
+         "ordinal": 44,
+         "stopPoint": {
+          "naptanId": "490003083G",
+          "commonName": "Acton Old Town Hall"
+         }
+        },
+        {
+         "ordinal": 45,
+         "stopPoint": {
+          "naptanId": "490007604C",
+          "commonName": "Steyne Road"
+         }
+        },
+        {
+         "ordinal": 46,
+         "stopPoint": {
+          "naptanId": "490003077P",
+          "commonName": "Mill Hill Road"
+         }
+        },
+        {
+         "ordinal": 47,
+         "stopPoint": {
+          "naptanId": "490020303S",
+          "commonName": "Acton Town Station  / Enfield Road"
+         }
+        },
+        {
+         "ordinal": 48,
+         "stopPoint": {
+          "naptanId": "490011708S",
+          "commonName": "Roslin Road"
+         }
+        },
+        {
+         "ordinal": 49,
+         "stopPoint": {
+          "naptanId": "490015590S",
+          "commonName": "Colville Road"
+         }
+        },
+        {
+         "ordinal": 50,
+         "stopPoint": {
+          "naptanId": "490015579S",
+          "commonName": "Stanhope Way / Acton Works"
+         }
+        },
+        {
+         "ordinal": 51,
+         "stopPoint": {
+          "naptanId": "490020107N",
+          "commonName": "Chiswick Business Park"
+         }
+        }
+       ]
+      },
+      {
+       "id": "2315",
+       "name": "Chiswick Business Park - Queensberry Place",
+       "direction": "outbound",
+       "originationName": "Chiswick Business Park",
+       "destinationName": "Queensberry Place",
+       "isEntireRouteSection": true,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 0,
+         "stopPoint": {
+          "naptanId": "490020325E",
+          "commonName": "Chiswick Business Park"
+         }
+        },
+        {
+         "ordinal": 1,
+         "stopPoint": {
+          "naptanId": "490015579N",
+          "commonName": "Stanhope Way / Acton Works"
+         }
+        },
+        {
+         "ordinal": 2,
+         "stopPoint": {
+          "naptanId": "490011708N1",
+          "commonName": "Roslin Road"
+         }
+        },
+        {
+         "ordinal": 3,
+         "stopPoint": {
+          "naptanId": "490000002B",
+          "commonName": "Acton Town Station"
+         }
+        },
+        {
+         "ordinal": 4,
+         "stopPoint": {
+          "naptanId": "490003077T",
+          "commonName": "Hillcrest Road"
+         }
+        },
+        {
+         "ordinal": 5,
+         "stopPoint": {
+          "naptanId": "490003075Q",
+          "commonName": "Acton Fire Station"
+         }
+        },
+        {
+         "ordinal": 6,
+         "stopPoint": {
+          "naptanId": "490008835D",
+          "commonName": "King Street"
+         }
+        },
+        {
+         "ordinal": 7,
+         "stopPoint": {
+          "naptanId": "490003083F",
+          "commonName": "Acton Old Town Hall"
+         }
+        },
+        {
+         "ordinal": 8,
+         "stopPoint": {
+          "naptanId": "490001002H",
+          "commonName": "Acton Central Station"
+         }
+        },
+        {
+         "ordinal": 9,
+         "stopPoint": {
+          "naptanId": "490003084E",
+          "commonName": "Acton Park"
+         }
+        },
+        {
+         "ordinal": 10,
+         "stopPoint": {
+          "naptanId": "490015431N",
+          "commonName": "Acton Park / Greenview Close"
+         }
+        },
+        {
+         "ordinal": 11,
+         "stopPoint": {
+          "naptanId": "490007275N",
+          "commonName": "Goldsmith Close"
+         }
+        },
+        {
+         "ordinal": 12,
+         "stopPoint": {
+          "naptanId": "490012016N",
+          "commonName": "Shaa Road"
+         }
+        },
+        {
+         "ordinal": 13,
+         "stopPoint": {
+          "naptanId": "490012067E",
+          "commonName": "Glendun Road"
+         }
+        },
+        {
+         "ordinal": 14,
+         "stopPoint": {
+          "naptanId": "490014446K",
+          "commonName": "Old Oak Common Lane / Savoy Circus"
+         }
+        },
+        {
+         "ordinal": 15,
+         "stopPoint": {
+          "naptanId": "490000065C",
+          "commonName": "East Acton Station / Fitzneal Street"
+         }
+        },
+        {
+         "ordinal": 16,
+         "stopPoint": {
+          "naptanId": "490014971D",
+          "commonName": "Wulfstan Street"
+         }
+        },
+        {
+         "ordinal": 17,
+         "stopPoint": {
+          "naptanId": "490007707E",
+          "commonName": "Hammersmith Hospital"
+         }
+        },
+        {
+         "ordinal": 18,
+         "stopPoint": {
+          "naptanId": "490014869E",
+          "commonName": "Du Cane Road / Wood Lane"
+         }
+        },
+        {
+         "ordinal": 19,
+         "stopPoint": {
+          "naptanId": "490010398N",
+          "commonName": "North Pole Road"
+         }
+        },
+        {
+         "ordinal": 20,
+         "stopPoint": {
+          "naptanId": "490011962E",
+          "commonName": "North Pole Road / Scrubs Lane"
+         }
+        },
+        {
+         "ordinal": 21,
+         "stopPoint": {
+          "naptanId": "490008175E",
+          "commonName": "Highlever Road"
+         }
+        },
+        {
+         "ordinal": 22,
+         "stopPoint": {
+          "naptanId": "490005936E",
+          "commonName": "Dalgarno Gardens"
+         }
+        },
+        {
+         "ordinal": 23,
+         "stopPoint": {
+          "naptanId": "490003618P",
+          "commonName": "Barlby Gardens"
+         }
+        },
+        {
+         "ordinal": 24,
+         "stopPoint": {
+          "naptanId": "490004737R",
+          "commonName": "Kensal House"
+         }
+        },
+        {
+         "ordinal": 25,
+         "stopPoint": {
+          "naptanId": "490008897U",
+          "commonName": "Ladbroke Grove Sainsbury's"
+         }
+        },
+        {
+         "ordinal": 26,
+         "stopPoint": {
+          "naptanId": "490004737S",
+          "commonName": "Kensal House"
+         }
+        },
+        {
+         "ordinal": 27,
+         "stopPoint": {
+          "naptanId": "490003619N",
+          "commonName": "Barlby Road"
+         }
+        },
+        {
+         "ordinal": 28,
+         "stopPoint": {
+          "naptanId": "490008898E",
+          "commonName": "St Charles Square"
+         }
+        },
+        {
+         "ordinal": 29,
+         "stopPoint": {
+          "naptanId": "490005139C",
+          "commonName": "Chesterton Road"
+         }
+        },
+        {
+         "ordinal": 30,
+         "stopPoint": {
+          "naptanId": "490000131B",
+          "commonName": "Ladbroke Grove Station"
+         }
+        },
+        {
+         "ordinal": 31,
+         "stopPoint": {
+          "naptanId": "490011137E1",
+          "commonName": "Portobello Road"
+         }
+        },
+        {
+         "ordinal": 32,
+         "stopPoint": {
+          "naptanId": "490011158E",
+          "commonName": "Powis Gardens"
+         }
+        },
+        {
+         "ordinal": 33,
+         "stopPoint": {
+          "naptanId": "490008697N",
+          "commonName": "Shrewsbury Road / Brunel Estate"
+         }
+        },
+        {
+         "ordinal": 34,
+         "stopPoint": {
+          "naptanId": "490012948S",
+          "commonName": "St Stephens Gardens"
+         }
+        },
+        {
+         "ordinal": 35,
+         "stopPoint": {
+          "naptanId": "490014402E",
+          "commonName": "Chepstow Road / Westbourne Grove"
+         }
+        },
+        {
+         "ordinal": 36,
+         "stopPoint": {
+          "naptanId": "490008492S",
+          "commonName": "Inverness Terrace"
+         }
+        },
+        {
+         "ordinal": 37,
+         "stopPoint": {
+          "naptanId": "490000187A",
+          "commonName": "Queensway Station"
+         }
+        },
+        {
+         "ordinal": 38,
+         "stopPoint": {
+          "naptanId": "490010727W",
+          "commonName": "Palace Court"
+         }
+        },
+        {
+         "ordinal": 39,
+         "stopPoint": {
+          "naptanId": "490000167K",
+          "commonName": "Palace Gardens Terr / Notting Hill Gte"
+         }
+        },
+        {
+         "ordinal": 40,
+         "stopPoint": {
+          "naptanId": "490012055S",
+          "commonName": "Sheffield Terrace"
+         }
+        },
+        {
+         "ordinal": 41,
+         "stopPoint": {
+          "naptanId": "490010536K",
+          "commonName": "York House Place / Kensington High St"
+         }
+        },
+        {
+         "ordinal": 42,
+         "stopPoint": {
+          "naptanId": "490011761M",
+          "commonName": "Kensington Palace"
+         }
+        },
+        {
+         "ordinal": 43,
+         "stopPoint": {
+          "naptanId": "490010728E",
+          "commonName": "Palace Gate"
+         }
+        },
+        {
+         "ordinal": 44,
+         "stopPoint": {
+          "naptanId": "490011334E2",
+          "commonName": "Kensington Road / Royal Albert Hall"
+         }
+        },
+        {
+         "ordinal": 45,
+         "stopPoint": {
+          "naptanId": "490011193S",
+          "commonName": "Prince Consort Road"
+         }
+        },
+        {
+         "ordinal": 46,
+         "stopPoint": {
+          "naptanId": "49003182RT",
+          "commonName": "Imperial College / Queens Gate Terrace"
+         }
+        },
+        {
+         "ordinal": 47,
+         "stopPoint": {
+          "naptanId": "490005797S",
+          "commonName": "Natural History Museum / Cromwell Road"
+         }
+        },
+        {
+         "ordinal": 48,
+         "stopPoint": {
+          "naptanId": "490007839E",
+          "commonName": "Harrington Road"
+         }
+        },
+        {
+         "ordinal": 49,
+         "stopPoint": {
+          "naptanId": "490011324C",
+          "commonName": "Queensberry Place"
+         }
+        }
+       ]
+      }
+     ],
+     "affectedStops": []
+    }
+   }
+  ],
+  "routeSections": [
+   {
+    "name": "South Kensington Station - Chiswick Business Park",
+    "direction": "inbound",
+    "originationName": "South Kensington Station",
+    "destinationName": "Chiswick Business Park",
+    "originator": "490000212S",
+    "destination": "490020107N",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Chiswick Business Park - Queensberry Place",
+    "direction": "outbound",
+    "originationName": "Chiswick Business Park",
+    "destinationName": "Queensberry Place",
+    "originator": "490020325E",
+    "destination": "490011324C",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   }
+  ],
+  "serviceTypes": [
+   {
+    "name": "Regular",
+    "uri": "/Line/Route?ids=70&serviceTypes=Regular"
+   }
+  ],
+  "crowding": {}
+ }
+]

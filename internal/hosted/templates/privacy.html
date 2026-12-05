@@ -1,0 +1,51 @@
+{{define "main"}}{{$site := .Site}}<article class="card prose-card">
+<h1 class="h1">Privacy policy</h1>
+<p class="muted" style="margin-top:var(--space-2)">Effective {{$site.Effective}}</p>
+<div class="summary-box"><h2 class="h3">In short</h2><ul>
+<li>We keep your sign-in email, your plan, and the apps and API keys you connect.</li>
+<li>Places and journeys go to TfL to be answered; <a href="#s3">section 3</a> says what we keep.</li>
+<li>Stripe handles payments; we never see your card.</li>
+<li>Delete your account at any time, and your account data goes with it.</li>
+</ul></div>
+<nav class="toc" aria-label="Contents"><strong>Contents</strong><ol><li><a href="#s1">Who we are</a></li><li><a href="#s2">What we collect</a></li><li><a href="#s3">Places and journeys</a></li><li><a href="#s4">Sign-in providers</a></li><li><a href="#s5">Payments</a></li><li><a href="#s6">Where your data is stored</a></li><li><a href="#s7">Requests from public authorities</a></li><li><a href="#s8">How long we keep data</a></li><li><a href="#s9">Your rights</a></li><li><a href="#s10">Contact</a></li></ol></nav>
+<div class="prose">
+<h2 id="s1">1. Who we are</h2>
+<p>{{$site.Name}} is run by Endurance Intelligence Ltd, a company registered in England and Wales (company number 16803435), whose registered office is at 3rd Floor, 86&#8209;90 Paul Street, London, England, EC2A 4NE. It is an independent service that gives AI assistants journey planning for London. It is not affiliated with or endorsed by Transport for London. This policy covers the hosted service at {{$site.Host}}. If you run the open-source server yourself, we receive nothing from it.</p>
+<p>Endurance Intelligence Ltd decides how the data described here is used, which makes it the controller under UK data protection law. “We” and “us” in this policy mean Endurance Intelligence Ltd.</p>
+<h2 id="s2">2. What we collect</h2>
+<ul>
+<li>Your sign-in email address, and an identifier from the sign-in provider.</li>
+<li>Your plan: its status, whether it is monthly or yearly, its renewal date, and the Stripe identifiers that link to it.</li>
+<li>The apps you connect, and when you connected them.</li>
+<li>Your API keys' names, and when they were created and last used. We keep only a fingerprint of each key, token, session, and sign-in link, never the secret itself.</li>
+<li>A request log with the method, address path, outcome, and duration of each request. Keys, tokens, places, and coordinates are removed before a line is written.</li>
+</ul>
+<p>We use cookies only to keep you signed in and to protect forms. We run no analytics and no advertising.</p>
+<p>We use this data to provide the service you ask for (our contract with you), and to keep it secure and fair to use (our legitimate interest).</p>
+<h2 id="s3">3. Places and journeys</h2>
+<p>When your assistant asks about a trip, a stop, or a station, the places and times are sent to Transport for London (TfL) to be answered. Your assistant keeps its own record of the conversation, under its own privacy policy. To let your assistant re-check a route, the lines, stations, stops, and times of a planned journey are kept in server memory for up to 2 hours. A start or end at a station or stop is kept as that stop, while a home address, postcode, or coordinates are not. They are never written to disk or logs and are lost when the server restarts.</p>
+<h2 id="s4">4. Sign-in providers</h2>
+<p>Sign in with Apple and Sign in with Google are provided by Apple and Google, which process your sign-in under their own policies. Google's Firebase service verifies who you are and tells us your email address. Email sign-in links are delivered by Resend, which sends them for us.</p>
+<h2 id="s5">5. Payments</h2>
+<p>Stripe is the seller of record. You enter your payment details on Stripe's pages, so we never see your card. Stripe tells us the state of your subscription, and keeps its own payment records as the law requires.</p>
+<h2 id="s6">6. Where your data is stored</h2>
+<p>Our server and database run on Railway in its EU West region (Amsterdam, Netherlands), so your account data is held in the EU.</p>
+<p>Google, for Firebase Authentication, and Stripe process data in the US. Both are certified under the UK Extension to the EU-US Data Privacy Framework, which is the basis for those transfers.</p>
+<p>Resend sends sign-in emails from its EU region. Journey queries go to Transport for London's open data API in the UK.</p>
+<h2 id="s7">7. Requests from public authorities</h2>
+<p>We disclose your data to a public authority, such as the police or a court, only where the law requires us to. For each request we:</p>
+<ul>
+<li>check that it is lawful and properly issued;</li>
+<li>challenge or refuse a request that is unlawful, too broad, or has no valid legal basis;</li>
+<li>disclose only the minimum data needed to comply;</li>
+<li>keep a record of the request, our response, and our legal reasoning;</li>
+<li>tell you about it, where the law allows us to.</li>
+</ul>
+<h2 id="s8">8. How long we keep data</h2>
+<p>We keep account data until you delete your account. Planned routes are kept in memory for up to 2 hours. Sign-in sessions end after 30 days. An email sign-in link works for one hour; the record of it stays until you delete your account. Deleting your account removes your account, connected apps, keys, and sign-in records at once. Copies in backups and logs are removed as they expire.</p>
+<h2 id="s9">9. Your rights</h2>
+<p>Under UK data protection law you can ask to see, correct, export, or delete your data, and you can object to or restrict how we use it. You can delete your account yourself on your <a href="/account">account page</a>. For anything else, email <a href="mailto:{{$site.PrivacyEmail}}">{{$site.PrivacyEmail}}</a>. You can also complain to the Information Commissioner's Office at ico.org.uk.</p>
+<h2 id="s10">10. Contact</h2>
+<p>Email <a href="mailto:{{$site.PrivacyEmail}}">{{$site.PrivacyEmail}}</a> about this policy or your data.</p>
+</div>
+</article>{{end}}

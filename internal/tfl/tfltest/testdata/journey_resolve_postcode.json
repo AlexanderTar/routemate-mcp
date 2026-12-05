@@ -1,0 +1,20 @@
+{
+ "journeys": [
+  {
+   "legs": [
+    {
+     "departurePoint": {
+      "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+      "platformName": "",
+      "icsCode": "99999997",
+      "commonName": "SE1 9SG",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.504961831706005,
+      "lon": -0.087650639942
+     }
+    }
+   ]
+  }
+ ]
+}

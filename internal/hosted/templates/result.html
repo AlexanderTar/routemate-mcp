@@ -1,0 +1,8 @@
+{{define "main"}}{{$site := .Site}}{{with .Body}}<div class="card result">
+<div class="result-icon{{with .Tone}} result-icon--{{.}}{{end}}">{{icon .Icon}}</div>
+<h1 class="h2">{{.Title}}</h1>
+<p class="lede">{{.Lede}}</p>
+{{with .Facts}}<dl class="facts">{{range .}}<dt>{{.Label}}</dt><dd>{{.Value}}</dd>{{end}}</dl>{{end}}
+{{- with .Actions}}<div class="btn-row">{{range .}}<a class="btn {{.Class}}" href="{{.URL}}">{{with .Icon}}{{icon .}}{{end}}{{.Label}}{{with .After}} {{icon .}}{{end}}</a>{{end}}</div>{{end}}
+{{- if or .Hint .Contact}}<p class="hint">{{.Hint}}{{if .Contact}} <a href="mailto:{{$site.SupportEmail}}">{{$site.SupportEmail}}</a> with the time you paid.{{end}}</p>{{end}}
+</div>{{end}}{{end}}

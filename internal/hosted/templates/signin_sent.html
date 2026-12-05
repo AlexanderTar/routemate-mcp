@@ -1,0 +1,14 @@
+{{define "main"}}{{with .Body}}<div class="card result">
+<div class="result-icon">{{icon "mail"}}</div>
+<h1 class="h2">Check your email</h1>
+<p class="lede">If <strong>{{.Email}}</strong> can receive a sign-in link, it is on its way. Open it on this device to finish signing in.</p>
+<p class="hint">The link works once and expires in 1 hour. Not there after a minute? Check your spam or junk folder.</p>
+<form method="post" action="/signin/email" class="btn-row" style="justify-content:center;margin-top:var(--space-6)">
+<input type="hidden" name="csrf_token" value="{{.CSRF}}">
+<input type="hidden" name="next" value="{{.Next}}">
+<input type="hidden" name="email" value="{{.Email}}">
+<button class="btn btn--secondary" type="submit"{{if .Disabled}} disabled{{end}}>{{icon "refresh"}}Send it again</button>
+<a class="btn btn--ghost" href="/signin">Use a different email</a>
+</form>
+{{if .Disabled}}<p class="hint" style="text-align:center">You can ask for another link in about a minute.</p>{{end}}
+</div>{{end}}{{end}}

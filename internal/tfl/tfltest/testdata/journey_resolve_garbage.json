@@ -1,0 +1,342 @@
+{
+ "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.DisambiguationResult, Tfl.Api.Presentation.Entities",
+ "toLocationDisambiguation": {
+  "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Disambiguation, Tfl.Api.Presentation.Entities",
+  "matchStatus": "identified"
+ },
+ "fromLocationDisambiguation": {
+  "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Disambiguation, Tfl.Api.Presentation.Entities",
+  "disambiguationOptions": [
+   {
+    "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.DisambiguationOption, Tfl.Api.Presentation.Entities",
+    "parameterValue": "51.506044492475,-0.211557946964",
+    "uri": "/journey/journeyresults/51.506044492475,-0.211557946964/to/940gzzluksx",
+    "place": {
+     "$type": "Tfl.Api.Presentation.Entities.Place, Tfl.Api.Presentation.Entities",
+     "url": "/Place/",
+     "commonName": "Royal Borough of Kensington and Chelsea, Norland Place School",
+     "placeType": "PointOfInterest",
+     "additionalProperties": [],
+     "lat": 51.506044492475006,
+     "lon": -0.21155794696400002
+    },
+    "matchQuality": 576
+   },
+   {
+    "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.DisambiguationOption, Tfl.Api.Presentation.Entities",
+    "parameterValue": "51.590090835636,-0.223041822135",
+    "uri": "/journey/journeyresults/51.590090835636,-0.223041822135/to/940gzzluksx",
+    "place": {
+     "$type": "Tfl.Api.Presentation.Entities.Place, Tfl.Api.Presentation.Entities",
+     "url": "/Place/",
+     "commonName": "Barnet, SUNNY PLACE",
+     "placeType": "StopPoint",
+     "additionalProperties": [],
+     "lat": 51.590090835636,
+     "lon": -0.22304182213499998
+    },
+    "matchQuality": 564
+   },
+   {
+    "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.DisambiguationOption, Tfl.Api.Presentation.Entities",
+    "parameterValue": "51.514205983813,-0.172815264016",
+    "uri": "/journey/journeyresults/51.514205983813,-0.172815264016/to/940gzzluksx",
+    "place": {
+     "$type": "Tfl.Api.Presentation.Entities.Place, Tfl.Api.Presentation.Entities",
+     "url": "/Place/",
+     "commonName": "Westminster (London), SUSSEX PLACE",
+     "placeType": "StopPoint",
+     "additionalProperties": [],
+     "lat": 51.514205983813,
+     "lon": -0.172815264016
+    },
+    "matchQuality": 560
+   },
+   {
+    "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.DisambiguationOption, Tfl.Api.Presentation.Entities",
+    "parameterValue": "51.449776145495,-0.13014017057",
+    "uri": "/journey/journeyresults/51.449776145495,-0.13014017057/to/940gzzluksx",
+    "place": {
+     "$type": "Tfl.Api.Presentation.Entities.Place, Tfl.Api.Presentation.Entities",
+     "url": "/Place/",
+     "commonName": "Lambeth, NOTLEY PLACE",
+     "placeType": "StopPoint",
+     "additionalProperties": [],
+     "lat": 51.449776145495,
+     "lon": -0.13014017057
+    },
+    "matchQuality": 560
+   },
+   {
+    "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.DisambiguationOption, Tfl.Api.Presentation.Entities",
+    "parameterValue": "51.511884139031,-0.033691379139",
+    "uri": "/journey/journeyresults/51.511884139031,-0.033691379139/to/940gzzluksx",
+    "place": {
+     "$type": "Tfl.Api.Presentation.Entities.Place, Tfl.Api.Presentation.Entities",
+     "url": "/Place/",
+     "commonName": "Stepney (London), NORWAY PLACE",
+     "placeType": "StopPoint",
+     "additionalProperties": [],
+     "lat": 51.511884139031004,
+     "lon": -0.033691379139
+    },
+    "matchQuality": 560
+   },
+   {
+    "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.DisambiguationOption, Tfl.Api.Presentation.Entities",
+    "parameterValue": "51.484948537919,0.116256291745",
+    "uri": "/journey/journeyresults/51.484948537919,0.116256291745/to/940gzzluksx",
+    "place": {
+     "$type": "Tfl.Api.Presentation.Entities.Place, Tfl.Api.Presentation.Entities",
+     "url": "/Place/",
+     "commonName": "Greenwich (London), SUFFOLK PLACE",
+     "placeType": "StopPoint",
+     "additionalProperties": [],
+     "lat": 51.484948537919,
+     "lon": 0.11625629174499999
+    },
+    "matchQuality": 557
+   },
+   {
+    "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.DisambiguationOption, Tfl.Api.Presentation.Entities",
+    "parameterValue": "1010432",
+    "uri": "/journey/journeyresults/1010432/to/940gzzluksx",
+    "place": {
+     "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+     "naptanId": "490G00010432",
+     "modes": [
+      "bus"
+     ],
+     "icsCode": "1010432",
+     "stopType": "stop",
+     "url": "/StopPoint/490G00010432",
+     "commonName": "Thamesmead South, Northwood Place",
+     "placeType": "StopPoint",
+     "additionalProperties": [],
+     "lat": 51.493896486534,
+     "lon": 0.13806430434199998
+    },
+    "matchQuality": 551
+   },
+   {
+    "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.DisambiguationOption, Tfl.Api.Presentation.Entities",
+    "parameterValue": "51.476651055918,0.024944910427",
+    "uri": "/journey/journeyresults/51.476651055918,0.024944910427/to/940gzzluksx",
+    "place": {
+     "$type": "Tfl.Api.Presentation.Entities.Place, Tfl.Api.Presentation.Entities",
+     "url": "/Place/",
+     "commonName": "Greenwich (London), SUNFIELDS PLACE",
+     "placeType": "StopPoint",
+     "additionalProperties": [],
+     "lat": 51.476651055918,
+     "lon": 0.024944910427
+    },
+    "matchQuality": 551
+   },
+   {
+    "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.DisambiguationOption, Tfl.Api.Presentation.Entities",
+    "parameterValue": "51.506738487123,-0.017024170885",
+    "uri": "/journey/journeyresults/51.506738487123,-0.017024170885/to/940gzzluksx",
+    "place": {
+     "$type": "Tfl.Api.Presentation.Entities.Place, Tfl.Api.Presentation.Entities",
+     "url": "/Place/",
+     "commonName": "Stepney (London), NORTH QUAY PLACE",
+     "placeType": "StopPoint",
+     "additionalProperties": [],
+     "lat": 51.506738487122995,
+     "lon": -0.017024170885
+    },
+    "matchQuality": 543
+   },
+   {
+    "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.DisambiguationOption, Tfl.Api.Presentation.Entities",
+    "parameterValue": "51.491772751869,-0.142669088396",
+    "uri": "/journey/journeyresults/51.491772751869,-0.142669088396/to/940gzzluksx",
+    "place": {
+     "$type": "Tfl.Api.Presentation.Entities.Place, Tfl.Api.Presentation.Entities",
+     "url": "/Place/",
+     "commonName": "Westminster (London), WARWICK PLACE NORTH",
+     "placeType": "StopPoint",
+     "additionalProperties": [],
+     "lat": 51.491772751869,
+     "lon": -0.142669088396
+    },
+    "matchQuality": 537
+   },
+   {
+    "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.DisambiguationOption, Tfl.Api.Presentation.Entities",
+    "parameterValue": "51.501650031454,-0.157713289398",
+    "uri": "/journey/journeyresults/51.501650031454,-0.157713289398/to/940gzzluksx",
+    "place": {
+     "$type": "Tfl.Api.Presentation.Entities.Place, Tfl.Api.Presentation.Entities",
+     "url": "/Place/",
+     "commonName": "Westminster (London), KINNERTON PLACE NORTH",
+     "placeType": "StopPoint",
+     "additionalProperties": [],
+     "lat": 51.501650031454,
+     "lon": -0.157713289398
+    },
+    "matchQuality": 534
+   },
+   {
+    "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.DisambiguationOption, Tfl.Api.Presentation.Entities",
+    "parameterValue": "51.42494831178,-0.339161653101",
+    "uri": "/journey/journeyresults/51.42494831178,-0.339161653101/to/940gzzluksx",
+    "place": {
+     "$type": "Tfl.Api.Presentation.Entities.Place, Tfl.Api.Presentation.Entities",
+     "url": "/Place/",
+     "commonName": "Richmond (London), NORTH PLACE",
+     "placeType": "StopPoint",
+     "additionalProperties": [],
+     "lat": 51.42494831178,
+     "lon": -0.339161653101
+    },
+    "matchQuality": 491
+   },
+   {
+    "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.DisambiguationOption, Tfl.Api.Presentation.Entities",
+    "parameterValue": "51.418041668457,-0.167750162686",
+    "uri": "/journey/journeyresults/51.418041668457,-0.167750162686/to/940gzzluksx",
+    "place": {
+     "$type": "Tfl.Api.Presentation.Entities.Place, Tfl.Api.Presentation.Entities",
+     "url": "/Place/",
+     "commonName": "Merton (London), NORTH PLACE",
+     "placeType": "StopPoint",
+     "additionalProperties": [],
+     "lat": 51.418041668457,
+     "lon": -0.167750162686
+    },
+    "matchQuality": 491
+   },
+   {
+    "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.DisambiguationOption, Tfl.Api.Presentation.Entities",
+    "parameterValue": "1013048",
+    "uri": "/journey/journeyresults/1013048/to/940gzzluksx",
+    "place": {
+     "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+     "naptanId": "037G0308",
+     "modes": [
+      "bus"
+     ],
+     "icsCode": "1013048",
+     "stopType": "stop",
+     "url": "/StopPoint/037G0308",
+     "commonName": "London, Sussex Place",
+     "placeType": "StopPoint",
+     "additionalProperties": [],
+     "lat": 51.506330430767,
+     "lon": -0.578079264175
+    },
+    "matchQuality": 487
+   },
+   {
+    "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.DisambiguationOption, Tfl.Api.Presentation.Entities",
+    "parameterValue": "51.452670090974,-0.148732749548",
+    "uri": "/journey/journeyresults/51.452670090974,-0.148732749548/to/940gzzluksx",
+    "place": {
+     "$type": "Tfl.Api.Presentation.Entities.Place, Tfl.Api.Presentation.Entities",
+     "url": "/Place/",
+     "commonName": "London Borough of Wandsworth, No 3 at Nightingale Place",
+     "placeType": "PointOfInterest",
+     "additionalProperties": [],
+     "lat": 51.452670090974,
+     "lon": -0.148732749548
+    },
+    "matchQuality": 487
+   },
+   {
+    "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.DisambiguationOption, Tfl.Api.Presentation.Entities",
+    "parameterValue": "51.492959127209,-0.175278362767",
+    "uri": "/journey/journeyresults/51.492959127209,-0.175278362767/to/940gzzluksx",
+    "place": {
+     "$type": "Tfl.Api.Presentation.Entities.Place, Tfl.Api.Presentation.Entities",
+     "url": "/Place/",
+     "commonName": "Kensington (London), SUMNER PLACE",
+     "placeType": "StopPoint",
+     "additionalProperties": [],
+     "lat": 51.492959127209,
+     "lon": -0.175278362767
+    },
+    "matchQuality": 487
+   },
+   {
+    "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.DisambiguationOption, Tfl.Api.Presentation.Entities",
+    "parameterValue": "51.491008797008,-0.225744611411",
+    "uri": "/journey/journeyresults/51.491008797008,-0.225744611411/to/940gzzluksx",
+    "place": {
+     "$type": "Tfl.Api.Presentation.Entities.Place, Tfl.Api.Presentation.Entities",
+     "url": "/Place/",
+     "commonName": "Hammersmith (London), SUSSEX PLACE",
+     "placeType": "StopPoint",
+     "additionalProperties": [],
+     "lat": 51.491008797008,
+     "lon": -0.225744611411
+    },
+    "matchQuality": 487
+   },
+   {
+    "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.DisambiguationOption, Tfl.Api.Presentation.Entities",
+    "parameterValue": "51.548712914193,-0.050637913644",
+    "uri": "/journey/journeyresults/51.548712914193,-0.050637913644/to/940gzzluksx",
+    "place": {
+     "$type": "Tfl.Api.Presentation.Entities.Place, Tfl.Api.Presentation.Entities",
+     "url": "/Place/",
+     "commonName": "Hackney (London), SUTTON PLACE",
+     "placeType": "StopPoint",
+     "additionalProperties": [],
+     "lat": 51.548712914193,
+     "lon": -0.050637913644
+    },
+    "matchQuality": 487
+   },
+   {
+    "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.DisambiguationOption, Tfl.Api.Presentation.Entities",
+    "parameterValue": "51.601211554996,-0.284510665412",
+    "uri": "/journey/journeyresults/51.601211554996,-0.284510665412/to/940gzzluksx",
+    "place": {
+     "$type": "Tfl.Api.Presentation.Entities.Place, Tfl.Api.Presentation.Entities",
+     "url": "/Place/",
+     "commonName": "Harrow (London), NOLTON PLACE",
+     "placeType": "StopPoint",
+     "additionalProperties": [],
+     "lat": 51.601211554996,
+     "lon": -0.284510665412
+    },
+    "matchQuality": 487
+   },
+   {
+    "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.DisambiguationOption, Tfl.Api.Presentation.Entities",
+    "parameterValue": "51.400812181336,-0.256178673331",
+    "uri": "/journey/journeyresults/51.400812181336,-0.256178673331/to/940gzzluksx",
+    "place": {
+     "$type": "Tfl.Api.Presentation.Entities.Place, Tfl.Api.Presentation.Entities",
+     "url": "/Place/",
+     "commonName": "Kingston Upon Thames (London), SUSSEX PLACE",
+     "placeType": "StopPoint",
+     "additionalProperties": [],
+     "lat": 51.400812181336,
+     "lon": -0.256178673331
+    },
+    "matchQuality": 487
+   }
+  ],
+  "matchStatus": "list"
+ },
+ "viaLocationDisambiguation": {
+  "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.Disambiguation, Tfl.Api.Presentation.Entities",
+  "matchStatus": "empty"
+ },
+ "recommendedMaxAgeMinutes": 1440,
+ "searchCriteria": {
+  "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.SearchCriteria, Tfl.Api.Presentation.Entities",
+  "dateTime": "2026-12-03T14:37:00",
+  "dateTimeType": "Departing"
+ },
+ "journeyVector": {
+  "$type": "Tfl.Api.Presentation.Entities.JourneyPlanner.JourneyVector, Tfl.Api.Presentation.Entities",
+  "from": "zzz-no-such-place",
+  "to": "1000129",
+  "via": "",
+  "uri": "/journey/journeyresults/zzz-no-such-place/to/940gzzluksx"
+ }
+}

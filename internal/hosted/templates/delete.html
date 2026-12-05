@@ -1,0 +1,19 @@
+{{define "main"}}{{with .Body}}<div class="card">
+<h1 class="h2">Delete your account?</h1>
+<p class="muted" style="margin-top:var(--space-2)">This happens at once and can't be undone. We will:</p>
+<ul class="perm-list perm-list--cannot" style="margin-top:var(--space-3)">
+{{with .Apps}}<li>{{icon "x"}}<span>Disconnect {{.}}</span></li>
+{{end}}{{if .Keys}}<li>{{icon "x"}}<span>Revoke your {{if eq .Keys 1}}API key{{else}}{{.Keys}} API keys{{end}}</span></li>
+{{end}}{{with .Ends}}<li>{{icon "x"}}<span>{{.}}</span></li>
+{{end}}<li>{{icon "x"}}<span>Delete your account and sign-in for {{.Email}}</span></li>
+</ul>
+<p class="hint">Stripe keeps its own payment records, as the law requires.</p>
+<form method="post" action="/account/delete">
+<input type="hidden" name="csrf_token" value="{{.CSRF}}">
+<label class="check{{if .Unconfirmed}} is-invalid{{end}}" for="confirm"><input id="confirm" name="confirm" type="checkbox" value="delete" required{{if .Unconfirmed}} autofocus aria-invalid="true" aria-describedby="confirm-error"{{end}}><span>I understand. Delete my account and everything stored for it.</span></label>{{if .Unconfirmed}}<p class="field-error" id="confirm-error">{{icon "alert"}}Tick the box to confirm you want to delete your account.</p>{{end}}
+<div class="btn-row btn-row--stack btn-row--end" style="margin-top:var(--space-5)">
+<a class="btn btn--secondary" href="/account">Keep my account</a>
+<button class="btn btn--danger" type="submit">{{icon "trash"}}Delete my account</button>
+</div>
+</form>
+</div>{{end}}{{end}}

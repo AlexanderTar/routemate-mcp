@@ -1,0 +1,1362 @@
+{
+ "journeys": [
+  {
+   "startDateTime": "2026-12-06T10:59:00",
+   "duration": 37,
+   "arrivalDateTime": "2026-12-06T11:36:00",
+   "alternativeRoute": false,
+   "legs": [
+    {
+     "duration": 8,
+     "instruction": {
+      "summary": "182 bus to Wembley Park Station",
+      "detailed": "182 bus towards Brent Cross Shopping Centre",
+      "steps": []
+     },
+     "obstacles": [
+      {
+       "type": "RAMP",
+       "incline": "UP",
+       "stopId": 1000257,
+       "position": "AFTER"
+      },
+      {
+       "type": "STAIRS",
+       "incline": "DOWN",
+       "stopId": 1000257,
+       "position": "AFTER"
+      }
+     ],
+     "departureTime": "2026-12-06T10:59:00",
+     "arrivalTime": "2026-12-06T11:07:00",
+     "departurePoint": {
+      "platformName": "CM",
+      "stopLetter": "CM",
+      "icsCode": "1000256",
+      "individualStopId": "490000256G",
+      "commonName": "Wembley Central Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.552839530282,
+      "lon": -0.296052978859
+     },
+     "arrivalPoint": {
+      "platformName": "N",
+      "stopLetter": "N",
+      "icsCode": "1000257",
+      "individualStopId": "490000257N",
+      "commonName": "Wembley Park Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.563225893474,
+      "lon": -0.27943373486399997
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "490G00005588",
+        "name": "Ark Elvin Academy / Park Lane",
+        "uri": "/StopPoint/490G00005588",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00014387",
+        "name": "Wembley Triangle",
+        "uri": "/StopPoint/490G00014387",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "name": "Wembley Stadium Station",
+        "uri": "/StopPoint/",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00014376",
+        "name": "Lakeside Way",
+        "uri": "/StopPoint/490G00014376",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00014375",
+        "name": "Wembley Arena",
+        "uri": "/StopPoint/490G00014375",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00006565",
+        "name": "Empire Way",
+        "uri": "/StopPoint/490G00006565",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "name": "Wembley Park Station",
+        "uri": "/StopPoint/",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "182",
+       "directions": [
+        "Brent Cross Shopping Centre"
+       ],
+       "lineIdentifier": {
+        "id": "182",
+        "name": "182",
+        "uri": "/Line/182",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Outbound"
+      }
+     ],
+     "mode": {
+      "id": "bus",
+      "name": "bus",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "3",
+      "network": "tfl"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 18.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-06T10:59:00",
+     "scheduledArrivalTime": "2026-12-06T11:07:00",
+     "interChangeDuration": "4",
+     "interChangePosition": "AFTER"
+    },
+    {
+     "duration": 17,
+     "instruction": {
+      "summary": "Jubilee line to Baker Street",
+      "detailed": "Jubilee line towards Stratford",
+      "steps": []
+     },
+     "obstacles": [
+      {
+       "type": "WALKWAY",
+       "incline": "LEVEL",
+       "stopId": 1000011,
+       "position": "AFTER"
+      }
+     ],
+     "departureTime": "2026-12-06T11:12:00",
+     "arrivalTime": "2026-12-06T11:29:00",
+     "departurePoint": {
+      "naptanId": "940GZZLUWYP",
+      "platformName": "",
+      "icsCode": "1000257",
+      "individualStopId": "9400ZZLUWYP2",
+      "commonName": "Wembley Park Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.563644806319,
+      "lon": -0.279793043758
+     },
+     "arrivalPoint": {
+      "naptanId": "940GZZLUBST",
+      "platformName": "",
+      "icsCode": "1000011",
+      "individualStopId": "9400ZZLUBST5",
+      "commonName": "Baker Street Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.523477266775,
+      "lon": -0.157870381735
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "940GZZLUNDN",
+        "name": "Neasden Underground Station",
+        "uri": "/StopPoint/940GZZLUNDN",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUDOH",
+        "name": "Dollis Hill Underground Station",
+        "uri": "/StopPoint/940GZZLUDOH",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUWIG",
+        "name": "Willesden Green Underground Station",
+        "uri": "/StopPoint/940GZZLUWIG",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUKBN",
+        "name": "Kilburn Underground Station",
+        "uri": "/StopPoint/940GZZLUKBN",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUWHP",
+        "name": "West Hampstead Underground Station",
+        "uri": "/StopPoint/940GZZLUWHP",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUFYR",
+        "name": "Finchley Road Underground Station",
+        "uri": "/StopPoint/940GZZLUFYR",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUSWC",
+        "name": "Swiss Cottage Underground Station",
+        "uri": "/StopPoint/940GZZLUSWC",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUSJW",
+        "name": "St. John's Wood Underground Station",
+        "uri": "/StopPoint/940GZZLUSJW",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUBST",
+        "name": "Baker Street Underground Station",
+        "uri": "/StopPoint/940GZZLUBST",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "Jubilee",
+       "directions": [
+        "Stratford Underground Station"
+       ],
+       "lineIdentifier": {
+        "id": "jubilee",
+        "name": "Jubilee",
+        "uri": "/Line/jubilee",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Outbound"
+      }
+     ],
+     "mode": {
+      "id": "tube",
+      "name": "tube",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "1",
+      "network": "tfl"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 108.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-06T11:12:00",
+     "scheduledArrivalTime": "2026-12-06T11:29:00",
+     "interChangeDuration": "2",
+     "interChangePosition": "AFTER"
+    },
+    {
+     "duration": 4,
+     "instruction": {
+      "summary": "Bakerloo line to Oxford Circus",
+      "detailed": "Bakerloo line towards Elephant & Castle",
+      "steps": []
+     },
+     "obstacles": [],
+     "departureTime": "2026-12-06T11:32:00",
+     "arrivalTime": "2026-12-06T11:36:00",
+     "departurePoint": {
+      "naptanId": "940GZZLUBST",
+      "platformName": "",
+      "icsCode": "1000011",
+      "individualStopId": "9400ZZLUBST1",
+      "commonName": "Baker Street Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.523166738668,
+      "lon": -0.157565780312
+     },
+     "arrivalPoint": {
+      "naptanId": "940GZZLUOXC",
+      "platformName": "",
+      "icsCode": "1000173",
+      "individualStopId": "9400ZZLUOXC3",
+      "commonName": "Oxford Circus Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.515727173562,
+      "lon": -0.14199749916999999
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "940GZZLURGP",
+        "name": "Regent's Park Underground Station",
+        "uri": "/StopPoint/940GZZLURGP",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUOXC",
+        "name": "Oxford Circus Underground Station",
+        "uri": "/StopPoint/940GZZLUOXC",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "Bakerloo",
+       "directions": [
+        "Elephant & Castle Underground Station"
+       ],
+       "lineIdentifier": {
+        "id": "bakerloo",
+        "name": "Bakerloo",
+        "uri": "/Line/bakerloo",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Inbound"
+      }
+     ],
+     "mode": {
+      "id": "tube",
+      "name": "tube",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "1",
+      "network": "tfl"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 36.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-06T11:32:00",
+     "scheduledArrivalTime": "2026-12-06T11:36:00"
+    }
+   ],
+   "fare": {
+    "totalCost": 545,
+    "_trimmed": true
+   }
+  },
+  {
+   "startDateTime": "2026-12-06T11:09:00",
+   "duration": 31,
+   "arrivalDateTime": "2026-12-06T11:40:00",
+   "alternativeRoute": false,
+   "legs": [
+    {
+     "duration": 7,
+     "instruction": {
+      "summary": "297 bus to Wembley Park Station",
+      "detailed": "297 bus towards Willesden, Bus Garage",
+      "steps": []
+     },
+     "obstacles": [
+      {
+       "type": "RAMP",
+       "incline": "UP",
+       "stopId": 1000257,
+       "position": "AFTER"
+      },
+      {
+       "type": "STAIRS",
+       "incline": "DOWN",
+       "stopId": 1000257,
+       "position": "AFTER"
+      }
+     ],
+     "departureTime": "2026-12-06T11:09:00",
+     "arrivalTime": "2026-12-06T11:16:00",
+     "departurePoint": {
+      "platformName": "CN",
+      "stopLetter": "CN",
+      "icsCode": "1000256",
+      "individualStopId": "490000256F",
+      "commonName": "Wembley Central Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.552429688974,
+      "lon": -0.297553980094
+     },
+     "arrivalPoint": {
+      "platformName": "M",
+      "stopLetter": "M",
+      "icsCode": "1000257",
+      "individualStopId": "490000257M",
+      "commonName": "Wembley Park Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.56366764621,
+      "lon": -0.278897662237
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "490G00008180",
+        "name": "Park Lane",
+        "uri": "/StopPoint/490G00008180",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00014381",
+        "name": "Wembley Hill Road",
+        "uri": "/StopPoint/490G00014381",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00003571",
+        "name": "Balmoral Court",
+        "uri": "/StopPoint/490G00003571",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00009552",
+        "name": "Manor Drive",
+        "uri": "/StopPoint/490G00009552",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00006565",
+        "name": "Empire Way",
+        "uri": "/StopPoint/490G00006565",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "name": "Wembley Park Station",
+        "uri": "/StopPoint/",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "297",
+       "directions": [
+        "Willesden, Bus Garage"
+       ],
+       "lineIdentifier": {
+        "id": "297",
+        "name": "297",
+        "uri": "/Line/297",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Inbound"
+      }
+     ],
+     "mode": {
+      "id": "bus",
+      "name": "bus",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "3",
+      "network": "tfl"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 17.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-06T11:09:00",
+     "scheduledArrivalTime": "2026-12-06T11:16:00",
+     "interChangeDuration": "4",
+     "interChangePosition": "AFTER"
+    },
+    {
+     "duration": 7,
+     "instruction": {
+      "summary": "Metropolitan line to Finchley Road",
+      "detailed": "Metropolitan line towards Baker Street",
+      "steps": []
+     },
+     "obstacles": [
+      {
+       "type": "WALKWAY",
+       "incline": "LEVEL",
+       "stopId": 1000082,
+       "position": "AFTER"
+      }
+     ],
+     "departureTime": "2026-12-06T11:20:00",
+     "arrivalTime": "2026-12-06T11:27:00",
+     "departurePoint": {
+      "naptanId": "940GZZLUWYP",
+      "platformName": "",
+      "icsCode": "1000257",
+      "individualStopId": "9400ZZLUWYP4",
+      "commonName": "Wembley Park Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.563678853012,
+      "lon": -0.279661909271
+     },
+     "arrivalPoint": {
+      "naptanId": "940GZZLUFYR",
+      "platformName": "",
+      "icsCode": "1000082",
+      "individualStopId": "9400ZZLUFYR4",
+      "commonName": "Finchley Road Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.547263931277,
+      "lon": -0.18044768977
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "940GZZLUFYR",
+        "name": "Finchley Road Underground Station",
+        "uri": "/StopPoint/940GZZLUFYR",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "Metropolitan",
+       "directions": [
+        "Baker Street Underground Station"
+       ],
+       "lineIdentifier": {
+        "id": "metropolitan",
+        "name": "Metropolitan",
+        "uri": "/Line/metropolitan",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Outbound"
+      }
+     ],
+     "mode": {
+      "id": "tube",
+      "name": "tube",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "1",
+      "network": "tfl"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 6.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-06T11:20:00",
+     "scheduledArrivalTime": "2026-12-06T11:27:00",
+     "interChangeDuration": "2",
+     "interChangePosition": "AFTER"
+    },
+    {
+     "duration": 5,
+     "instruction": {
+      "summary": "Jubilee line to Baker Street",
+      "detailed": "Jubilee line towards Stratford",
+      "steps": []
+     },
+     "obstacles": [
+      {
+       "type": "WALKWAY",
+       "incline": "LEVEL",
+       "stopId": 1000011,
+       "position": "AFTER"
+      }
+     ],
+     "departureTime": "2026-12-06T11:29:00",
+     "arrivalTime": "2026-12-06T11:34:00",
+     "departurePoint": {
+      "naptanId": "940GZZLUFYR",
+      "platformName": "",
+      "icsCode": "1000082",
+      "individualStopId": "9400ZZLUFYR2",
+      "commonName": "Finchley Road Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.547239876606,
+      "lon": -0.180636144655
+     },
+     "arrivalPoint": {
+      "naptanId": "940GZZLUBST",
+      "platformName": "",
+      "icsCode": "1000011",
+      "individualStopId": "9400ZZLUBST5",
+      "commonName": "Baker Street Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.523477266775,
+      "lon": -0.157870381735
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "940GZZLUSWC",
+        "name": "Swiss Cottage Underground Station",
+        "uri": "/StopPoint/940GZZLUSWC",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUSJW",
+        "name": "St. John's Wood Underground Station",
+        "uri": "/StopPoint/940GZZLUSJW",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUBST",
+        "name": "Baker Street Underground Station",
+        "uri": "/StopPoint/940GZZLUBST",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "Jubilee",
+       "directions": [
+        "Stratford Underground Station"
+       ],
+       "lineIdentifier": {
+        "id": "jubilee",
+        "name": "Jubilee",
+        "uri": "/Line/jubilee",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Outbound"
+      }
+     ],
+     "mode": {
+      "id": "tube",
+      "name": "tube",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "1",
+      "network": "tfl"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 108.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-06T11:29:00",
+     "scheduledArrivalTime": "2026-12-06T11:34:00",
+     "interChangeDuration": "2",
+     "interChangePosition": "AFTER"
+    },
+    {
+     "duration": 4,
+     "instruction": {
+      "summary": "Bakerloo line to Oxford Circus",
+      "detailed": "Bakerloo line towards Elephant & Castle",
+      "steps": []
+     },
+     "obstacles": [],
+     "departureTime": "2026-12-06T11:36:00",
+     "arrivalTime": "2026-12-06T11:40:00",
+     "departurePoint": {
+      "naptanId": "940GZZLUBST",
+      "platformName": "",
+      "icsCode": "1000011",
+      "individualStopId": "9400ZZLUBST1",
+      "commonName": "Baker Street Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.523166738668,
+      "lon": -0.157565780312
+     },
+     "arrivalPoint": {
+      "naptanId": "940GZZLUOXC",
+      "platformName": "",
+      "icsCode": "1000173",
+      "individualStopId": "9400ZZLUOXC3",
+      "commonName": "Oxford Circus Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.515727173562,
+      "lon": -0.14199749916999999
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "940GZZLURGP",
+        "name": "Regent's Park Underground Station",
+        "uri": "/StopPoint/940GZZLURGP",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUOXC",
+        "name": "Oxford Circus Underground Station",
+        "uri": "/StopPoint/940GZZLUOXC",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "Bakerloo",
+       "directions": [
+        "Elephant & Castle Underground Station"
+       ],
+       "lineIdentifier": {
+        "id": "bakerloo",
+        "name": "Bakerloo",
+        "uri": "/Line/bakerloo",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Inbound"
+      }
+     ],
+     "mode": {
+      "id": "tube",
+      "name": "tube",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "1",
+      "network": "tfl"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 36.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-06T11:36:00",
+     "scheduledArrivalTime": "2026-12-06T11:40:00"
+    }
+   ],
+   "fare": {
+    "totalCost": 545,
+    "_trimmed": true
+   }
+  },
+  {
+   "startDateTime": "2026-12-06T11:22:00",
+   "duration": 34,
+   "arrivalDateTime": "2026-12-06T11:56:00",
+   "alternativeRoute": false,
+   "legs": [
+    {
+     "duration": 7,
+     "instruction": {
+      "summary": "297 bus to Wembley Park Station",
+      "detailed": "297 bus towards Willesden, Bus Garage",
+      "steps": []
+     },
+     "obstacles": [
+      {
+       "type": "RAMP",
+       "incline": "UP",
+       "stopId": 1000257,
+       "position": "AFTER"
+      },
+      {
+       "type": "STAIRS",
+       "incline": "DOWN",
+       "stopId": 1000257,
+       "position": "AFTER"
+      }
+     ],
+     "departureTime": "2026-12-06T11:22:00",
+     "arrivalTime": "2026-12-06T11:29:00",
+     "departurePoint": {
+      "platformName": "CN",
+      "stopLetter": "CN",
+      "icsCode": "1000256",
+      "individualStopId": "490000256F",
+      "commonName": "Wembley Central Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.552429688974,
+      "lon": -0.297553980094
+     },
+     "arrivalPoint": {
+      "platformName": "M",
+      "stopLetter": "M",
+      "icsCode": "1000257",
+      "individualStopId": "490000257M",
+      "commonName": "Wembley Park Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.56366764621,
+      "lon": -0.278897662237
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "490G00008180",
+        "name": "Park Lane",
+        "uri": "/StopPoint/490G00008180",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00014381",
+        "name": "Wembley Hill Road",
+        "uri": "/StopPoint/490G00014381",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00003571",
+        "name": "Balmoral Court",
+        "uri": "/StopPoint/490G00003571",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00009552",
+        "name": "Manor Drive",
+        "uri": "/StopPoint/490G00009552",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00006565",
+        "name": "Empire Way",
+        "uri": "/StopPoint/490G00006565",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "name": "Wembley Park Station",
+        "uri": "/StopPoint/",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "297",
+       "directions": [
+        "Willesden, Bus Garage"
+       ],
+       "lineIdentifier": {
+        "id": "297",
+        "name": "297",
+        "uri": "/Line/297",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Inbound"
+      }
+     ],
+     "mode": {
+      "id": "bus",
+      "name": "bus",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "3",
+      "network": "tfl"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 17.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-06T11:22:00",
+     "scheduledArrivalTime": "2026-12-06T11:29:00",
+     "interChangeDuration": "4",
+     "interChangePosition": "AFTER"
+    },
+    {
+     "duration": 13,
+     "instruction": {
+      "summary": "Metropolitan line to Baker Street",
+      "detailed": "Metropolitan line towards Baker Street",
+      "steps": []
+     },
+     "obstacles": [
+      {
+       "type": "STAIRS",
+       "incline": "DOWN",
+       "stopId": 1000011,
+       "position": "AFTER"
+      },
+      {
+       "type": "ESCALATOR",
+       "incline": "DOWN",
+       "stopId": 1000011,
+       "position": "AFTER"
+      }
+     ],
+     "departureTime": "2026-12-06T11:35:00",
+     "arrivalTime": "2026-12-06T11:48:00",
+     "departurePoint": {
+      "naptanId": "940GZZLUWYP",
+      "platformName": "",
+      "icsCode": "1000257",
+      "individualStopId": "9400ZZLUWYP4",
+      "commonName": "Wembley Park Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.563678853012,
+      "lon": -0.279661909271
+     },
+     "arrivalPoint": {
+      "naptanId": "940GZZLUBST",
+      "platformName": "",
+      "icsCode": "1000011",
+      "individualStopId": "9400ZZLUBST8",
+      "commonName": "Baker Street Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.522828955889004,
+      "lon": -0.15667126684500002
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "940GZZLUFYR",
+        "name": "Finchley Road Underground Station",
+        "uri": "/StopPoint/940GZZLUFYR",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUBST",
+        "name": "Baker Street Underground Station",
+        "uri": "/StopPoint/940GZZLUBST",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "Metropolitan",
+       "directions": [
+        "Baker Street Underground Station"
+       ],
+       "lineIdentifier": {
+        "id": "metropolitan",
+        "name": "Metropolitan",
+        "uri": "/Line/metropolitan",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Outbound"
+      }
+     ],
+     "mode": {
+      "id": "tube",
+      "name": "tube",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "1",
+      "network": "tfl"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 7.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-06T11:35:00",
+     "scheduledArrivalTime": "2026-12-06T11:48:00",
+     "interChangeDuration": "4",
+     "interChangePosition": "AFTER"
+    },
+    {
+     "duration": 4,
+     "instruction": {
+      "summary": "Bakerloo line to Oxford Circus",
+      "detailed": "Bakerloo line towards Elephant & Castle",
+      "steps": []
+     },
+     "obstacles": [],
+     "departureTime": "2026-12-06T11:52:00",
+     "arrivalTime": "2026-12-06T11:56:00",
+     "departurePoint": {
+      "naptanId": "940GZZLUBST",
+      "platformName": "",
+      "icsCode": "1000011",
+      "individualStopId": "9400ZZLUBST1",
+      "commonName": "Baker Street Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.523166738668,
+      "lon": -0.157565780312
+     },
+     "arrivalPoint": {
+      "naptanId": "940GZZLUOXC",
+      "platformName": "",
+      "icsCode": "1000173",
+      "individualStopId": "9400ZZLUOXC3",
+      "commonName": "Oxford Circus Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.515727173562,
+      "lon": -0.14199749916999999
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "940GZZLURGP",
+        "name": "Regent's Park Underground Station",
+        "uri": "/StopPoint/940GZZLURGP",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUOXC",
+        "name": "Oxford Circus Underground Station",
+        "uri": "/StopPoint/940GZZLUOXC",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "Bakerloo",
+       "directions": [
+        "Elephant & Castle Underground Station"
+       ],
+       "lineIdentifier": {
+        "id": "bakerloo",
+        "name": "Bakerloo",
+        "uri": "/Line/bakerloo",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Inbound"
+      }
+     ],
+     "mode": {
+      "id": "tube",
+      "name": "tube",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "1",
+      "network": "tfl"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 36.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-06T11:52:00",
+     "scheduledArrivalTime": "2026-12-06T11:56:00"
+    }
+   ],
+   "fare": {
+    "totalCost": 545,
+    "_trimmed": true
+   }
+  }
+ ],
+ "lines": [
+  {
+   "id": "182",
+   "name": "182",
+   "modeName": "bus",
+   "disruptions": [],
+   "created": "2026-11-25T12:58:43.277Z",
+   "modified": "2026-11-25T12:58:43.277Z",
+   "lineStatuses": [
+    {
+     "id": 0,
+     "statusSeverity": 10,
+     "statusSeverityDescription": "Good Service",
+     "created": "0001-01-01T00:00:00",
+     "validityPeriods": []
+    }
+   ],
+   "routeSections": [],
+   "serviceTypes": [
+    {
+     "name": "Regular",
+     "uri": "/Line/Route?ids=182&serviceTypes=Regular"
+    }
+   ],
+   "crowding": {}
+  },
+  {
+   "id": "297",
+   "name": "297",
+   "modeName": "bus",
+   "disruptions": [],
+   "created": "2026-11-25T12:58:43.293Z",
+   "modified": "2026-11-25T12:58:43.293Z",
+   "lineStatuses": [
+    {
+     "id": 0,
+     "statusSeverity": 10,
+     "statusSeverityDescription": "Good Service",
+     "created": "0001-01-01T00:00:00",
+     "validityPeriods": []
+    }
+   ],
+   "routeSections": [],
+   "serviceTypes": [
+    {
+     "name": "Regular",
+     "uri": "/Line/Route?ids=297&serviceTypes=Regular"
+    }
+   ],
+   "crowding": {}
+  },
+  {
+   "id": "bakerloo",
+   "name": "Bakerloo",
+   "modeName": "tube",
+   "disruptions": [],
+   "created": "2026-11-25T12:58:43.277Z",
+   "modified": "2026-11-25T12:58:43.277Z",
+   "lineStatuses": [
+    {
+     "id": 0,
+     "lineId": "bakerloo",
+     "statusSeverity": 5,
+     "statusSeverityDescription": "Part Closure",
+     "reason": "BAKERLOO LINE: Sunday 6 December, no service between Queens Park and Harrow & Wealdstone. There will also be no LIONESS LINE service between Willesden Junction and Harrow & Wealdstone. Special bus service 718 operates. LONDON NORTH WESTERN RAILWAY trains continue to stop at Harrow & Wealdstone. SOUTHERN trains stop at Wembley Central and Harrow & Wealdstone between 1300 and 2000 only",
+     "created": "0001-01-01T00:00:00",
+     "validityPeriods": [
+      {
+       "fromDate": "2026-12-06T04:30:00Z",
+       "toDate": "2026-12-07T01:29:00Z",
+       "isNow": false
+      }
+     ],
+     "disruption": {
+      "category": "PlannedWork",
+      "categoryDescription": "PlannedWork",
+      "description": "BAKERLOO LINE: Sunday 6 December, no service between Queens Park and Harrow & Wealdstone. There will also be no LIONESS LINE service between Willesden Junction and Harrow & Wealdstone. Special bus service 718 operates. LONDON NORTH WESTERN RAILWAY trains continue to stop at Harrow & Wealdstone. SOUTHERN trains stop at Wembley Central and Harrow & Wealdstone between 1300 and 2000 only",
+      "additionalInfo": "Special bus service 718 operates:Willesden Junction Station - Harlesden (Jubilee Clock / Manor Park Road, for Harlesden Town Centre and Harlesden Station) - Stonebridge Park (Harrow Road) - Wembley High Road (Park Lane junction) - Wembley Central Station - North Wembley - Preston Road (for Metropolitan line and South Kenton) - Kenton - Harrow & Wealdstone;",
+      "created": "2026-10-23T15:12:00Z",
+      "affectedRoutes": [],
+      "affectedStops": []
+     }
+    }
+   ],
+   "routeSections": [],
+   "serviceTypes": [
+    {
+     "name": "Regular",
+     "uri": "/Line/Route?ids=Bakerloo&serviceTypes=Regular"
+    }
+   ],
+   "crowding": {}
+  },
+  {
+   "id": "jubilee",
+   "name": "Jubilee",
+   "modeName": "tube",
+   "disruptions": [],
+   "created": "2026-11-25T12:58:43.277Z",
+   "modified": "2026-11-25T12:58:43.277Z",
+   "lineStatuses": [
+    {
+     "id": 0,
+     "statusSeverity": 10,
+     "statusSeverityDescription": "Good Service",
+     "created": "0001-01-01T00:00:00",
+     "validityPeriods": []
+    }
+   ],
+   "routeSections": [],
+   "serviceTypes": [
+    {
+     "name": "Regular",
+     "uri": "/Line/Route?ids=Jubilee&serviceTypes=Regular"
+    },
+    {
+     "name": "Night",
+     "uri": "/Line/Route?ids=Jubilee&serviceTypes=Night"
+    }
+   ],
+   "crowding": {}
+  },
+  {
+   "id": "metropolitan",
+   "name": "Metropolitan",
+   "modeName": "tube",
+   "disruptions": [],
+   "created": "2026-11-25T12:58:43.277Z",
+   "modified": "2026-11-25T12:58:43.277Z",
+   "lineStatuses": [
+    {
+     "id": 0,
+     "statusSeverity": 10,
+     "statusSeverityDescription": "Good Service",
+     "created": "0001-01-01T00:00:00",
+     "validityPeriods": []
+    }
+   ],
+   "routeSections": [],
+   "serviceTypes": [
+    {
+     "name": "Regular",
+     "uri": "/Line/Route?ids=Metropolitan&serviceTypes=Regular"
+    }
+   ],
+   "crowding": {}
+  }
+ ],
+ "stopMessages": [
+  "LIONESS LINE: Sunday 6 December, no service between Willesden Junction and Harrow & Wealdstone. There will also be no BAKERLOO LINE service between Queens Park and Harrow & Wealdstone. Special bus service 718 operates. LONDON NORTH WESTERN RAILWAY trains continue to stop at Harrow & Wealdstone. SOUTHERN trains stop at Wembley Central and Harrow & Wealdstone between 1300 and 2000 only",
+  "BAKERLOO LINE: Sunday 6 December, no service between Queens Park and Harrow & Wealdstone. There will also be no LIONESS LINE service between Willesden Junction and Harrow & Wealdstone. Special bus service 718 operates. LONDON NORTH WESTERN RAILWAY trains continue to stop at Harrow & Wealdstone. SOUTHERN trains stop at Wembley Central and Harrow & Wealdstone between 1300 and 2000 only"
+ ],
+ "recommendedMaxAgeMinutes": 5,
+ "searchCriteria": {
+  "dateTime": "2026-12-06T12:00:00",
+  "dateTimeType": "Arriving",
+  "timeAdjustments": {
+   "earliest": {
+    "date": "20261206",
+    "time": "0300",
+    "timeIs": "arriving",
+    "uri": "/journey/journeyresults/940gzzluwyc/to/940gzzluoxc?date=20261206&time=0300&timeIs=arriving"
+   },
+   "earlier": {
+    "date": "20261206",
+    "time": "1135",
+    "timeIs": "arriving",
+    "uri": "/journey/journeyresults/940gzzluwyc/to/940gzzluoxc?date=20261206&time=1135&timeIs=arriving"
+   },
+   "later": {
+    "date": "20261206",
+    "time": "1215",
+    "timeIs": "arriving",
+    "uri": "/journey/journeyresults/940gzzluwyc/to/940gzzluoxc?date=20261206&time=1215&timeIs=arriving"
+   },
+   "latest": {
+    "date": "20261207",
+    "time": "0300",
+    "timeIs": "arriving",
+    "uri": "/journey/journeyresults/940gzzluwyc/to/940gzzluoxc?date=20261207&time=0300&timeIs=arriving"
+   }
+  }
+ },
+ "journeyVector": {
+  "from": "1000256",
+  "to": "1000173",
+  "via": "",
+  "uri": "/journey/journeyresults/940gzzluwyc/to/940gzzluoxc?date=20261206&time=1200&timeis=arriving"
+ }
+}

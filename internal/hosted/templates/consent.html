@@ -1,0 +1,25 @@
+{{define "main"}}{{$site := .Site}}{{with .Body}}<div class="card">
+{{template "consent-head" .Initial}}
+<h1 class="h2 center">Allow {{.Client}} to use {{$site.Name}}?</h1>
+{{if .Unverified}}<div style="margin-top:var(--space-5)"><div class="alert alert--warning" role="alert">{{icon "alert"}}<div><strong>We couldn't check who made this app.</strong><span>It registered itself and sends you back to <strong>{{.RedirectHost}}</strong>. Only allow it if you just started connecting from an app you trust.</span></div></div></div>
+{{else}}<p class="muted center" style="margin-top:var(--space-2)">After you choose, you go back to <strong>{{.RedirectHost}}</strong>.</p>
+<div style="margin-top:var(--space-5)"></div>
+{{end}}<p class="perm-title">{{.Client}} will be able to:</p>
+<ul class="perm-list perm-list--can">
+<li>{{icon "check"}}<span>Plan journeys in London and see the issues on each route</span></li>
+<li>{{icon "check"}}<span>Look up stops, stations, and live service status</span></li>
+</ul>
+<p class="perm-title">It won't be able to:</p>
+<ul class="perm-list perm-list--cannot">
+<li>{{icon "x"}}<span>See your email address, your plan, or your billing</span></li>
+<li>{{icon "x"}}<span>Keep places or journeys here. {{$site.Name}} stores none.</span></li>
+</ul>
+<form method="post" action="/authorize" class="btn-row btn-row--stack" style="margin-top:var(--space-6)">
+{{range .Params}}<input type="hidden" name="{{.Name}}" value="{{.Value}}">
+{{end}}<input type="hidden" name="csrf_token" value="{{.CSRF}}">
+<button class="btn btn--secondary btn--lg" type="submit" name="decision" value="deny" style="flex:1">Deny</button>
+<button class="btn btn--primary btn--lg" type="submit" name="decision" value="allow" style="flex:1">Allow</button>
+</form>
+<p class="hint center">You can disconnect {{.Client}} at any time on your <a href="/account">account page</a>.</p>
+<p class="hint center">Signed in as <strong>{{.Email}}</strong> · <a href="{{.SwitchURL}}">Not you?</a></p>
+</div>{{end}}{{end}}

@@ -1,0 +1,20 @@
+{
+ "journeys": [
+  {
+   "legs": [
+    {
+     "departurePoint": {
+      "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+      "platformName": "",
+      "icsCode": "99999997",
+      "commonName": "THE CUT, Lambeth",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.502581855321,
+      "lon": -0.10835478752199999
+     }
+    }
+   ]
+  }
+ ]
+}

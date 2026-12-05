@@ -1,0 +1,145 @@
+{{define "route"}}<div class="route-legs">{{range $i, $leg := .}}{{if $i}}<span class="sep">›</span>{{end}}<span class="leg">{{icon (index $leg 0)}}{{index $leg 1}}</span>{{end}}</div>{{end}}
+
+{{define "copy-box"}}<div class="copy-box"><code id="{{index . 0}}">{{index . 1}}</code>{{template "copy-button" (pair (index . 0) (index . 2))}}</div>{{end}}
+
+{{define "ticks"}}<ul class="ticks">{{range .}}<li>{{icon "check"}}<span>{{.}}</span></li>{{end}}</ul>{{end}}
+
+{{define "main"}}{{$site := .Site}}<section class="hero" aria-labelledby="hero-h">
+<div class="container hero-grid">
+<div>
+<span class="eyebrow">For your AI assistant</span>
+<h1 class="display" id="hero-h">London journeys, minus the surprises</h1>
+<p class="lede">{{$site.Name}} connects Claude, ChatGPT, Grok, and Muse to live London journey planning. Your assistant sees the broken lifts, closed stations, diverted buses, and crowding on each route, and whether it's step-free.</p>
+<div class="btn-row">
+<a class="btn btn--primary btn--lg" href="#connect">Add it to your assistant {{icon "arrow"}}</a>
+<a class="btn btn--secondary btn--lg" href="{{$site.SourceURL}}">{{icon "code"}}Run it yourself, free</a>
+</div>
+<p class="caption">{{$site.Monthly}} a month hosted by us, or free on your own computer or server. Uses Transport for London open data.</p>
+</div>
+<div>
+<div class="window" aria-hidden="true">
+<div class="window-bar"><i></i><i></i><i></i><span>Your assistant</span></div>
+<div class="window-body">
+<p class="bubble bubble--user">I need to be at King's Cross by 9:40 tomorrow. Step-free please, I've got a big suitcase.</p>
+<span class="tool-chip">{{icon "route"}}plan_journey</span>
+<div class="bubble bubble--assistant">
+<p>The quickest route has a broken lift where you change. Take the 73 instead: leave at 8:47 and you're there at 9:33.</p>
+<div class="route">
+<div class="route-top"><span>Leave 8:52</span><time>41 min</time></div>
+{{template "route" (legs "walk" "6" "train" "Rail" "walk" "4")}}
+<span class="issue issue--severe">{{icon "alert"}}Major: lift out of service where you change</span>
+</div>
+<div class="route">
+<div class="route-top"><span>Leave 8:47</span><time>46 min</time></div>
+{{template "route" (legs "walk" "3" "bus" "73" "walk" "5")}}
+<span class="issue issue--ok">{{icon "check"}}Step-free all the way</span>
+</div>
+<div class="route">
+<div class="route-top"><span>Leave 8:40</span><time>52 min</time></div>
+{{template "route" (legs "bus" "390" "train" "Rail")}}
+<span class="issue issue--warn">{{icon "detour"}}Minor: the 390 is diverted near the start</span>
+</div>
+</div>
+</div>
+</div>
+<p class="visually-hidden">Example: someone asks for a step-free trip to King's Cross by 9:40. The assistant looks at three routes and suggests the 73 bus, because a lift is out of service on the quickest one.</p>
+</div>
+</div>
+</section>
+
+<section class="works-with container" aria-labelledby="works-h">
+<h2 class="caption" id="works-h">Works with any assistant that supports MCP connectors</h2>
+<ul class="chips"><li>Claude</li><li>ChatGPT</li><li>Grok</li><li>Muse</li><li class="chips-more">and other MCP clients</li></ul>
+</section>
+
+<section class="section" id="what" aria-labelledby="what-h">
+<div class="container">
+<div class="section-head">
+<h2 class="h2" id="what-h">What it checks on every route</h2>
+<p class="lede">Your assistant gets up to four routes for a trip, or up to six if it asks. Each one lists its problems, marked blocking, major, minor, or info.</p>
+</div>
+<div class="feature-grid">
+<article class="feature-card"><span class="feature-icon">{{icon "route"}}</span><h3 class="h3">Train, bus, or on foot</h3><p>Routes by rail, bus, walking, or a mix, with times for each. You can see which is quicker, which has fewer changes, and how far you'd walk.</p></article>
+<article class="feature-card"><span class="feature-icon">{{icon "lift"}}</span><h3 class="h3">Lifts and step-free access</h3><p>Ask for step-free and it plans that way. If a lift is out of service where you get on, change, or get off, the route says so.</p></article>
+<article class="feature-card"><span class="feature-icon">{{icon "detour"}}</span><h3 class="h3">Diversions and closures</h3><p>A diverted bus, a shut station, or planned engineering works, noted on the part of the trip where you'd hit it.</p></article>
+<article class="feature-card"><span class="feature-icon">{{icon "users"}}</span><h3 class="h3">Crowded stations</h3><p>For a trip in the next hour, how busy a station is now. For later trips, how busy it usually is on that day at that time. Not every station has figures.</p></article>
+<article class="feature-card"><span class="feature-icon">{{icon "calendar"}}</span><h3 class="h3">Trips on later days</h3><p>Say when you need to arrive, when you want to leave, or both. It works for Thursday's 10am meeting as well as for right now.</p></article>
+<article class="feature-card"><span class="feature-icon">{{icon "shield"}}</span><h3 class="h3">No journey history</h3><p>Planned routes stay in server memory for up to 2 hours, for checking again before you leave. They are never written to disk or logs.</p></article>
+</div>
+</div>
+</section>
+
+<section class="section section--subtle" id="connect" aria-labelledby="connect-h">
+<div class="container connect-grid">
+<div>
+<h2 class="h2" id="connect-h">How to connect</h2>
+<p class="lede" style="margin-top:var(--space-3)">Every assistant that supports custom connectors uses the same address.</p>
+<ol class="steps" style="margin-top:var(--space-6)">
+<li><span class="step-title">Copy this address</span>{{template "copy-box" (list "mcp-url" $site.MCPURL "connector address")}}</li>
+<li><span class="step-title">Add it as a custom connector</span><span class="step-body">Find custom connectors in your assistant's settings (some call them MCP servers), add one, and paste the address.</span></li>
+<li><span class="step-title">Sign in and pick a plan</span><span class="step-body">Use Apple, Google, or a link we email you. Then choose monthly or yearly.</span></li>
+<li><span class="step-title">Allow access, then ask</span><span class="step-body">Approve the journey tools. Then try "How do I get to King's Cross by 9:40 tomorrow?"</span></li>
+</ol>
+</div>
+<div>
+<h3 class="h3">Steps for your assistant</h3>
+<div class="disclosures" style="margin-top:var(--space-4)">
+<details open><summary>Claude</summary><div class="answer"><p>Open <b>Settings</b>, then <b>Connectors</b>, and choose <b>Add custom connector</b>. Paste the address and save. Claude opens the sign-in page.</p></div></details>
+<details><summary>ChatGPT</summary><div class="answer"><p>In ChatGPT's settings, add a custom connector (MCP server) and paste the address.</p></div></details>
+<details><summary>Grok</summary><div class="answer"><p>In Grok's connector settings, add a remote MCP server and paste the address.</p></div></details>
+<details><summary>Muse</summary><div class="answer"><p>In Muse, add a custom MCP connector and paste the address.</p></div></details>
+<details><summary>Claude Code and other command-line clients</summary><div class="answer"><p>Run this in your terminal, then type <code>/mcp</code> in Claude Code and sign in:</p>{{template "copy-box" (list "cli-cmd" $site.CLICommand "command")}}</div></details>
+<details><summary>Clients that can't sign in</summary><div class="answer"><p>Create a personal API key on your <a href="/account">account page</a> and send it as <code>Authorization: Bearer &lt;key&gt;</code>.</p></div></details>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section" id="pricing" aria-labelledby="pricing-h">
+<div class="container">
+<div class="section-head">
+<h2 class="h2" id="pricing-h">Pay monthly or yearly</h2>
+<p class="lede">The two hosted plans differ only in how you pay.</p>
+</div>
+<div class="pricing-grid">
+{{$hosted := list "All journey tools" "As many assistants as you like" "Personal API keys" "Cancel any time"}}<article class="price-card" aria-labelledby="p-month">
+<span class="tag tag--plain">Hosted</span>
+<h3 class="h3" id="p-month">Monthly</h3>
+<p class="price">{{$site.Monthly}} <small>/ month</small></p>
+<p class="price-alt">Billed every month</p>
+{{template "ticks" $hosted}}
+<a class="btn btn--secondary btn--lg" href="/signin?plan=monthly">Start monthly</a>
+</article>
+<article class="price-card price-card--featured" aria-labelledby="p-year">
+<span class="tag">Save {{$site.Saving}}%</span>
+<h3 class="h3" id="p-year">Yearly</h3>
+<p class="price">{{$site.Yearly}} <small>/ year</small></p>
+<p class="price-alt">About {{$site.PerMonth}} a month, billed once a year</p>
+{{template "ticks" $hosted}}
+<a class="btn btn--primary btn--lg" href="/signin?plan=yearly">Start yearly</a>
+</article>
+<article class="price-card" aria-labelledby="p-self">
+<span class="tag tag--plain">Open source</span>
+<h3 class="h3" id="p-self">Self-hosted</h3>
+<p class="price">Free</p>
+<p class="price-alt">On your own computer or server</p>
+{{template "ticks" (list "The same journey tools" "Apache-2.0 licence" "Your own free TfL API key" "No account needed")}}
+<a class="btn btn--secondary btn--lg" href="{{$site.SourceURL}}">{{icon "code"}}View on GitHub</a>
+</article>
+</div>
+<p class="caption pricing-note">Prices include VAT where it applies. Payments are handled by Stripe.</p>
+</div>
+</section>
+
+<section class="section section--subtle" id="faq" aria-labelledby="faq-h">
+<div class="container" style="max-width:calc(var(--container-narrow) + 2 * var(--gutter))">
+<h2 class="h2" id="faq-h" style="margin-bottom:var(--space-5)">Questions</h2>
+<div class="disclosures">
+<details><summary>Is this run by Transport for London?</summary><div class="answer"><p>No. {{$site.Name}} uses TfL open data. It is not affiliated with or endorsed by Transport for London.</p></div></details>
+<details><summary>What do you store about me?</summary><div class="answer"><p>Your sign-in email, your plan, and the apps and API keys you've connected. Planned routes stay in server memory for up to 2 hours, then they're gone. We never keep your home address, postcode, or coordinates.</p></div></details>
+<details><summary>How up to date are the times and problems?</summary><div class="answer"><p>Trips starting within the hour use live times. Later trips use timetables and published engineering works, and more than 12 weeks ahead there are only timetables. Every answer says which it used.</p></div></details>
+<details><summary>Can I run it myself for free?</summary><div class="answer"><p>Yes. The server is open source under Apache-2.0, and you need your own TfL API key, which is free. The <a href="{{$site.SourceURL}}">code is on GitHub</a>.</p></div></details>
+<details><summary>How do I cancel?</summary><div class="answer"><p>Go to your <a href="/account">account page</a> and choose <b>Manage billing</b>. The plan carries on until the end of the period you've paid for.</p></div></details>
+</div>
+</div>
+</section>{{end}}

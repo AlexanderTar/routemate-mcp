@@ -1,0 +1,24 @@
+{{define "main"}}{{$site := .Site}}{{with .Body}}<div class="card">
+{{if .Client}}{{template "consent-head" .Initial}}
+<h1 class="h2 center">Sign in to connect {{.Client}}</h1>
+<p class="muted center" style="margin-top:var(--space-2)"><strong>{{.Client}}</strong> wants to use {{$site.Name}}'s journey tools. Sign in or create an account first.</p>
+{{else}}<div class="page-title"><h1 class="h2">Sign in to {{$site.Name}}</h1><p class="muted">New here? Signing in creates your account.</p></div>
+{{end}}{{with .Alert}}<div class="alert alert--danger" role="alert">{{icon "alert"}}<div><strong>{{.Title}}</strong><span>{{.Text}}</span></div></div>
+{{end}}{{if or .HasApple .HasGoogle}}<div class="auth-buttons">
+{{if .HasApple}}<a class="btn-apple" href="{{.AppleURL}}"><img class="when-light" src="/static/img/apple-logo-white.svg" alt="" width="32" height="32"><img class="when-dark" src="/static/img/apple-logo-black.svg" alt="" width="32" height="32">Sign in with Apple</a>{{end}}
+{{if .HasGoogle}}<a class="btn-google" href="{{.GoogleURL}}">{{googleG}}Sign in with Google</a>{{end}}
+</div>
+<p class="divider">or</p>{{end}}
+<form id="id-token-form" method="post" action="/signin/token">
+<input type="hidden" name="csrf_token" value="{{.CSRF}}">
+<input type="hidden" name="next" value="{{.Next}}">
+<input type="hidden" name="id_token" value="">
+</form>
+<form method="post" action="/signin/email" novalidate>
+<input type="hidden" name="csrf_token" value="{{.CSRF}}">
+<input type="hidden" name="next" value="{{.Next}}">
+<div class="field"><label for="email">Email address</label><input class="input" id="email" name="email" type="email" inputmode="email" autocomplete="email" required maxlength="254"{{with .Email}} value="{{.}}"{{end}}{{if .EmailError}} aria-invalid="true" aria-describedby="email-error"{{else}} aria-describedby="email-hint"{{end}}>{{with .EmailError}}<p class="field-error" id="email-error">{{icon "alert"}}{{.}}</p>{{else}}<p class="hint" id="email-hint" style="margin:0">We'll email you a link that signs you in. No password needed.</p>{{end}}</div>
+<button class="btn btn--primary btn--lg btn--block" type="submit" style="margin-top:var(--space-4)">{{icon "mail"}}Email me a sign-in link</button>
+</form>
+<p class="legal-line">By continuing you agree to the <a href="/terms">terms</a> and <a href="/privacy">privacy policy</a>.</p>
+</div>{{end}}{{end}}

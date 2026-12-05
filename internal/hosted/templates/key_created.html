@@ -1,0 +1,8 @@
+{{define "main"}}{{$site := .Site}}{{with .Body}}<div class="card">
+<h1 class="h2">Copy your new API key</h1>
+<p class="muted" style="margin-top:var(--space-2)">This is the only time we show the key for <strong>{{.Name}}</strong>. We keep only a fingerprint of it, so we can't show it again.</p>
+<div class="key-box"><span class="copy-label">API key, shown once</span><div class="copy-box"><code id="new-key">{{.Key}}</code>{{template "copy-button" (pair "new-key" "API key")}}</div></div>
+<div class="alert alert--warning" role="alert">{{icon "alert"}}<div><strong>Keep it secret.</strong><span>Anyone with this key can use your plan. If it leaks, revoke it on your account page and make another.</span></div></div>
+<p class="small muted">Send it with each request as <code class="mono">Authorization: Bearer &lt;key&gt;</code> to <code class="mono">{{$site.MCPURL}}</code>.</p>
+<div class="btn-row" style="margin-top:var(--space-5)"><a class="btn btn--primary" href="/account">I've copied it</a></div>
+</div>{{end}}{{end}}

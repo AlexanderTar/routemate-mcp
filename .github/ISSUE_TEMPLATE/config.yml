@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/AlexanderTar/routemate-mcp/blob/main/SECURITY.md
+    about: Email security@routemate.city. Do not open a public issue.
+  - name: Help with the hosted connector
+    url: https://routemate.city/terms#s10
+    about: Email support@routemate.city about your account or plan.

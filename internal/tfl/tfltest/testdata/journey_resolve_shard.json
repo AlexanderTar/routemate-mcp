@@ -1,0 +1,20 @@
+{
+ "journeys": [
+  {
+   "legs": [
+    {
+     "departurePoint": {
+      "$type": "Tfl.Api.Presentation.Entities.StopPoint, Tfl.Api.Presentation.Entities",
+      "platformName": "",
+      "icsCode": "99999997",
+      "commonName": "32 ST THOMAS GARDENS, Redbridge (London)",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.545167274291,
+      "lon": 0.07888255582300001
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+graphify-out/
+/bin/
+*.db
+*.db-*
+.env
+/routemate

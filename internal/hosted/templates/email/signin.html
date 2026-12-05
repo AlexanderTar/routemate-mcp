@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="supported-color-schemes" content="light dark">
+<title>{{.Subject}}</title>
+<style>
+.logo-dark { display: none !important; }
+@media (prefers-color-scheme: dark) {
+  .email-bg { background-color: #130E12 !important; }
+  .email-wrap { background-color: #130E12 !important; }
+  .email-card { background-color: #1D181D !important; border-color: #322A32 !important; }
+  .email-heading { color: #F5F0F5 !important; }
+  .email-body { color: #C2B7C1 !important; }
+  .email-muted { color: #A79AA6 !important; }
+  .email-link { color: #F29AF0 !important; }
+  .email-button { background-color: #F29AF0 !important; }
+  .email-button a { color: #2A0A28 !important; }
+  .email-divider { border-color: #322A32 !important; }
+  .logo-light { display: none !important; }
+  .logo-dark { display: block !important; }
+}
+@media (max-width: 620px) {
+  .email-card { border-radius: 16px !important; }
+  .email-card-inner { padding-left: 24px !important; padding-right: 24px !important; }
+}
+</style>
+</head>
+<body class="email-bg" style="margin:0;padding:0;background-color:#F9F7F9;">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;">Tap the button to sign in to {{.Name}}. The link works once.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" class="email-wrap" style="background-color:#F9F7F9;">
+<tr>
+<td align="center" style="padding:32px 16px;font-family:'Atkinson Hyperlegible Next',system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;">
+<table role="presentation" width="600" cellpadding="0" cellspacing="0" class="email-card" style="width:100%;max-width:600px;background-color:#FFFFFF;border:1px solid #E8E3E8;border-radius:24px;">
+<tr>
+<td class="email-card-inner" style="padding:32px 40px;font-family:'Atkinson Hyperlegible Next',system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+<tr>
+<td align="left" style="padding-bottom:24px;font-family:'Atkinson Hyperlegible Next',system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;">
+<img src="cid:{{.LogoCID}}" width="196" height="56" alt="{{.Name}}" class="logo-light" style="display:block;border:0;">
+<img src="cid:{{.LogoDarkCID}}" width="196" height="56" alt="{{.Name}}" class="logo-dark" style="display:none;border:0;mso-hide:all;">
+</td>
+</tr>
+<tr>
+<td style="font-family:'Atkinson Hyperlegible Next',system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;">
+<h1 class="email-heading" style="margin:0 0 12px;font-family:'Bricolage Grotesque',system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;font-size:28px;line-height:1.2;letter-spacing:-0.026em;color:#1D161C;">Sign in to {{.Name}}</h1>
+<p class="email-body" style="margin:0 0 24px;font-family:'Atkinson Hyperlegible Next',system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;font-size:16px;line-height:1.55;color:#554A54;">Tap the button to sign in. The link works once and expires in {{.Expiry}}.</p>
+</td>
+</tr>
+<tr>
+<td align="center" style="padding:8px 0 24px;font-family:'Atkinson Hyperlegible Next',system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;">
+<table role="presentation" cellpadding="0" cellspacing="0">
+<tr>
+<td class="email-button" align="center" style="background-color:#C0139F;border-radius:8px;font-family:'Atkinson Hyperlegible Next',system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;">
+<a href="{{.Link}}" style="display:inline-block;padding:16px 32px;font-family:'Atkinson Hyperlegible Next',system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;font-size:16px;font-weight:600;color:#FFFFFF;text-decoration:none;">Sign in to {{.Name}}</a>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td style="font-family:'Atkinson Hyperlegible Next',system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;">
+<p class="email-body" style="margin:0 0 8px;font-family:'Atkinson Hyperlegible Next',system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;font-size:15px;line-height:1.5;color:#554A54;">If the button does not work, copy and paste this link into your browser:</p>
+<p style="margin:0 0 24px;font-family:'Atkinson Hyperlegible Next',system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;font-size:14px;line-height:1.5;word-break:break-all;overflow-wrap:anywhere;"><a class="email-link" href="{{.Link}}" style="color:#9C0D8D;">{{.Link}}</a></p>
+<p class="email-muted" style="margin:0;font-family:'Atkinson Hyperlegible Next',system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;font-size:14px;line-height:1.5;color:#6C626B;">If you did not ask for this, ignore this email.</p>
+</td>
+</tr>
+<tr>
+<td style="padding-top:24px;font-family:'Atkinson Hyperlegible Next',system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;">
+<hr class="email-divider" style="border:none;border-top:1px solid #E8E3E8;margin:0 0 16px;">
+<p class="email-muted" style="margin:0 0 4px;font-family:'Atkinson Hyperlegible Next',system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;font-size:13px;line-height:1.45;color:#6C626B;">{{.Name}}</p>
+<p class="email-muted" style="margin:0 0 4px;font-family:'Atkinson Hyperlegible Next',system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;font-size:13px;line-height:1.45;color:#6C626B;"><a class="email-link" href="{{.BaseURL}}" style="color:#9C0D8D;">{{.BaseURL}}</a></p>
+<p class="email-muted" style="margin:0 0 4px;font-family:'Atkinson Hyperlegible Next',system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;font-size:13px;line-height:1.45;color:#6C626B;">Powered by TfL Open Data.</p>
+<p class="email-muted" style="margin:0 0 4px;font-family:'Atkinson Hyperlegible Next',system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;font-size:13px;font-weight:700;line-height:1.45;color:#6C626B;">{{.Name}} is not affiliated with or endorsed by Transport for London.</p>
+<p class="email-muted" style="margin:0;font-family:'Atkinson Hyperlegible Next',system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;font-size:13px;line-height:1.45;color:#6C626B;">{{.CompanyLineHTML}}</p>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</body>
+</html>

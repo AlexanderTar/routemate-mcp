@@ -1,0 +1,140 @@
+{
+  "id": "evt_derived_checkout_completed",
+  "object": "event",
+  "api_version": "2026-11-18.endive",
+  "context": "acct_test000000000000",
+  "created": 1796320627,
+  "data": {
+    "object": {
+      "id": "cs_test_a0Yq3xuqPRxnuAuIwBmaTU5Dtm2C8DmanHMy8IjkTmgmvebwzbFUlC04n4",
+      "object": "checkout.session",
+      "adaptive_pricing": {
+        "enabled": true
+      },
+      "after_expiration": null,
+      "allow_promotion_codes": null,
+      "allowed_payment_method_types": null,
+      "amount_subtotal": 199,
+      "amount_total": 199,
+      "automatic_tax": {
+        "address_collection_precision": null,
+        "enabled": true,
+        "liability": {
+          "type": "stripe"
+        },
+        "provider": "stripe",
+        "status": "requires_location_inputs"
+      },
+      "billing_address_collection": null,
+      "branding_settings": {
+        "background_color": "#ffffff",
+        "border_style": "rounded",
+        "button_color": "#0074d4",
+        "display_name": "RouteMate sandbox",
+        "font_family": "default",
+        "icon": null,
+        "logo": null
+      },
+      "cancel_url": "https://routemate.city/account",
+      "client_reference_id": "user_fixture",
+      "client_secret": null,
+      "collected_information": {
+        "business_name": null,
+        "individual_name": null,
+        "shipping_details": null
+      },
+      "consent": null,
+      "consent_collection": null,
+      "created": 1796320641,
+      "currency": "gbp",
+      "currency_conversion": null,
+      "custom_fields": [],
+      "custom_text": {
+        "after_submit": null,
+        "shipping_address": null,
+        "submit": null,
+        "terms_of_service_acceptance": null
+      },
+      "customer": "cus_Vk8WVfIgIUzQeV",
+      "customer_account": null,
+      "customer_creation": null,
+      "customer_details": {
+        "address": null,
+        "business_name": null,
+        "email": "fixture@example.com",
+        "individual_name": null,
+        "name": null,
+        "phone": null,
+        "tax_exempt": "none",
+        "tax_ids": null
+      },
+      "customer_email": null,
+      "discounts": [],
+      "expires_at": 1796407040,
+      "integration_identifier": null,
+      "invoice": null,
+      "invoice_creation": null,
+      "livemode": false,
+      "locale": null,
+      "managed_payments": {
+        "enabled": true
+      },
+      "marketing_attributions": null,
+      "metadata": {},
+      "mode": "subscription",
+      "origin_context": null,
+      "payment_intent": null,
+      "payment_link": null,
+      "payment_method_collection": "always",
+      "payment_method_configuration_details": null,
+      "payment_method_options": {
+        "card": {
+          "request_three_d_secure": "automatic"
+        }
+      },
+      "payment_method_types": [
+        "card"
+      ],
+      "payment_status": "paid",
+      "permissions": null,
+      "phone_number_collection": {
+        "enabled": false
+      },
+      "recovered_from": null,
+      "saved_payment_method_options": {
+        "allow_redisplay_filters": [
+          "always"
+        ],
+        "payment_method_remove": "disabled",
+        "payment_method_save": null
+      },
+      "setup_intent": null,
+      "shipping_address_collection": null,
+      "shipping_cost": null,
+      "shipping_options": [],
+      "status": "complete",
+      "submit_type": null,
+      "subscription": "sub_1UieFgTestAcct00823GFuR6",
+      "success_url": "https://routemate.city/billing/return?session_id={CHECKOUT_SESSION_ID}",
+      "tax_id_collection": {
+        "enabled": true,
+        "required": "never"
+      },
+      "total_details": {
+        "amount_discount": 0,
+        "amount_shipping": 0,
+        "amount_tax": 0
+      },
+      "ui_mode": "hosted_page",
+      "url": null,
+      "wallet_options": null
+    }
+  },
+  "livemode": false,
+  "pending_webhooks": 0,
+  "request": {
+    "id": "req_KtTk31bOmClr3I",
+    "idempotency_key": "a9ccb72a-8def-4af5-bc47-59ebce56ac34"
+  },
+  "type": "checkout.session.completed"
+}

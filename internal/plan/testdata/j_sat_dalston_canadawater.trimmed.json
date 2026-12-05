@@ -1,0 +1,1228 @@
+{
+ "journeys": [
+  {
+   "startDateTime": "2026-12-05T13:09:00",
+   "duration": 40,
+   "arrivalDateTime": "2026-12-05T13:49:00",
+   "alternativeRoute": false,
+   "legs": [
+    {
+     "duration": 15,
+     "instruction": {
+      "summary": "56 bus to Angel Station",
+      "detailed": "56 bus towards St Bartholomew's Hospital",
+      "steps": []
+     },
+     "obstacles": [
+      {
+       "type": "WALKWAY",
+       "incline": "LEVEL",
+       "stopId": 1000007,
+       "position": "AFTER"
+      },
+      {
+       "type": "WALKWAY",
+       "incline": "LEVEL",
+       "stopId": 1000007,
+       "position": "AFTER"
+      },
+      {
+       "type": "ESCALATOR",
+       "incline": "DOWN",
+       "stopId": 1000007,
+       "position": "AFTER"
+      },
+      {
+       "type": "ESCALATOR",
+       "incline": "DOWN",
+       "stopId": 1000007,
+       "position": "AFTER"
+      }
+     ],
+     "departureTime": "2026-12-05T13:09:00",
+     "arrivalTime": "2026-12-05T13:24:00",
+     "departurePoint": {
+      "naptanId": "490005945G",
+      "platformName": "G",
+      "stopLetter": "G",
+      "icsCode": "1001568",
+      "individualStopId": "490005945G",
+      "commonName": "Dalston Junction Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.546177547434,
+      "lon": -0.074630096711
+     },
+     "arrivalPoint": {
+      "platformName": "G",
+      "stopLetter": "G",
+      "icsCode": "1000007",
+      "individualStopId": "490000007G",
+      "commonName": "Angel Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.533373402745,
+      "lon": -0.105636702828
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "490G00004583",
+        "name": "Balls Pond Road / Burder Road",
+        "uri": "/StopPoint/490G00004583",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00012302",
+        "name": "Southgate Road",
+        "uri": "/StopPoint/490G00012302",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00006645",
+        "name": "Essex Road / Newington Green Road",
+        "uri": "/StopPoint/490G00006645",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00009688",
+        "name": "Essex Road / Marquess Road",
+        "uri": "/StopPoint/490G00009688",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00010326",
+        "name": "Northchurch Road",
+        "uri": "/StopPoint/490G00010326",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "name": "Essex Road Station",
+        "uri": "/StopPoint/",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00005816",
+        "name": "Cross Street",
+        "uri": "/StopPoint/490G00005816",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00010709",
+        "name": "Packington Street",
+        "uri": "/StopPoint/490G00010709",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "490G00008515",
+        "name": "Islington Green",
+        "uri": "/StopPoint/490G00008515",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "name": "Angel Station",
+        "uri": "/StopPoint/",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "56",
+       "directions": [
+        "St Bartholomew's Hospital"
+       ],
+       "lineIdentifier": {
+        "id": "56",
+        "name": "56",
+        "uri": "/Line/56",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Outbound"
+      }
+     ],
+     "mode": {
+      "id": "bus",
+      "name": "bus",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "3",
+      "network": "tfl"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 33.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-05T13:09:00",
+     "scheduledArrivalTime": "2026-12-05T13:24:00",
+     "interChangeDuration": "5",
+     "interChangePosition": "AFTER"
+    },
+    {
+     "duration": 8,
+     "instruction": {
+      "summary": "Northern line to London Bridge",
+      "detailed": "Northern line towards Morden",
+      "steps": []
+     },
+     "obstacles": [
+      {
+       "type": "STAIRS",
+       "incline": "DOWN",
+       "stopId": 1000139,
+       "position": "AFTER"
+      }
+     ],
+     "departureTime": "2026-12-05T13:31:00",
+     "arrivalTime": "2026-12-05T13:39:00",
+     "departurePoint": {
+      "naptanId": "940GZZLUAGL",
+      "platformName": "",
+      "icsCode": "1000007",
+      "individualStopId": "9400ZZLUAGL2",
+      "commonName": "Angel Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.531786282908996,
+      "lon": -0.10591886047299999
+     },
+     "arrivalPoint": {
+      "naptanId": "940GZZLULNB",
+      "platformName": "",
+      "icsCode": "1000139",
+      "individualStopId": "9400ZZLULNB4",
+      "commonName": "London Bridge Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.50580635499,
+      "lon": -0.08925799593
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "940GZZLUODS",
+        "name": "Old Street Underground Station",
+        "uri": "/StopPoint/940GZZLUODS",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUMGT",
+        "name": "Moorgate Underground Station",
+        "uri": "/StopPoint/940GZZLUMGT",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUBNK",
+        "name": "Bank Underground Station",
+        "uri": "/StopPoint/940GZZLUBNK",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLULNB",
+        "name": "London Bridge Underground Station",
+        "uri": "/StopPoint/940GZZLULNB",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "Northern",
+       "directions": [
+        "Morden"
+       ],
+       "lineIdentifier": {
+        "id": "northern",
+        "name": "Northern",
+        "uri": "/Line/northern",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Inbound"
+      }
+     ],
+     "mode": {
+      "id": "tube",
+      "name": "tube",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "1",
+      "network": "tfl"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 25.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-05T13:31:00",
+     "scheduledArrivalTime": "2026-12-05T13:39:00",
+     "interChangeDuration": "6",
+     "interChangePosition": "AFTER"
+    },
+    {
+     "duration": 4,
+     "instruction": {
+      "summary": "Jubilee line to Canada Water",
+      "detailed": "Jubilee line towards Stratford",
+      "steps": []
+     },
+     "obstacles": [],
+     "departureTime": "2026-12-05T13:45:00",
+     "arrivalTime": "2026-12-05T13:49:00",
+     "departurePoint": {
+      "naptanId": "940GZZLULNB",
+      "platformName": "",
+      "icsCode": "1000139",
+      "individualStopId": "9400ZZLULNB2",
+      "commonName": "London Bridge Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.505079764000996,
+      "lon": -0.088265313217
+     },
+     "arrivalPoint": {
+      "naptanId": "940GZZLUCWR",
+      "platformName": "",
+      "icsCode": "1000037",
+      "individualStopId": "9400ZZLUCWR2",
+      "commonName": "Canada Water Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.498011755122995,
+      "lon": -0.049502727918
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "940GZZLUBMY",
+        "name": "Bermondsey Underground Station",
+        "uri": "/StopPoint/940GZZLUBMY",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUCWR",
+        "name": "Canada Water Underground Station",
+        "uri": "/StopPoint/940GZZLUCWR",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "Jubilee",
+       "directions": [
+        "Stratford Underground Station"
+       ],
+       "lineIdentifier": {
+        "id": "jubilee",
+        "name": "Jubilee",
+        "uri": "/Line/jubilee",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Outbound"
+      }
+     ],
+     "mode": {
+      "id": "tube",
+      "name": "tube",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "1",
+      "network": "tfl"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 57.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-05T13:45:00",
+     "scheduledArrivalTime": "2026-12-05T13:49:00"
+    }
+   ],
+   "fare": {
+    "totalCost": 495,
+    "_trimmed": true
+   }
+  },
+  {
+   "startDateTime": "2026-12-05T13:17:00",
+   "duration": 35,
+   "arrivalDateTime": "2026-12-05T13:52:00",
+   "alternativeRoute": false,
+   "legs": [
+    {
+     "duration": 4,
+     "instruction": {
+      "summary": "Transfer to Dalston Kingsland Station",
+      "detailed": "Transfer to Dalston Kingsland Station",
+      "steps": []
+     },
+     "obstacles": [
+      {
+       "type": "WALKWAY",
+       "incline": "LEVEL",
+       "stopId": 1001568,
+       "position": "IDEST"
+      },
+      {
+       "type": "WALKWAY",
+       "incline": "LEVEL",
+       "stopId": 1001081,
+       "position": "IDEST"
+      },
+      {
+       "type": "STAIRS",
+       "incline": "DOWN",
+       "stopId": 1001081,
+       "position": "IDEST"
+      }
+     ],
+     "departureTime": "2026-12-05T13:17:00",
+     "arrivalTime": "2026-12-05T13:21:00",
+     "departurePoint": {
+      "platformName": "",
+      "icsCode": "1001568",
+      "commonName": "Dalston Junction Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.546815102115,
+      "lon": -0.075670466338
+     },
+     "arrivalPoint": {
+      "naptanId": "910GDALSKLD",
+      "platformName": "",
+      "icsCode": "1001081",
+      "individualStopId": "9100DALSKLD0",
+      "commonName": "Dalston Kingsland Rail Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.54831013573,
+      "lon": -0.076357390799
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "name": "Dalston Kingsland Station",
+        "uri": "/StopPoint/",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "",
+       "directions": [
+        ""
+       ],
+       "direction": ""
+      }
+     ],
+     "mode": {
+      "id": "walking",
+      "name": "walking",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "99",
+      "network": ""
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 34.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-05T13:17:00",
+     "scheduledArrivalTime": "2026-12-05T13:21:00",
+     "interChangeDuration": "4",
+     "interChangePosition": "IDEST"
+    },
+    {
+     "duration": 12,
+     "instruction": {
+      "summary": "Mildmay line to Stratford Rail Station",
+      "detailed": "Mildmay line towards Stratford",
+      "steps": []
+     },
+     "obstacles": [
+      {
+       "type": "STAIRS",
+       "incline": "DOWN",
+       "stopId": 1000226,
+       "position": "AFTER"
+      },
+      {
+       "type": "STAIRS",
+       "incline": "UP",
+       "stopId": 1000226,
+       "position": "AFTER"
+      },
+      {
+       "type": "WALKWAY",
+       "incline": "LEVEL",
+       "stopId": 1000226,
+       "position": "AFTER"
+      }
+     ],
+     "departureTime": "2026-12-05T13:21:00",
+     "arrivalTime": "2026-12-05T13:33:00",
+     "departurePoint": {
+      "naptanId": "910GDALSKLD",
+      "platformName": "",
+      "icsCode": "1001081",
+      "individualStopId": "9100DALSKLD0",
+      "commonName": "Dalston Kingsland Rail Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.54831013573,
+      "lon": -0.076357390799
+     },
+     "arrivalPoint": {
+      "naptanId": "910GSTFD",
+      "platformName": "",
+      "icsCode": "1000226",
+      "individualStopId": "9100STFD4",
+      "commonName": "Stratford (London) Rail Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.542844896121004,
+      "lon": -0.0032974023830000003
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "910GHACKNYC",
+        "name": "Hackney Central Rail Station",
+        "uri": "/StopPoint/910GHACKNYC",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "910GHOMRTON",
+        "name": "Homerton Rail Station",
+        "uri": "/StopPoint/910GHOMRTON",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "910GHACKNYW",
+        "name": "Hackney Wick Rail Station",
+        "uri": "/StopPoint/910GHACKNYW",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "910GSTFD",
+        "name": "Stratford (London) Rail Station",
+        "uri": "/StopPoint/910GSTFD",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "Mildmay",
+       "directions": [
+        "Stratford Rail Station"
+       ],
+       "lineIdentifier": {
+        "id": "mildmay",
+        "name": "Mildmay",
+        "uri": "/Line/mildmay",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Inbound"
+      }
+     ],
+     "mode": {
+      "id": "overground",
+      "name": "overground",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "7",
+      "network": "nrc"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 13.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-05T13:21:00",
+     "scheduledArrivalTime": "2026-12-05T13:33:00",
+     "interChangeDuration": "6",
+     "interChangePosition": "AFTER"
+    },
+    {
+     "duration": 12,
+     "instruction": {
+      "summary": "Jubilee line to Canada Water",
+      "detailed": "Jubilee line towards Stanmore",
+      "steps": []
+     },
+     "obstacles": [],
+     "departureTime": "2026-12-05T13:40:00",
+     "arrivalTime": "2026-12-05T13:52:00",
+     "departurePoint": {
+      "naptanId": "940GZZLUSTD",
+      "platformName": "",
+      "icsCode": "1000226",
+      "individualStopId": "9400ZZLUSTD3",
+      "commonName": "Stratford Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.540944939172995,
+      "lon": -0.003149833654
+     },
+     "arrivalPoint": {
+      "naptanId": "940GZZLUCWR",
+      "platformName": "",
+      "icsCode": "1000037",
+      "individualStopId": "9400ZZLUCWR3",
+      "commonName": "Canada Water Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.497876482398006,
+      "lon": -0.049479688423
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "940GZZLUWHM",
+        "name": "West Ham Underground Station",
+        "uri": "/StopPoint/940GZZLUWHM",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUCGT",
+        "name": "Canning Town Underground Station",
+        "uri": "/StopPoint/940GZZLUCGT",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUNGW",
+        "name": "North Greenwich Underground Station",
+        "uri": "/StopPoint/940GZZLUNGW",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUCYF",
+        "name": "Canary Wharf Underground Station",
+        "uri": "/StopPoint/940GZZLUCYF",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUCWR",
+        "name": "Canada Water Underground Station",
+        "uri": "/StopPoint/940GZZLUCWR",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "Jubilee",
+       "directions": [
+        "Stanmore Underground Station"
+       ],
+       "lineIdentifier": {
+        "id": "jubilee",
+        "name": "Jubilee",
+        "uri": "/Line/jubilee",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Inbound"
+      }
+     ],
+     "mode": {
+      "id": "tube",
+      "name": "tube",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "1",
+      "network": "tfl"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 75.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-05T13:40:00",
+     "scheduledArrivalTime": "2026-12-05T13:52:00"
+    }
+   ],
+   "fare": {
+    "totalCost": 220,
+    "_trimmed": true
+   }
+  },
+  {
+   "startDateTime": "2026-12-05T13:22:00",
+   "duration": 35,
+   "arrivalDateTime": "2026-12-05T13:57:00",
+   "alternativeRoute": false,
+   "legs": [
+    {
+     "duration": 4,
+     "instruction": {
+      "summary": "Transfer to Dalston Kingsland Station",
+      "detailed": "Transfer to Dalston Kingsland Station",
+      "steps": []
+     },
+     "obstacles": [
+      {
+       "type": "WALKWAY",
+       "incline": "LEVEL",
+       "stopId": 1001568,
+       "position": "IDEST"
+      },
+      {
+       "type": "WALKWAY",
+       "incline": "LEVEL",
+       "stopId": 1001081,
+       "position": "IDEST"
+      },
+      {
+       "type": "STAIRS",
+       "incline": "DOWN",
+       "stopId": 1001081,
+       "position": "IDEST"
+      }
+     ],
+     "departureTime": "2026-12-05T13:22:00",
+     "arrivalTime": "2026-12-05T13:26:00",
+     "departurePoint": {
+      "platformName": "",
+      "icsCode": "1001568",
+      "commonName": "Dalston Junction Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.546815102115,
+      "lon": -0.075670466338
+     },
+     "arrivalPoint": {
+      "naptanId": "910GDALSKLD",
+      "platformName": "",
+      "icsCode": "1001081",
+      "individualStopId": "9100DALSKLD0",
+      "commonName": "Dalston Kingsland Rail Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.54831013573,
+      "lon": -0.076357390799
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "name": "Dalston Kingsland Station",
+        "uri": "/StopPoint/",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "",
+       "directions": [
+        ""
+       ],
+       "direction": ""
+      }
+     ],
+     "mode": {
+      "id": "walking",
+      "name": "walking",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "99",
+      "network": ""
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 34.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-05T13:22:00",
+     "scheduledArrivalTime": "2026-12-05T13:26:00",
+     "interChangeDuration": "4",
+     "interChangePosition": "IDEST"
+    },
+    {
+     "duration": 12,
+     "instruction": {
+      "summary": "Mildmay line to Stratford Rail Station",
+      "detailed": "Mildmay line towards Stratford",
+      "steps": []
+     },
+     "obstacles": [
+      {
+       "type": "STAIRS",
+       "incline": "DOWN",
+       "stopId": 1000226,
+       "position": "AFTER"
+      },
+      {
+       "type": "STAIRS",
+       "incline": "UP",
+       "stopId": 1000226,
+       "position": "AFTER"
+      },
+      {
+       "type": "WALKWAY",
+       "incline": "LEVEL",
+       "stopId": 1000226,
+       "position": "AFTER"
+      }
+     ],
+     "departureTime": "2026-12-05T13:26:00",
+     "arrivalTime": "2026-12-05T13:38:00",
+     "departurePoint": {
+      "naptanId": "910GDALSKLD",
+      "platformName": "",
+      "icsCode": "1001081",
+      "individualStopId": "9100DALSKLD0",
+      "commonName": "Dalston Kingsland Rail Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.54831013573,
+      "lon": -0.076357390799
+     },
+     "arrivalPoint": {
+      "naptanId": "910GSTFD",
+      "platformName": "",
+      "icsCode": "1000226",
+      "individualStopId": "9100STFD4",
+      "commonName": "Stratford (London) Rail Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.542844896121004,
+      "lon": -0.0032974023830000003
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "910GHACKNYC",
+        "name": "Hackney Central Rail Station",
+        "uri": "/StopPoint/910GHACKNYC",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "910GHOMRTON",
+        "name": "Homerton Rail Station",
+        "uri": "/StopPoint/910GHOMRTON",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "910GHACKNYW",
+        "name": "Hackney Wick Rail Station",
+        "uri": "/StopPoint/910GHACKNYW",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "910GSTFD",
+        "name": "Stratford (London) Rail Station",
+        "uri": "/StopPoint/910GSTFD",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "Mildmay",
+       "directions": [
+        "Stratford Rail Station"
+       ],
+       "lineIdentifier": {
+        "id": "mildmay",
+        "name": "Mildmay",
+        "uri": "/Line/mildmay",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Inbound"
+      }
+     ],
+     "mode": {
+      "id": "overground",
+      "name": "overground",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "7",
+      "network": "nrc"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 13.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-05T13:26:00",
+     "scheduledArrivalTime": "2026-12-05T13:38:00",
+     "interChangeDuration": "6",
+     "interChangePosition": "AFTER"
+    },
+    {
+     "duration": 12,
+     "instruction": {
+      "summary": "Jubilee line to Canada Water",
+      "detailed": "Jubilee line towards Stanmore",
+      "steps": []
+     },
+     "obstacles": [],
+     "departureTime": "2026-12-05T13:45:00",
+     "arrivalTime": "2026-12-05T13:57:00",
+     "departurePoint": {
+      "naptanId": "940GZZLUSTD",
+      "platformName": "",
+      "icsCode": "1000226",
+      "individualStopId": "9400ZZLUSTD3",
+      "commonName": "Stratford Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.540944939172995,
+      "lon": -0.003149833654
+     },
+     "arrivalPoint": {
+      "naptanId": "940GZZLUCWR",
+      "platformName": "",
+      "icsCode": "1000037",
+      "individualStopId": "9400ZZLUCWR3",
+      "commonName": "Canada Water Underground Station",
+      "placeType": "StopPoint",
+      "additionalProperties": [],
+      "lat": 51.497876482398006,
+      "lon": -0.049479688423
+     },
+     "path": {
+      "lineString": "[trimmed]",
+      "stopPoints": [
+       {
+        "id": "940GZZLUWHM",
+        "name": "West Ham Underground Station",
+        "uri": "/StopPoint/940GZZLUWHM",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUCGT",
+        "name": "Canning Town Underground Station",
+        "uri": "/StopPoint/940GZZLUCGT",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUNGW",
+        "name": "North Greenwich Underground Station",
+        "uri": "/StopPoint/940GZZLUNGW",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUCYF",
+        "name": "Canary Wharf Underground Station",
+        "uri": "/StopPoint/940GZZLUCYF",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       {
+        "id": "940GZZLUCWR",
+        "name": "Canada Water Underground Station",
+        "uri": "/StopPoint/940GZZLUCWR",
+        "type": "StopPoint",
+        "routeType": "Unknown",
+        "status": "Unknown"
+       }
+      ],
+      "elevation": []
+     },
+     "routeOptions": [
+      {
+       "name": "Jubilee",
+       "directions": [
+        "Stanmore Underground Station"
+       ],
+       "lineIdentifier": {
+        "id": "jubilee",
+        "name": "Jubilee",
+        "uri": "/Line/jubilee",
+        "type": "Line",
+        "crowding": {},
+        "routeType": "Unknown",
+        "status": "Unknown"
+       },
+       "direction": "Inbound"
+      }
+     ],
+     "mode": {
+      "id": "tube",
+      "name": "tube",
+      "type": "Mode",
+      "routeType": "Unknown",
+      "status": "Unknown",
+      "motType": "1",
+      "network": "tfl"
+     },
+     "disruptions": [],
+     "plannedWorks": [],
+     "distance": 75.0,
+     "isDisrupted": false,
+     "hasFixedLocations": true,
+     "scheduledDepartureTime": "2026-12-05T13:45:00",
+     "scheduledArrivalTime": "2026-12-05T13:57:00"
+    }
+   ],
+   "fare": {
+    "totalCost": 220,
+    "_trimmed": true
+   }
+  }
+ ],
+ "lines": [
+  {
+   "id": "56",
+   "name": "56",
+   "modeName": "bus",
+   "disruptions": [],
+   "created": "2026-11-25T12:58:43.277Z",
+   "modified": "2026-11-25T12:58:43.277Z",
+   "lineStatuses": [
+    {
+     "id": 0,
+     "statusSeverity": 10,
+     "statusSeverityDescription": "Good Service",
+     "created": "0001-01-01T00:00:00",
+     "validityPeriods": []
+    }
+   ],
+   "routeSections": [],
+   "serviceTypes": [
+    {
+     "name": "Regular",
+     "uri": "/Line/Route?ids=56&serviceTypes=Regular"
+    }
+   ],
+   "crowding": {}
+  },
+  {
+   "id": "jubilee",
+   "name": "Jubilee",
+   "modeName": "tube",
+   "disruptions": [],
+   "created": "2026-11-25T12:58:43.277Z",
+   "modified": "2026-11-25T12:58:43.277Z",
+   "lineStatuses": [
+    {
+     "id": 0,
+     "statusSeverity": 10,
+     "statusSeverityDescription": "Good Service",
+     "created": "0001-01-01T00:00:00",
+     "validityPeriods": []
+    }
+   ],
+   "routeSections": [],
+   "serviceTypes": [
+    {
+     "name": "Regular",
+     "uri": "/Line/Route?ids=Jubilee&serviceTypes=Regular"
+    },
+    {
+     "name": "Night",
+     "uri": "/Line/Route?ids=Jubilee&serviceTypes=Night"
+    }
+   ],
+   "crowding": {}
+  },
+  {
+   "id": "mildmay",
+   "name": "Mildmay",
+   "modeName": "overground",
+   "disruptions": [],
+   "created": "2026-11-25T12:58:43.277Z",
+   "modified": "2026-11-25T12:58:43.277Z",
+   "lineStatuses": [
+    {
+     "id": 0,
+     "statusSeverity": 10,
+     "statusSeverityDescription": "Good Service",
+     "created": "0001-01-01T00:00:00",
+     "validityPeriods": []
+    }
+   ],
+   "routeSections": [],
+   "serviceTypes": [
+    {
+     "name": "Regular",
+     "uri": "/Line/Route?ids=Mildmay&serviceTypes=Regular"
+    }
+   ],
+   "crowding": {}
+  },
+  {
+   "id": "northern",
+   "name": "Northern",
+   "modeName": "tube",
+   "disruptions": [],
+   "created": "2026-11-25T12:58:43.277Z",
+   "modified": "2026-11-25T12:58:43.277Z",
+   "lineStatuses": [
+    {
+     "id": 0,
+     "statusSeverity": 10,
+     "statusSeverityDescription": "Good Service",
+     "created": "0001-01-01T00:00:00",
+     "validityPeriods": []
+    }
+   ],
+   "routeSections": [],
+   "serviceTypes": [
+    {
+     "name": "Regular",
+     "uri": "/Line/Route?ids=Northern&serviceTypes=Regular"
+    },
+    {
+     "name": "Night",
+     "uri": "/Line/Route?ids=Northern&serviceTypes=Night"
+    }
+   ],
+   "crowding": {}
+  }
+ ],
+ "stopMessages": [],
+ "recommendedMaxAgeMinutes": 5,
+ "searchCriteria": {
+  "dateTime": "2026-12-05T14:00:00",
+  "dateTimeType": "Arriving",
+  "timeAdjustments": {
+   "earliest": {
+    "date": "20261205",
+    "time": "0300",
+    "timeIs": "arriving",
+    "uri": "/journey/journeyresults/910gdals/to/910gcndaw?date=20261205&time=0300&timeIs=arriving"
+   },
+   "earlier": {
+    "date": "20261205",
+    "time": "1348",
+    "timeIs": "arriving",
+    "uri": "/journey/journeyresults/910gdals/to/910gcndaw?date=20261205&time=1348&timeIs=arriving"
+   },
+   "later": {
+    "date": "20261205",
+    "time": "1415",
+    "timeIs": "arriving",
+    "uri": "/journey/journeyresults/910gdals/to/910gcndaw?date=20261205&time=1415&timeIs=arriving"
+   },
+   "latest": {
+    "date": "20261206",
+    "time": "0300",
+    "timeIs": "arriving",
+    "uri": "/journey/journeyresults/910gdals/to/910gcndaw?date=20261206&time=0300&timeIs=arriving"
+   }
+  }
+ },
+ "journeyVector": {
+  "from": "1001568",
+  "to": "1000037",
+  "via": "",
+  "uri": "/journey/journeyresults/910gdals/to/910gcndaw?date=20261205&time=1400&timeis=arriving"
+ }
+}

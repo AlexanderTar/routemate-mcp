@@ -1,0 +1,28 @@
+RouteMate
+Copyright 2026 Alexander Taraymovich
+
+Licensed under the Apache License, Version 2.0. See the LICENSE file.
+
+Data attribution (also shown on every page and in every tool response):
+
+Powered by TfL Open Data.
+Contains OS data © Crown copyright and database rights 2016 and Geomni UK
+Map data © and database rights [2019].
+Answers with National Rail legs also use National Rail data from National
+Rail Enquiries.
+RouteMate is not affiliated with or endorsed by Transport for London.
+
+Exceptions, not covered by the Apache License of this project:
+
+- The fonts and the Apple "Sign in with Apple" logo artwork under
+  internal/hosted/static; see internal/hosted/static/NOTICE.txt for their
+  licences and terms.
+- The recorded TfL responses under internal/issues/testdata,
+  internal/mcpserver/testdata, internal/plan/testdata,
+  internal/tfl/tfltest/testdata, and eval/testdata are open data. They remain
+  subject to Transport for London's transport data terms and the
+  attributions above.
+- The lettering in the RouteMate logo files and images (the README covers
+  under docs/ and the files under internal/hosted/static/img) is drawn from
+  the Bricolage Grotesque and Atkinson Hyperlegible Next typefaces, licensed
+  under the SIL Open Font License, Version 1.1.

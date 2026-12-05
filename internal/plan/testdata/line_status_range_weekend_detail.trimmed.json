@@ -1,0 +1,4853 @@
+[
+ {
+  "id": "bakerloo",
+  "name": "Bakerloo",
+  "modeName": "tube",
+  "disruptions": [],
+  "created": "2026-11-25T12:58:43.277Z",
+  "modified": "2026-11-25T12:58:43.277Z",
+  "lineStatuses": [
+   {
+    "id": 0,
+    "lineId": "bakerloo",
+    "statusSeverity": 5,
+    "statusSeverityDescription": "Part Closure",
+    "reason": "BAKERLOO LINE: Sunday 6 December, no service between Queens Park and Harrow & Wealdstone. There will also be no LIONESS LINE service between Willesden Junction and Harrow & Wealdstone. Special bus service 718 operates. LONDON NORTH WESTERN RAILWAY trains continue to stop at Harrow & Wealdstone. SOUTHERN trains stop at Wembley Central and Harrow & Wealdstone between 1300 and 2000 only",
+    "created": "0001-01-01T00:00:00",
+    "validityPeriods": [
+     {
+      "fromDate": "2026-12-06T04:30:00Z",
+      "toDate": "2026-12-07T01:29:00Z",
+      "isNow": false
+     }
+    ],
+    "disruption": {
+     "category": "PlannedWork",
+     "categoryDescription": "PlannedWork",
+     "description": "BAKERLOO LINE: Sunday 6 December, no service between Queens Park and Harrow & Wealdstone. There will also be no LIONESS LINE service between Willesden Junction and Harrow & Wealdstone. Special bus service 718 operates. LONDON NORTH WESTERN RAILWAY trains continue to stop at Harrow & Wealdstone. SOUTHERN trains stop at Wembley Central and Harrow & Wealdstone between 1300 and 2000 only",
+     "additionalInfo": "Special bus service 718 operates:Willesden Junction Station - Harlesden (Jubilee Clock / Manor Park Road, for Harlesden Town Centre and Harlesden Station) - Stonebridge Park (Harrow Road) - Wembley High Road (Park Lane junction) - Wembley Central Station - North Wembley - Preston Road (for Metropolitan line and South Kenton) - Kenton - Harrow & Wealdstone;",
+     "created": "2026-10-23T15:12:00Z",
+     "affectedRoutes": [
+      {
+       "id": "947",
+       "name": "Harrow & Wealdstone Underground Station - Elephant & Castle Underground Station",
+       "direction": "inbound",
+       "originationName": "Harrow & Wealdstone Underground Station",
+       "destinationName": "Elephant & Castle Underground Station",
+       "isEntireRouteSection": false,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 0,
+         "stopPoint": {
+          "naptanId": "940GZZLUHAW",
+          "commonName": "Harrow & Wealdstone Underground Station"
+         }
+        },
+        {
+         "ordinal": 1,
+         "stopPoint": {
+          "naptanId": "940GZZLUKEN",
+          "commonName": "Kenton Underground Station"
+         }
+        },
+        {
+         "ordinal": 2,
+         "stopPoint": {
+          "naptanId": "940GZZLUSKT",
+          "commonName": "South Kenton Underground Station"
+         }
+        },
+        {
+         "ordinal": 3,
+         "stopPoint": {
+          "naptanId": "940GZZLUNWY",
+          "commonName": "North Wembley Underground Station"
+         }
+        },
+        {
+         "ordinal": 4,
+         "stopPoint": {
+          "naptanId": "940GZZLUWYC",
+          "commonName": "Wembley Central Underground Station"
+         }
+        },
+        {
+         "ordinal": 5,
+         "stopPoint": {
+          "naptanId": "940GZZLUSGP",
+          "commonName": "Stonebridge Park Underground Station"
+         }
+        },
+        {
+         "ordinal": 6,
+         "stopPoint": {
+          "naptanId": "940GZZLUHSN",
+          "commonName": "Harlesden Underground Station"
+         }
+        },
+        {
+         "ordinal": 7,
+         "stopPoint": {
+          "naptanId": "940GZZLUWJN",
+          "commonName": "Willesden Junction Underground Station"
+         }
+        },
+        {
+         "ordinal": 8,
+         "stopPoint": {
+          "naptanId": "940GZZLUKSL",
+          "commonName": "Kensal Green Underground Station"
+         }
+        },
+        {
+         "ordinal": 9,
+         "stopPoint": {
+          "naptanId": "940GZZLUQPS",
+          "commonName": "Queen's Park Underground Station"
+         }
+        }
+       ]
+      },
+      {
+       "id": "958",
+       "name": "Elephant & Castle Underground Station - Harrow & Wealdstone Underground Station",
+       "direction": "outbound",
+       "originationName": "Elephant & Castle Underground Station",
+       "destinationName": "Harrow & Wealdstone Underground Station",
+       "isEntireRouteSection": false,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 15,
+         "stopPoint": {
+          "naptanId": "940GZZLUQPS",
+          "commonName": "Queen's Park Underground Station"
+         }
+        },
+        {
+         "ordinal": 16,
+         "stopPoint": {
+          "naptanId": "940GZZLUKSL",
+          "commonName": "Kensal Green Underground Station"
+         }
+        },
+        {
+         "ordinal": 17,
+         "stopPoint": {
+          "naptanId": "940GZZLUWJN",
+          "commonName": "Willesden Junction Underground Station"
+         }
+        },
+        {
+         "ordinal": 18,
+         "stopPoint": {
+          "naptanId": "940GZZLUHSN",
+          "commonName": "Harlesden Underground Station"
+         }
+        },
+        {
+         "ordinal": 19,
+         "stopPoint": {
+          "naptanId": "940GZZLUSGP",
+          "commonName": "Stonebridge Park Underground Station"
+         }
+        },
+        {
+         "ordinal": 20,
+         "stopPoint": {
+          "naptanId": "940GZZLUWYC",
+          "commonName": "Wembley Central Underground Station"
+         }
+        },
+        {
+         "ordinal": 21,
+         "stopPoint": {
+          "naptanId": "940GZZLUNWY",
+          "commonName": "North Wembley Underground Station"
+         }
+        },
+        {
+         "ordinal": 22,
+         "stopPoint": {
+          "naptanId": "940GZZLUSKT",
+          "commonName": "South Kenton Underground Station"
+         }
+        },
+        {
+         "ordinal": 23,
+         "stopPoint": {
+          "naptanId": "940GZZLUKEN",
+          "commonName": "Kenton Underground Station"
+         }
+        },
+        {
+         "ordinal": 24,
+         "stopPoint": {
+          "naptanId": "940GZZLUHAW",
+          "commonName": "Harrow & Wealdstone Underground Station"
+         }
+        }
+       ]
+      }
+     ],
+     "affectedStops": [
+      {
+       "naptanId": "940GZZLUHAW",
+       "commonName": "Harrow & Wealdstone Underground Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "940GZZLUHSN",
+       "commonName": "Harlesden Underground Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "940GZZLUKEN",
+       "commonName": "Kenton Underground Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "940GZZLUKSL",
+       "commonName": "Kensal Green Underground Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "940GZZLUNWY",
+       "commonName": "North Wembley Underground Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "940GZZLUQPS",
+       "commonName": "Queen's Park Underground Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "940GZZLUSGP",
+       "commonName": "Stonebridge Park Underground Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "940GZZLUSKT",
+       "commonName": "South Kenton Underground Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "940GZZLUWJN",
+       "commonName": "Willesden Junction Underground Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "940GZZLUWYC",
+       "commonName": "Wembley Central Underground Station",
+       "hubNaptanCode": null
+      }
+     ]
+    }
+   }
+  ],
+  "routeSections": [
+   {
+    "name": "Harrow & Wealdstone Underground Station - Elephant & Castle Underground Station",
+    "direction": "inbound",
+    "originationName": "Harrow & Wealdstone Underground Station",
+    "destinationName": "Elephant & Castle Underground Station",
+    "originator": "940GZZLUHAW",
+    "destination": "940GZZLUEAC",
+    "serviceType": "Regular",
+    "validTo": "2026-12-12T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Elephant & Castle Underground Station - Harrow & Wealdstone Underground Station",
+    "direction": "outbound",
+    "originationName": "Elephant & Castle Underground Station",
+    "destinationName": "Harrow & Wealdstone Underground Station",
+    "originator": "940GZZLUEAC",
+    "destination": "940GZZLUHAW",
+    "serviceType": "Regular",
+    "validTo": "2026-12-12T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   }
+  ],
+  "serviceTypes": [
+   {
+    "name": "Regular",
+    "uri": "/Line/Route?ids=Bakerloo&serviceTypes=Regular"
+   }
+  ],
+  "crowding": {}
+ },
+ {
+  "id": "central",
+  "name": "Central",
+  "modeName": "tube",
+  "disruptions": [],
+  "created": "2026-11-25T12:58:43.277Z",
+  "modified": "2026-11-25T12:58:43.277Z",
+  "lineStatuses": [
+   {
+    "id": 0,
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
+    "created": "0001-01-01T00:00:00",
+    "validityPeriods": []
+   }
+  ],
+  "routeSections": [],
+  "serviceTypes": [
+   {
+    "name": "Regular",
+    "uri": "/Line/Route?ids=Central&serviceTypes=Regular"
+   },
+   {
+    "name": "Night",
+    "uri": "/Line/Route?ids=Central&serviceTypes=Night"
+   }
+  ],
+  "crowding": {}
+ },
+ {
+  "id": "circle",
+  "name": "Circle",
+  "modeName": "tube",
+  "disruptions": [],
+  "created": "2026-11-25T12:58:43.293Z",
+  "modified": "2026-11-25T12:58:43.293Z",
+  "lineStatuses": [
+   {
+    "id": 0,
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
+    "created": "0001-01-01T00:00:00",
+    "validityPeriods": []
+   }
+  ],
+  "routeSections": [],
+  "serviceTypes": [
+   {
+    "name": "Regular",
+    "uri": "/Line/Route?ids=Circle&serviceTypes=Regular"
+   }
+  ],
+  "crowding": {}
+ },
+ {
+  "id": "district",
+  "name": "District",
+  "modeName": "tube",
+  "disruptions": [],
+  "created": "2026-11-25T12:58:43.277Z",
+  "modified": "2026-11-25T12:58:43.277Z",
+  "lineStatuses": [
+   {
+    "id": 0,
+    "lineId": "district",
+    "statusSeverity": 5,
+    "statusSeverityDescription": "Part Closure",
+    "reason": "DISTRICT LINE: Sunday 6 December, no service between Turnham Green and Richmond. There will also be no MILDMAY LINE service between Willesden Junction and Richmond. Replacement bus service R operates between Willesden Junction and Richmond via Acton Central (The Vale), South Acton (Acton Lane), Turnham Green Station, Chiswick Park (Chiswick High Road), Gunnersbury and Kew Gardens (Royal Botanic Gardens).",
+    "created": "0001-01-01T00:00:00",
+    "validityPeriods": [
+     {
+      "fromDate": "2026-12-06T04:30:00Z",
+      "toDate": "2026-12-07T01:29:00Z",
+      "isNow": false
+     }
+    ],
+    "disruption": {
+     "category": "PlannedWork",
+     "categoryDescription": "PlannedWork",
+     "description": "DISTRICT LINE: Sunday 6 December, no service between Turnham Green and Richmond. There will also be no MILDMAY LINE service between Willesden Junction and Richmond. Replacement bus service R operates between Willesden Junction and Richmond via Acton Central (The Vale), South Acton (Acton Lane), Turnham Green Station, Chiswick Park (Chiswick High Road), Gunnersbury and Kew Gardens (Royal Botanic Gardens).",
+     "created": "2026-10-23T15:15:00Z",
+     "affectedRoutes": [
+      {
+       "id": "2178",
+       "name": "Upminster Underground Station - Richmond Underground Station",
+       "direction": "inbound",
+       "originationName": "Upminster Underground Station",
+       "destinationName": "Richmond Underground Station",
+       "isEntireRouteSection": false,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 38,
+         "stopPoint": {
+          "naptanId": "940GZZLUTNG",
+          "commonName": "Turnham Green Underground Station"
+         }
+        },
+        {
+         "ordinal": 39,
+         "stopPoint": {
+          "naptanId": "940GZZLUGBY",
+          "commonName": "Gunnersbury Underground Station"
+         }
+        },
+        {
+         "ordinal": 40,
+         "stopPoint": {
+          "naptanId": "940GZZLUKWG",
+          "commonName": "Kew Gardens Underground Station"
+         }
+        },
+        {
+         "ordinal": 41,
+         "stopPoint": {
+          "naptanId": "940GZZLURMD",
+          "commonName": "Richmond Underground Station"
+         }
+        }
+       ]
+      },
+      {
+       "id": "2179",
+       "name": "Richmond Underground Station - Upminster Underground Station",
+       "direction": "outbound",
+       "originationName": "Richmond Underground Station",
+       "destinationName": "Upminster Underground Station",
+       "isEntireRouteSection": false,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 0,
+         "stopPoint": {
+          "naptanId": "940GZZLURMD",
+          "commonName": "Richmond Underground Station"
+         }
+        },
+        {
+         "ordinal": 1,
+         "stopPoint": {
+          "naptanId": "940GZZLUKWG",
+          "commonName": "Kew Gardens Underground Station"
+         }
+        },
+        {
+         "ordinal": 2,
+         "stopPoint": {
+          "naptanId": "940GZZLUGBY",
+          "commonName": "Gunnersbury Underground Station"
+         }
+        },
+        {
+         "ordinal": 3,
+         "stopPoint": {
+          "naptanId": "940GZZLUTNG",
+          "commonName": "Turnham Green Underground Station"
+         }
+        }
+       ]
+      },
+      {
+       "id": "2185",
+       "name": "Edgware Road (Circle Line) Underground Station - Richmond Underground Station",
+       "direction": "inbound",
+       "originationName": "Edgware Road (Circle Line) Underground Station",
+       "destinationName": "Richmond Underground Station",
+       "isEntireRouteSection": false,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 11,
+         "stopPoint": {
+          "naptanId": "940GZZLUTNG",
+          "commonName": "Turnham Green Underground Station"
+         }
+        },
+        {
+         "ordinal": 12,
+         "stopPoint": {
+          "naptanId": "940GZZLUGBY",
+          "commonName": "Gunnersbury Underground Station"
+         }
+        },
+        {
+         "ordinal": 13,
+         "stopPoint": {
+          "naptanId": "940GZZLUKWG",
+          "commonName": "Kew Gardens Underground Station"
+         }
+        },
+        {
+         "ordinal": 14,
+         "stopPoint": {
+          "naptanId": "940GZZLURMD",
+          "commonName": "Richmond Underground Station"
+         }
+        }
+       ]
+      },
+      {
+       "id": "2189",
+       "name": "Richmond Underground Station - Edgware Road (Circle Line) Underground Station",
+       "direction": "outbound",
+       "originationName": "Richmond Underground Station",
+       "destinationName": "Edgware Road (Circle Line) Underground Station",
+       "isEntireRouteSection": false,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 0,
+         "stopPoint": {
+          "naptanId": "940GZZLURMD",
+          "commonName": "Richmond Underground Station"
+         }
+        },
+        {
+         "ordinal": 1,
+         "stopPoint": {
+          "naptanId": "940GZZLUKWG",
+          "commonName": "Kew Gardens Underground Station"
+         }
+        },
+        {
+         "ordinal": 2,
+         "stopPoint": {
+          "naptanId": "940GZZLUGBY",
+          "commonName": "Gunnersbury Underground Station"
+         }
+        },
+        {
+         "ordinal": 3,
+         "stopPoint": {
+          "naptanId": "940GZZLUTNG",
+          "commonName": "Turnham Green Underground Station"
+         }
+        }
+       ]
+      }
+     ],
+     "affectedStops": [
+      {
+       "naptanId": "940GZZLUTNG",
+       "commonName": "Turnham Green Underground Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "940GZZLUGBY",
+       "commonName": "Gunnersbury Underground Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "940GZZLUKWG",
+       "commonName": "Kew Gardens Underground Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "940GZZLURMD",
+       "commonName": "Richmond Underground Station",
+       "hubNaptanCode": null
+      }
+     ]
+    }
+   }
+  ],
+  "routeSections": [
+   {
+    "name": "Upminster Underground Station - Ealing Broadway Underground Station",
+    "direction": "inbound",
+    "originationName": "Upminster Underground Station",
+    "destinationName": "Ealing Broadway Underground Station",
+    "originator": "940GZZLUUPM",
+    "destination": "940GZZLUEBY",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Ealing Broadway Underground Station - Upminster Underground Station",
+    "direction": "outbound",
+    "originationName": "Ealing Broadway Underground Station",
+    "destinationName": "Upminster Underground Station",
+    "originator": "940GZZLUEBY",
+    "destination": "940GZZLUUPM",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Upminster Underground Station - Richmond Underground Station",
+    "direction": "inbound",
+    "originationName": "Upminster Underground Station",
+    "destinationName": "Richmond Underground Station",
+    "originator": "940GZZLUUPM",
+    "destination": "940GZZLURMD",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Richmond Underground Station - Upminster Underground Station",
+    "direction": "outbound",
+    "originationName": "Richmond Underground Station",
+    "destinationName": "Upminster Underground Station",
+    "originator": "940GZZLURMD",
+    "destination": "940GZZLUUPM",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Upminster Underground Station - Wimbledon Underground Station",
+    "direction": "inbound",
+    "originationName": "Upminster Underground Station",
+    "destinationName": "Wimbledon Underground Station",
+    "originator": "940GZZLUUPM",
+    "destination": "940GZZLUWIM",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Wimbledon Underground Station - Upminster Underground Station",
+    "direction": "outbound",
+    "originationName": "Wimbledon Underground Station",
+    "destinationName": "Upminster Underground Station",
+    "originator": "940GZZLUWIM",
+    "destination": "940GZZLUUPM",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Edgware Road (Circle Line) Underground Station - Ealing Broadway Underground Station",
+    "direction": "inbound",
+    "originationName": "Edgware Road (Circle Line) Underground Station",
+    "destinationName": "Ealing Broadway Underground Station",
+    "originator": "940GZZLUERC",
+    "destination": "940GZZLUEBY",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Ealing Broadway Underground Station - Edgware Road (Circle Line) Underground Station",
+    "direction": "outbound",
+    "originationName": "Ealing Broadway Underground Station",
+    "destinationName": "Edgware Road (Circle Line) Underground Station",
+    "originator": "940GZZLUEBY",
+    "destination": "940GZZLUERC",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Edgware Road (Circle Line) Underground Station - Richmond Underground Station",
+    "direction": "inbound",
+    "originationName": "Edgware Road (Circle Line) Underground Station",
+    "destinationName": "Richmond Underground Station",
+    "originator": "940GZZLUERC",
+    "destination": "940GZZLURMD",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Richmond Underground Station - Edgware Road (Circle Line) Underground Station",
+    "direction": "outbound",
+    "originationName": "Richmond Underground Station",
+    "destinationName": "Edgware Road (Circle Line) Underground Station",
+    "originator": "940GZZLURMD",
+    "destination": "940GZZLUERC",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Edgware Road (Circle Line) Underground Station - Wimbledon Underground Station",
+    "direction": "inbound",
+    "originationName": "Edgware Road (Circle Line) Underground Station",
+    "destinationName": "Wimbledon Underground Station",
+    "originator": "940GZZLUERC",
+    "destination": "940GZZLUWIM",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Wimbledon Underground Station - Edgware Road (Circle Line) Underground Station",
+    "direction": "outbound",
+    "originationName": "Wimbledon Underground Station",
+    "destinationName": "Edgware Road (Circle Line) Underground Station",
+    "originator": "940GZZLUWIM",
+    "destination": "940GZZLUERC",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Edgware Road (Circle Line) Underground Station - Kensington (Olympia) Underground Station",
+    "direction": "inbound",
+    "originationName": "Edgware Road (Circle Line) Underground Station",
+    "destinationName": "Kensington (Olympia) Underground Station",
+    "originator": "940GZZLUERC",
+    "destination": "940GZZLUKOY",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Kensington (Olympia) Underground Station - Edgware Road (Circle Line) Underground Station",
+    "direction": "outbound",
+    "originationName": "Kensington (Olympia) Underground Station",
+    "destinationName": "Edgware Road (Circle Line) Underground Station",
+    "originator": "940GZZLUKOY",
+    "destination": "940GZZLUERC",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   }
+  ],
+  "serviceTypes": [
+   {
+    "name": "Regular",
+    "uri": "/Line/Route?ids=District&serviceTypes=Regular"
+   }
+  ],
+  "crowding": {}
+ },
+ {
+  "id": "dlr",
+  "name": "DLR",
+  "modeName": "dlr",
+  "disruptions": [],
+  "created": "2026-11-25T12:58:43.277Z",
+  "modified": "2026-11-25T12:58:43.277Z",
+  "lineStatuses": [
+   {
+    "id": 0,
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
+    "created": "0001-01-01T00:00:00",
+    "validityPeriods": []
+   }
+  ],
+  "routeSections": [],
+  "serviceTypes": [
+   {
+    "name": "Regular",
+    "uri": "/Line/Route?ids=DLR&serviceTypes=Regular"
+   }
+  ],
+  "crowding": {}
+ },
+ {
+  "id": "elizabeth",
+  "name": "Elizabeth line",
+  "modeName": "elizabeth-line",
+  "disruptions": [],
+  "created": "2026-11-25T12:58:43.277Z",
+  "modified": "2026-11-25T12:58:43.277Z",
+  "lineStatuses": [
+   {
+    "id": 0,
+    "lineId": "elizabeth",
+    "statusSeverity": 5,
+    "statusSeverityDescription": "Part Closure",
+    "reason": "ELIZABETH LINE: Sunday 6 December, until 0900, no service between West Drayton and Slough. Replacement bus service W1 operates between Hayes & Harlington and Slough via West Drayton and Langley (not serving Iver).",
+    "created": "0001-01-01T00:00:00",
+    "validityPeriods": [
+     {
+      "fromDate": "2026-12-06T04:30:00Z",
+      "toDate": "2026-12-06T09:00:00Z",
+      "isNow": false
+     }
+    ],
+    "disruption": {
+     "category": "PlannedWork",
+     "categoryDescription": "PlannedWork",
+     "description": "ELIZABETH LINE: Sunday 6 December, until 0900, no service between West Drayton and Slough. Replacement bus service W1 operates between Hayes & Harlington and Slough via West Drayton and Langley (not serving Iver).",
+     "created": "2026-10-23T16:28:00Z",
+     "affectedRoutes": [
+      {
+       "id": "1775",
+       "name": "Reading Rail Station - Abbey Wood",
+       "direction": "inbound",
+       "originationName": "Reading Rail Station",
+       "destinationName": "Abbey Wood",
+       "isEntireRouteSection": false,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 5,
+         "stopPoint": {
+          "naptanId": "910GSLOUGH",
+          "commonName": "Slough Rail Station"
+         }
+        },
+        {
+         "ordinal": 6,
+         "stopPoint": {
+          "naptanId": "910GLANGLEY",
+          "commonName": "Langley (Berks) Rail Station"
+         }
+        },
+        {
+         "ordinal": 7,
+         "stopPoint": {
+          "naptanId": "910GIVER",
+          "commonName": "Iver Rail Station"
+         }
+        },
+        {
+         "ordinal": 8,
+         "stopPoint": {
+          "naptanId": "910GWDRYTON",
+          "commonName": "West Drayton Rail Station"
+         }
+        }
+       ]
+      },
+      {
+       "id": "1777",
+       "name": "Abbey Wood - Reading Rail Station",
+       "direction": "outbound",
+       "originationName": "Abbey Wood",
+       "destinationName": "Reading Rail Station",
+       "isEntireRouteSection": false,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 16,
+         "stopPoint": {
+          "naptanId": "910GWDRYTON",
+          "commonName": "West Drayton Rail Station"
+         }
+        },
+        {
+         "ordinal": 17,
+         "stopPoint": {
+          "naptanId": "910GIVER",
+          "commonName": "Iver Rail Station"
+         }
+        },
+        {
+         "ordinal": 18,
+         "stopPoint": {
+          "naptanId": "910GLANGLEY",
+          "commonName": "Langley (Berks) Rail Station"
+         }
+        },
+        {
+         "ordinal": 19,
+         "stopPoint": {
+          "naptanId": "910GSLOUGH",
+          "commonName": "Slough Rail Station"
+         }
+        }
+       ]
+      },
+      {
+       "id": "1794",
+       "name": "Reading Rail Station - London Paddington Rail Station",
+       "direction": "inbound",
+       "originationName": "Reading Rail Station",
+       "destinationName": "London Paddington Rail Station",
+       "isEntireRouteSection": false,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 5,
+         "stopPoint": {
+          "naptanId": "910GSLOUGH",
+          "commonName": "Slough Rail Station"
+         }
+        },
+        {
+         "ordinal": 6,
+         "stopPoint": {
+          "naptanId": "910GLANGLEY",
+          "commonName": "Langley (Berks) Rail Station"
+         }
+        },
+        {
+         "ordinal": 7,
+         "stopPoint": {
+          "naptanId": "910GIVER",
+          "commonName": "Iver Rail Station"
+         }
+        },
+        {
+         "ordinal": 8,
+         "stopPoint": {
+          "naptanId": "910GWDRYTON",
+          "commonName": "West Drayton Rail Station"
+         }
+        }
+       ]
+      },
+      {
+       "id": "1796",
+       "name": "London Paddington Rail Station - Reading Rail Station",
+       "direction": "outbound",
+       "originationName": "London Paddington Rail Station",
+       "destinationName": "Reading Rail Station",
+       "isEntireRouteSection": false,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 7,
+         "stopPoint": {
+          "naptanId": "910GWDRYTON",
+          "commonName": "West Drayton Rail Station"
+         }
+        },
+        {
+         "ordinal": 8,
+         "stopPoint": {
+          "naptanId": "910GIVER",
+          "commonName": "Iver Rail Station"
+         }
+        },
+        {
+         "ordinal": 9,
+         "stopPoint": {
+          "naptanId": "910GLANGLEY",
+          "commonName": "Langley (Berks) Rail Station"
+         }
+        },
+        {
+         "ordinal": 10,
+         "stopPoint": {
+          "naptanId": "910GSLOUGH",
+          "commonName": "Slough Rail Station"
+         }
+        }
+       ]
+      }
+     ],
+     "affectedStops": [
+      {
+       "naptanId": "910GIVER",
+       "commonName": "Iver Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GLANGLEY",
+       "commonName": "Langley (Berks) Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GSLOUGH",
+       "commonName": "Slough Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GWDRYTON",
+       "commonName": "West Drayton Rail Station",
+       "hubNaptanCode": null
+      }
+     ]
+    }
+   }
+  ],
+  "routeSections": [
+   {
+    "name": "Heathrow Terminal 4 Rail Station - Shenfield Rail Station",
+    "direction": "inbound",
+    "originationName": "Heathrow Terminal 4 Rail Station",
+    "destinationName": "Shenfield Rail Station",
+    "originator": "910GHTRWTM4",
+    "destination": "910GSHENFLD",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Heathrow Terminal 5 Rail Station - Shenfield Rail Station",
+    "direction": "inbound",
+    "originationName": "Heathrow Terminal 5 Rail Station",
+    "destinationName": "Shenfield Rail Station",
+    "originator": "910GHTRWTM5",
+    "destination": "910GSHENFLD",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Shenfield Rail Station - Heathrow Terminal 4 Rail Station",
+    "direction": "outbound",
+    "originationName": "Shenfield Rail Station",
+    "destinationName": "Heathrow Terminal 4 Rail Station",
+    "originator": "910GSHENFLD",
+    "destination": "910GHTRWTM4",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Shenfield Rail Station - Heathrow Terminal 5 Rail Station",
+    "direction": "outbound",
+    "originationName": "Shenfield Rail Station",
+    "destinationName": "Heathrow Terminal 5 Rail Station",
+    "originator": "910GSHENFLD",
+    "destination": "910GHTRWTM5",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Reading Rail Station - Abbey Wood",
+    "direction": "inbound",
+    "originationName": "Reading Rail Station",
+    "destinationName": "Abbey Wood",
+    "originator": "910GRDNGSTN",
+    "destination": "910GABWDXR",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Abbey Wood - Reading Rail Station",
+    "direction": "outbound",
+    "originationName": "Abbey Wood",
+    "destinationName": "Reading Rail Station",
+    "originator": "910GABWDXR",
+    "destination": "910GRDNGSTN",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Paddington - Shenfield Rail Station",
+    "direction": "inbound",
+    "originationName": "Paddington",
+    "destinationName": "Shenfield Rail Station",
+    "originator": "910GPADTLL",
+    "destination": "910GSHENFLD",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Heathrow Terminal 4 Rail Station - Abbey Wood",
+    "direction": "inbound",
+    "originationName": "Heathrow Terminal 4 Rail Station",
+    "destinationName": "Abbey Wood",
+    "originator": "910GHTRWTM4",
+    "destination": "910GABWDXR",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Heathrow Terminal 5 Rail Station - Abbey Wood",
+    "direction": "inbound",
+    "originationName": "Heathrow Terminal 5 Rail Station",
+    "destinationName": "Abbey Wood",
+    "originator": "910GHTRWTM5",
+    "destination": "910GABWDXR",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Abbey Wood - Heathrow Terminal 4 Rail Station",
+    "direction": "outbound",
+    "originationName": "Abbey Wood",
+    "destinationName": "Heathrow Terminal 4 Rail Station",
+    "originator": "910GABWDXR",
+    "destination": "910GHTRWTM4",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Abbey Wood - Heathrow Terminal 5 Rail Station",
+    "direction": "outbound",
+    "originationName": "Abbey Wood",
+    "destinationName": "Heathrow Terminal 5 Rail Station",
+    "originator": "910GABWDXR",
+    "destination": "910GHTRWTM5",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Reading Rail Station - London Paddington Rail Station",
+    "direction": "inbound",
+    "originationName": "Reading Rail Station",
+    "destinationName": "London Paddington Rail Station",
+    "originator": "910GRDNGSTN",
+    "destination": "910GPADTON",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "London Paddington Rail Station - Reading Rail Station",
+    "direction": "outbound",
+    "originationName": "London Paddington Rail Station",
+    "destinationName": "Reading Rail Station",
+    "originator": "910GPADTON",
+    "destination": "910GRDNGSTN",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "London Liverpool Street Rail Station - Shenfield Rail Station",
+    "direction": "inbound",
+    "originationName": "London Liverpool Street Rail Station",
+    "destinationName": "Shenfield Rail Station",
+    "originator": "910GLIVST",
+    "destination": "910GSHENFLD",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Shenfield Rail Station - London Liverpool Street Rail Station",
+    "direction": "outbound",
+    "originationName": "Shenfield Rail Station",
+    "destinationName": "London Liverpool Street Rail Station",
+    "originator": "910GSHENFLD",
+    "destination": "910GLIVST",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Heathrow Terminal 4 Rail Station - London Paddington Rail Station",
+    "direction": "inbound",
+    "originationName": "Heathrow Terminal 4 Rail Station",
+    "destinationName": "London Paddington Rail Station",
+    "originator": "910GHTRWTM4",
+    "destination": "910GPADTON",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Heathrow Terminal 5 Rail Station - London Paddington Rail Station",
+    "direction": "inbound",
+    "originationName": "Heathrow Terminal 5 Rail Station",
+    "destinationName": "London Paddington Rail Station",
+    "originator": "910GHTRWTM5",
+    "destination": "910GPADTON",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "London Paddington Rail Station - Heathrow Terminal 4 Rail Station",
+    "direction": "outbound",
+    "originationName": "London Paddington Rail Station",
+    "destinationName": "Heathrow Terminal 4 Rail Station",
+    "originator": "910GPADTON",
+    "destination": "910GHTRWTM4",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "London Paddington Rail Station - Heathrow Terminal 5 Rail Station",
+    "direction": "outbound",
+    "originationName": "London Paddington Rail Station",
+    "destinationName": "Heathrow Terminal 5 Rail Station",
+    "originator": "910GPADTON",
+    "destination": "910GHTRWTM5",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   }
+  ],
+  "serviceTypes": [
+   {
+    "name": "Regular",
+    "uri": "/Line/Route?ids=Elizabeth line&serviceTypes=Regular"
+   }
+  ],
+  "crowding": {}
+ },
+ {
+  "id": "hammersmith-city",
+  "name": "Hammersmith & City",
+  "modeName": "tube",
+  "disruptions": [],
+  "created": "2026-11-25T12:58:43.293Z",
+  "modified": "2026-11-25T12:58:43.293Z",
+  "lineStatuses": [
+   {
+    "id": 0,
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
+    "created": "0001-01-01T00:00:00",
+    "validityPeriods": []
+   }
+  ],
+  "routeSections": [],
+  "serviceTypes": [
+   {
+    "name": "Regular",
+    "uri": "/Line/Route?ids=Hammersmith & City&serviceTypes=Regular"
+   }
+  ],
+  "crowding": {}
+ },
+ {
+  "id": "jubilee",
+  "name": "Jubilee",
+  "modeName": "tube",
+  "disruptions": [],
+  "created": "2026-11-25T12:58:43.277Z",
+  "modified": "2026-11-25T12:58:43.277Z",
+  "lineStatuses": [
+   {
+    "id": 0,
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
+    "created": "0001-01-01T00:00:00",
+    "validityPeriods": []
+   }
+  ],
+  "routeSections": [],
+  "serviceTypes": [
+   {
+    "name": "Regular",
+    "uri": "/Line/Route?ids=Jubilee&serviceTypes=Regular"
+   },
+   {
+    "name": "Night",
+    "uri": "/Line/Route?ids=Jubilee&serviceTypes=Night"
+   }
+  ],
+  "crowding": {}
+ },
+ {
+  "id": "liberty",
+  "name": "Liberty",
+  "modeName": "overground",
+  "disruptions": [],
+  "created": "2026-11-25T12:58:43.293Z",
+  "modified": "2026-11-25T12:58:43.293Z",
+  "lineStatuses": [
+   {
+    "id": 0,
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
+    "created": "0001-01-01T00:00:00",
+    "validityPeriods": []
+   }
+  ],
+  "routeSections": [],
+  "serviceTypes": [
+   {
+    "name": "Regular",
+    "uri": "/Line/Route?ids=Liberty&serviceTypes=Regular"
+   }
+  ],
+  "crowding": {}
+ },
+ {
+  "id": "lioness",
+  "name": "Lioness",
+  "modeName": "overground",
+  "disruptions": [],
+  "created": "2026-11-25T12:58:43.277Z",
+  "modified": "2026-11-25T12:58:43.277Z",
+  "lineStatuses": [
+   {
+    "id": 0,
+    "lineId": "lioness",
+    "statusSeverity": 7,
+    "statusSeverityDescription": "Reduced Service",
+    "reason": "LIONESS LINE: Sunday 6 December, a reduced service will operate between Euston and South Hampstead, and the 2359 last train from Euston to Willesden Junction will not run.",
+    "created": "0001-01-01T00:00:00",
+    "validityPeriods": [
+     {
+      "fromDate": "2026-12-06T04:30:00Z",
+      "toDate": "2026-12-07T01:29:00Z",
+      "isNow": false
+     }
+    ],
+    "disruption": {
+     "category": "PlannedWork",
+     "categoryDescription": "PlannedWork",
+     "description": "LIONESS LINE: Sunday 6 December, a reduced service will operate between Euston and South Hampstead, and the 2359 last train from Euston to Willesden Junction will not run.",
+     "created": "2026-10-26T13:44:00Z",
+     "affectedRoutes": [
+      {
+       "id": "70",
+       "name": "Watford Junction Rail Station - London Euston Rail Station",
+       "direction": "inbound",
+       "originationName": "Watford Junction Rail Station",
+       "destinationName": "London Euston Rail Station",
+       "isEntireRouteSection": false,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 17,
+         "stopPoint": {
+          "naptanId": "910GSHMPSTD",
+          "commonName": "South Hampstead Rail Station"
+         }
+        },
+        {
+         "ordinal": 18,
+         "stopPoint": {
+          "naptanId": "910GEUSTON",
+          "commonName": "London Euston Rail Station"
+         }
+        }
+       ]
+      },
+      {
+       "id": "71",
+       "name": "London Euston Rail Station - Watford Junction Rail Station",
+       "direction": "outbound",
+       "originationName": "London Euston Rail Station",
+       "destinationName": "Watford Junction Rail Station",
+       "isEntireRouteSection": false,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 0,
+         "stopPoint": {
+          "naptanId": "910GEUSTON",
+          "commonName": "London Euston Rail Station"
+         }
+        },
+        {
+         "ordinal": 1,
+         "stopPoint": {
+          "naptanId": "910GSHMPSTD",
+          "commonName": "South Hampstead Rail Station"
+         }
+        }
+       ]
+      }
+     ],
+     "affectedStops": [
+      {
+       "naptanId": "910GEUSTON",
+       "commonName": "London Euston Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GSHMPSTD",
+       "commonName": "South Hampstead Rail Station",
+       "hubNaptanCode": null
+      }
+     ]
+    }
+   },
+   {
+    "id": 0,
+    "lineId": "lioness",
+    "statusSeverity": 7,
+    "statusSeverityDescription": "Reduced Service",
+    "reason": "LIONESS LINE: Sunday 6 December, a reduced service operates between Harrow & Wealdstone and Watford Junction.",
+    "created": "0001-01-01T00:00:00",
+    "validityPeriods": [
+     {
+      "fromDate": "2026-12-06T04:30:00Z",
+      "toDate": "2026-12-07T01:29:00Z",
+      "isNow": false
+     }
+    ],
+    "disruption": {
+     "category": "PlannedWork",
+     "categoryDescription": "PlannedWork",
+     "description": "LIONESS LINE: Sunday 6 December, a reduced service operates between Harrow & Wealdstone and Watford Junction.",
+     "created": "2026-10-26T13:49:00Z",
+     "affectedRoutes": [
+      {
+       "id": "70",
+       "name": "Watford Junction Rail Station - London Euston Rail Station",
+       "direction": "inbound",
+       "originationName": "Watford Junction Rail Station",
+       "destinationName": "London Euston Rail Station",
+       "isEntireRouteSection": false,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 0,
+         "stopPoint": {
+          "naptanId": "910GWATFJDC",
+          "commonName": "Watford Junction Rail Station"
+         }
+        },
+        {
+         "ordinal": 1,
+         "stopPoint": {
+          "naptanId": "910GWATFDHS",
+          "commonName": "Watford High Street Rail Station"
+         }
+        },
+        {
+         "ordinal": 2,
+         "stopPoint": {
+          "naptanId": "910GBUSHYDC",
+          "commonName": "Bushey Rail Station"
+         }
+        },
+        {
+         "ordinal": 3,
+         "stopPoint": {
+          "naptanId": "910GCRPNDPK",
+          "commonName": "Carpenders Park Rail Station"
+         }
+        },
+        {
+         "ordinal": 4,
+         "stopPoint": {
+          "naptanId": "910GHTCHEND",
+          "commonName": "Hatch End Rail Station"
+         }
+        },
+        {
+         "ordinal": 5,
+         "stopPoint": {
+          "naptanId": "910GHEDSTNL",
+          "commonName": "Headstone Lane Rail Station"
+         }
+        },
+        {
+         "ordinal": 6,
+         "stopPoint": {
+          "naptanId": "910GHROW",
+          "commonName": "Harrow & Wealdstone Rail Station"
+         }
+        }
+       ]
+      },
+      {
+       "id": "71",
+       "name": "London Euston Rail Station - Watford Junction Rail Station",
+       "direction": "outbound",
+       "originationName": "London Euston Rail Station",
+       "destinationName": "Watford Junction Rail Station",
+       "isEntireRouteSection": false,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 12,
+         "stopPoint": {
+          "naptanId": "910GHROW",
+          "commonName": "Harrow & Wealdstone Rail Station"
+         }
+        },
+        {
+         "ordinal": 13,
+         "stopPoint": {
+          "naptanId": "910GHEDSTNL",
+          "commonName": "Headstone Lane Rail Station"
+         }
+        },
+        {
+         "ordinal": 14,
+         "stopPoint": {
+          "naptanId": "910GHTCHEND",
+          "commonName": "Hatch End Rail Station"
+         }
+        },
+        {
+         "ordinal": 15,
+         "stopPoint": {
+          "naptanId": "910GCRPNDPK",
+          "commonName": "Carpenders Park Rail Station"
+         }
+        },
+        {
+         "ordinal": 16,
+         "stopPoint": {
+          "naptanId": "910GBUSHYDC",
+          "commonName": "Bushey Rail Station"
+         }
+        },
+        {
+         "ordinal": 17,
+         "stopPoint": {
+          "naptanId": "910GWATFDHS",
+          "commonName": "Watford High Street Rail Station"
+         }
+        },
+        {
+         "ordinal": 18,
+         "stopPoint": {
+          "naptanId": "910GWATFJDC",
+          "commonName": "Watford Junction Rail Station"
+         }
+        }
+       ]
+      }
+     ],
+     "affectedStops": [
+      {
+       "naptanId": "910GBUSHYDC",
+       "commonName": "Bushey Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GCRPNDPK",
+       "commonName": "Carpenders Park Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GHEDSTNL",
+       "commonName": "Headstone Lane Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GHROW",
+       "commonName": "Harrow & Wealdstone Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GHTCHEND",
+       "commonName": "Hatch End Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GWATFDHS",
+       "commonName": "Watford High Street Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GWATFJDC",
+       "commonName": "Watford Junction Rail Station",
+       "hubNaptanCode": null
+      }
+     ]
+    }
+   },
+   {
+    "id": 0,
+    "lineId": "lioness",
+    "statusSeverity": 5,
+    "statusSeverityDescription": "Part Closure",
+    "reason": "LIONESS LINE: Sunday 6 December, no service between Willesden Junction and Harrow & Wealdstone. There will also be no BAKERLOO LINE service between Queens Park and Harrow & Wealdstone. Special bus service 718 operates. LONDON NORTH WESTERN RAILWAY trains continue to stop at Harrow & Wealdstone. SOUTHERN trains stop at Wembley Central and Harrow & Wealdstone between 1300 and 2000 only",
+    "created": "0001-01-01T00:00:00",
+    "validityPeriods": [
+     {
+      "fromDate": "2026-12-06T04:30:00Z",
+      "toDate": "2026-12-07T01:29:00Z",
+      "isNow": false
+     }
+    ],
+    "disruption": {
+     "category": "PlannedWork",
+     "categoryDescription": "PlannedWork",
+     "description": "LIONESS LINE: Sunday 6 December, no service between Willesden Junction and Harrow & Wealdstone. There will also be no BAKERLOO LINE service between Queens Park and Harrow & Wealdstone. Special bus service 718 operates. LONDON NORTH WESTERN RAILWAY trains continue to stop at Harrow & Wealdstone. SOUTHERN trains stop at Wembley Central and Harrow & Wealdstone between 1300 and 2000 only",
+     "additionalInfo": "Special bus service 718 operates:Willesden Junction Station - Harlesden (Jubilee Clock / Manor Park Road, for Harlesden Town Centre and Harlesden Station) - Stonebridge Park (Harrow Road) - Wembley High Road (Park Lane junction) - Wembley Central Station - North Wembley - Preston Road (for Metropolitan line and South Kenton) - Kenton - Harrow & Wealdstone;",
+     "created": "2026-10-26T13:46:00Z",
+     "affectedRoutes": [
+      {
+       "id": "70",
+       "name": "Watford Junction Rail Station - London Euston Rail Station",
+       "direction": "inbound",
+       "originationName": "Watford Junction Rail Station",
+       "destinationName": "London Euston Rail Station",
+       "isEntireRouteSection": false,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 6,
+         "stopPoint": {
+          "naptanId": "910GHROW",
+          "commonName": "Harrow & Wealdstone Rail Station"
+         }
+        },
+        {
+         "ordinal": 7,
+         "stopPoint": {
+          "naptanId": "910GKTON",
+          "commonName": "Kenton Rail Station"
+         }
+        },
+        {
+         "ordinal": 8,
+         "stopPoint": {
+          "naptanId": "910GSKENTON",
+          "commonName": "South Kenton Rail Station"
+         }
+        },
+        {
+         "ordinal": 9,
+         "stopPoint": {
+          "naptanId": "910GNWEMBLY",
+          "commonName": "North Wembley Rail Station"
+         }
+        },
+        {
+         "ordinal": 10,
+         "stopPoint": {
+          "naptanId": "910GWMBY",
+          "commonName": "Wembley Central Rail Station"
+         }
+        },
+        {
+         "ordinal": 11,
+         "stopPoint": {
+          "naptanId": "910GSTNBGPK",
+          "commonName": "Stonebridge Park Rail Station"
+         }
+        },
+        {
+         "ordinal": 12,
+         "stopPoint": {
+          "naptanId": "910GHARLSDN",
+          "commonName": "Harlesden Rail Station"
+         }
+        },
+        {
+         "ordinal": 13,
+         "stopPoint": {
+          "naptanId": "910GWLSDJHL",
+          "commonName": "Willesden Junction Rail Station"
+         }
+        }
+       ]
+      },
+      {
+       "id": "71",
+       "name": "London Euston Rail Station - Watford Junction Rail Station",
+       "direction": "outbound",
+       "originationName": "London Euston Rail Station",
+       "destinationName": "Watford Junction Rail Station",
+       "isEntireRouteSection": false,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 5,
+         "stopPoint": {
+          "naptanId": "910GWLSDJHL",
+          "commonName": "Willesden Junction Rail Station"
+         }
+        },
+        {
+         "ordinal": 6,
+         "stopPoint": {
+          "naptanId": "910GHARLSDN",
+          "commonName": "Harlesden Rail Station"
+         }
+        },
+        {
+         "ordinal": 7,
+         "stopPoint": {
+          "naptanId": "910GSTNBGPK",
+          "commonName": "Stonebridge Park Rail Station"
+         }
+        },
+        {
+         "ordinal": 8,
+         "stopPoint": {
+          "naptanId": "910GWMBY",
+          "commonName": "Wembley Central Rail Station"
+         }
+        },
+        {
+         "ordinal": 9,
+         "stopPoint": {
+          "naptanId": "910GNWEMBLY",
+          "commonName": "North Wembley Rail Station"
+         }
+        },
+        {
+         "ordinal": 10,
+         "stopPoint": {
+          "naptanId": "910GSKENTON",
+          "commonName": "South Kenton Rail Station"
+         }
+        },
+        {
+         "ordinal": 11,
+         "stopPoint": {
+          "naptanId": "910GKTON",
+          "commonName": "Kenton Rail Station"
+         }
+        },
+        {
+         "ordinal": 12,
+         "stopPoint": {
+          "naptanId": "910GHROW",
+          "commonName": "Harrow & Wealdstone Rail Station"
+         }
+        }
+       ]
+      }
+     ],
+     "affectedStops": [
+      {
+       "naptanId": "910GHARLSDN",
+       "commonName": "Harlesden Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GHROW",
+       "commonName": "Harrow & Wealdstone Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GKTON",
+       "commonName": "Kenton Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GNWEMBLY",
+       "commonName": "North Wembley Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GSKENTON",
+       "commonName": "South Kenton Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GSTNBGPK",
+       "commonName": "Stonebridge Park Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GWLSDJHL",
+       "commonName": "Willesden Junction Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GWMBY",
+       "commonName": "Wembley Central Rail Station",
+       "hubNaptanCode": null
+      }
+     ]
+    }
+   }
+  ],
+  "routeSections": [
+   {
+    "name": "Watford Junction Rail Station - London Euston Rail Station",
+    "direction": "inbound",
+    "originationName": "Watford Junction Rail Station",
+    "destinationName": "London Euston Rail Station",
+    "originator": "910GWATFJDC",
+    "destination": "910GEUSTON",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "London Euston Rail Station - Watford Junction Rail Station",
+    "direction": "outbound",
+    "originationName": "London Euston Rail Station",
+    "destinationName": "Watford Junction Rail Station",
+    "originator": "910GEUSTON",
+    "destination": "910GWATFJDC",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   }
+  ],
+  "serviceTypes": [
+   {
+    "name": "Regular",
+    "uri": "/Line/Route?ids=Lioness&serviceTypes=Regular"
+   }
+  ],
+  "crowding": {}
+ },
+ {
+  "id": "metropolitan",
+  "name": "Metropolitan",
+  "modeName": "tube",
+  "disruptions": [],
+  "created": "2026-11-25T12:58:43.277Z",
+  "modified": "2026-11-25T12:58:43.277Z",
+  "lineStatuses": [
+   {
+    "id": 0,
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
+    "created": "0001-01-01T00:00:00",
+    "validityPeriods": []
+   }
+  ],
+  "routeSections": [],
+  "serviceTypes": [
+   {
+    "name": "Regular",
+    "uri": "/Line/Route?ids=Metropolitan&serviceTypes=Regular"
+   }
+  ],
+  "crowding": {}
+ },
+ {
+  "id": "mildmay",
+  "name": "Mildmay",
+  "modeName": "overground",
+  "disruptions": [],
+  "created": "2026-11-25T12:58:43.277Z",
+  "modified": "2026-11-25T12:58:43.277Z",
+  "lineStatuses": [
+   {
+    "id": 0,
+    "lineId": "mildmay",
+    "statusSeverity": 7,
+    "statusSeverityDescription": "Reduced Service",
+    "reason": "MILDMAY LINE: Saturday 5 December, the 2131 train from Richmond to Stratford and the 2259 train from Stratford to Richmond will terminate at Willesden Junction.",
+    "created": "0001-01-01T00:00:00",
+    "validityPeriods": [
+     {
+      "fromDate": "2026-12-05T21:30:00Z",
+      "toDate": "2026-12-05T23:45:00Z",
+      "isNow": false
+     }
+    ],
+    "disruption": {
+     "category": "PlannedWork",
+     "categoryDescription": "PlannedWork",
+     "description": "MILDMAY LINE: Saturday 5 December, the 2131 train from Richmond to Stratford and the 2259 train from Stratford to Richmond will terminate at Willesden Junction.",
+     "created": "2026-10-26T13:30:00Z",
+     "affectedRoutes": [
+      {
+       "id": "448",
+       "name": "Richmond (London) Rail Station - Stratford (London) Rail Station",
+       "direction": "inbound",
+       "originationName": "Richmond (London) Rail Station",
+       "destinationName": "Stratford (London) Rail Station",
+       "isEntireRouteSection": true,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 0,
+         "stopPoint": {
+          "naptanId": "910GRICHMND",
+          "commonName": "Richmond (London) Rail Station"
+         }
+        },
+        {
+         "ordinal": 1,
+         "stopPoint": {
+          "naptanId": "910GKEWGRDN",
+          "commonName": "Kew Gardens Rail Station"
+         }
+        },
+        {
+         "ordinal": 2,
+         "stopPoint": {
+          "naptanId": "910GGNRSBRY",
+          "commonName": "Gunnersbury Rail Station"
+         }
+        },
+        {
+         "ordinal": 3,
+         "stopPoint": {
+          "naptanId": "910GSACTON",
+          "commonName": "South Acton Rail Station"
+         }
+        },
+        {
+         "ordinal": 4,
+         "stopPoint": {
+          "naptanId": "910GACTNCTL",
+          "commonName": "Acton Central Rail Station"
+         }
+        },
+        {
+         "ordinal": 5,
+         "stopPoint": {
+          "naptanId": "910GWLSDJHL",
+          "commonName": "Willesden Junction Rail Station"
+         }
+        },
+        {
+         "ordinal": 6,
+         "stopPoint": {
+          "naptanId": "910GKENR",
+          "commonName": "Kensal Rise Rail Station"
+         }
+        },
+        {
+         "ordinal": 7,
+         "stopPoint": {
+          "naptanId": "910GBRBYPK",
+          "commonName": "Brondesbury Park Rail Station"
+         }
+        },
+        {
+         "ordinal": 8,
+         "stopPoint": {
+          "naptanId": "910GBRBY",
+          "commonName": "Brondesbury Rail Station"
+         }
+        },
+        {
+         "ordinal": 9,
+         "stopPoint": {
+          "naptanId": "910GWHMDSTD",
+          "commonName": "West Hampstead Rail Station"
+         }
+        },
+        {
+         "ordinal": 10,
+         "stopPoint": {
+          "naptanId": "910GFNCHLYR",
+          "commonName": "Finchley Road & Frognal Rail Station"
+         }
+        },
+        {
+         "ordinal": 11,
+         "stopPoint": {
+          "naptanId": "910GHMPSTDH",
+          "commonName": "Hampstead Heath Rail Station"
+         }
+        },
+        {
+         "ordinal": 12,
+         "stopPoint": {
+          "naptanId": "910GGOSPLOK",
+          "commonName": "Gospel Oak Rail Station"
+         }
+        },
+        {
+         "ordinal": 13,
+         "stopPoint": {
+          "naptanId": "910GKNTSHTW",
+          "commonName": "Kentish Town West Rail Station"
+         }
+        },
+        {
+         "ordinal": 14,
+         "stopPoint": {
+          "naptanId": "910GCMDNRD",
+          "commonName": "Camden Road Rail Station"
+         }
+        },
+        {
+         "ordinal": 15,
+         "stopPoint": {
+          "naptanId": "910GCLDNNRB",
+          "commonName": "Caledonian Road & Barnsbury Rail Station"
+         }
+        },
+        {
+         "ordinal": 16,
+         "stopPoint": {
+          "naptanId": "910GHGHI",
+          "commonName": "Highbury & Islington Rail Station"
+         }
+        },
+        {
+         "ordinal": 17,
+         "stopPoint": {
+          "naptanId": "910GCNNB",
+          "commonName": "Canonbury Rail Station"
+         }
+        },
+        {
+         "ordinal": 18,
+         "stopPoint": {
+          "naptanId": "910GDALSKLD",
+          "commonName": "Dalston Kingsland Rail Station"
+         }
+        },
+        {
+         "ordinal": 19,
+         "stopPoint": {
+          "naptanId": "910GHACKNYC",
+          "commonName": "Hackney Central Rail Station"
+         }
+        },
+        {
+         "ordinal": 20,
+         "stopPoint": {
+          "naptanId": "910GHOMRTON",
+          "commonName": "Homerton Rail Station"
+         }
+        },
+        {
+         "ordinal": 21,
+         "stopPoint": {
+          "naptanId": "910GHACKNYW",
+          "commonName": "Hackney Wick Rail Station"
+         }
+        },
+        {
+         "ordinal": 22,
+         "stopPoint": {
+          "naptanId": "910GSTFD",
+          "commonName": "Stratford (London) Rail Station"
+         }
+        }
+       ]
+      },
+      {
+       "id": "461",
+       "name": "Clapham Junction Rail Station - Stratford (London) Rail Station",
+       "direction": "inbound",
+       "originationName": "Clapham Junction Rail Station",
+       "destinationName": "Stratford (London) Rail Station",
+       "isEntireRouteSection": false,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 5,
+         "stopPoint": {
+          "naptanId": "910GWLSDJHL",
+          "commonName": "Willesden Junction Rail Station"
+         }
+        },
+        {
+         "ordinal": 6,
+         "stopPoint": {
+          "naptanId": "910GKENR",
+          "commonName": "Kensal Rise Rail Station"
+         }
+        },
+        {
+         "ordinal": 7,
+         "stopPoint": {
+          "naptanId": "910GBRBYPK",
+          "commonName": "Brondesbury Park Rail Station"
+         }
+        },
+        {
+         "ordinal": 8,
+         "stopPoint": {
+          "naptanId": "910GBRBY",
+          "commonName": "Brondesbury Rail Station"
+         }
+        },
+        {
+         "ordinal": 9,
+         "stopPoint": {
+          "naptanId": "910GWHMDSTD",
+          "commonName": "West Hampstead Rail Station"
+         }
+        },
+        {
+         "ordinal": 10,
+         "stopPoint": {
+          "naptanId": "910GFNCHLYR",
+          "commonName": "Finchley Road & Frognal Rail Station"
+         }
+        },
+        {
+         "ordinal": 11,
+         "stopPoint": {
+          "naptanId": "910GHMPSTDH",
+          "commonName": "Hampstead Heath Rail Station"
+         }
+        },
+        {
+         "ordinal": 12,
+         "stopPoint": {
+          "naptanId": "910GGOSPLOK",
+          "commonName": "Gospel Oak Rail Station"
+         }
+        },
+        {
+         "ordinal": 13,
+         "stopPoint": {
+          "naptanId": "910GKNTSHTW",
+          "commonName": "Kentish Town West Rail Station"
+         }
+        },
+        {
+         "ordinal": 14,
+         "stopPoint": {
+          "naptanId": "910GCMDNRD",
+          "commonName": "Camden Road Rail Station"
+         }
+        },
+        {
+         "ordinal": 15,
+         "stopPoint": {
+          "naptanId": "910GCLDNNRB",
+          "commonName": "Caledonian Road & Barnsbury Rail Station"
+         }
+        },
+        {
+         "ordinal": 16,
+         "stopPoint": {
+          "naptanId": "910GHGHI",
+          "commonName": "Highbury & Islington Rail Station"
+         }
+        },
+        {
+         "ordinal": 17,
+         "stopPoint": {
+          "naptanId": "910GCNNB",
+          "commonName": "Canonbury Rail Station"
+         }
+        },
+        {
+         "ordinal": 18,
+         "stopPoint": {
+          "naptanId": "910GDALSKLD",
+          "commonName": "Dalston Kingsland Rail Station"
+         }
+        },
+        {
+         "ordinal": 19,
+         "stopPoint": {
+          "naptanId": "910GHACKNYC",
+          "commonName": "Hackney Central Rail Station"
+         }
+        },
+        {
+         "ordinal": 20,
+         "stopPoint": {
+          "naptanId": "910GHOMRTON",
+          "commonName": "Homerton Rail Station"
+         }
+        },
+        {
+         "ordinal": 21,
+         "stopPoint": {
+          "naptanId": "910GHACKNYW",
+          "commonName": "Hackney Wick Rail Station"
+         }
+        },
+        {
+         "ordinal": 22,
+         "stopPoint": {
+          "naptanId": "910GSTFD",
+          "commonName": "Stratford (London) Rail Station"
+         }
+        }
+       ]
+      },
+      {
+       "id": "470",
+       "name": "Stratford (London) Rail Station - Richmond (London) Rail Station",
+       "direction": "outbound",
+       "originationName": "Stratford (London) Rail Station",
+       "destinationName": "Richmond (London) Rail Station",
+       "isEntireRouteSection": true,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 0,
+         "stopPoint": {
+          "naptanId": "910GSTFD",
+          "commonName": "Stratford (London) Rail Station"
+         }
+        },
+        {
+         "ordinal": 1,
+         "stopPoint": {
+          "naptanId": "910GHACKNYW",
+          "commonName": "Hackney Wick Rail Station"
+         }
+        },
+        {
+         "ordinal": 2,
+         "stopPoint": {
+          "naptanId": "910GHOMRTON",
+          "commonName": "Homerton Rail Station"
+         }
+        },
+        {
+         "ordinal": 3,
+         "stopPoint": {
+          "naptanId": "910GHACKNYC",
+          "commonName": "Hackney Central Rail Station"
+         }
+        },
+        {
+         "ordinal": 4,
+         "stopPoint": {
+          "naptanId": "910GDALSKLD",
+          "commonName": "Dalston Kingsland Rail Station"
+         }
+        },
+        {
+         "ordinal": 5,
+         "stopPoint": {
+          "naptanId": "910GCNNB",
+          "commonName": "Canonbury Rail Station"
+         }
+        },
+        {
+         "ordinal": 6,
+         "stopPoint": {
+          "naptanId": "910GHGHI",
+          "commonName": "Highbury & Islington Rail Station"
+         }
+        },
+        {
+         "ordinal": 7,
+         "stopPoint": {
+          "naptanId": "910GCLDNNRB",
+          "commonName": "Caledonian Road & Barnsbury Rail Station"
+         }
+        },
+        {
+         "ordinal": 8,
+         "stopPoint": {
+          "naptanId": "910GCMDNRD",
+          "commonName": "Camden Road Rail Station"
+         }
+        },
+        {
+         "ordinal": 9,
+         "stopPoint": {
+          "naptanId": "910GKNTSHTW",
+          "commonName": "Kentish Town West Rail Station"
+         }
+        },
+        {
+         "ordinal": 10,
+         "stopPoint": {
+          "naptanId": "910GGOSPLOK",
+          "commonName": "Gospel Oak Rail Station"
+         }
+        },
+        {
+         "ordinal": 11,
+         "stopPoint": {
+          "naptanId": "910GHMPSTDH",
+          "commonName": "Hampstead Heath Rail Station"
+         }
+        },
+        {
+         "ordinal": 12,
+         "stopPoint": {
+          "naptanId": "910GFNCHLYR",
+          "commonName": "Finchley Road & Frognal Rail Station"
+         }
+        },
+        {
+         "ordinal": 13,
+         "stopPoint": {
+          "naptanId": "910GWHMDSTD",
+          "commonName": "West Hampstead Rail Station"
+         }
+        },
+        {
+         "ordinal": 14,
+         "stopPoint": {
+          "naptanId": "910GBRBY",
+          "commonName": "Brondesbury Rail Station"
+         }
+        },
+        {
+         "ordinal": 15,
+         "stopPoint": {
+          "naptanId": "910GBRBYPK",
+          "commonName": "Brondesbury Park Rail Station"
+         }
+        },
+        {
+         "ordinal": 16,
+         "stopPoint": {
+          "naptanId": "910GKENR",
+          "commonName": "Kensal Rise Rail Station"
+         }
+        },
+        {
+         "ordinal": 17,
+         "stopPoint": {
+          "naptanId": "910GWLSDJHL",
+          "commonName": "Willesden Junction Rail Station"
+         }
+        },
+        {
+         "ordinal": 18,
+         "stopPoint": {
+          "naptanId": "910GACTNCTL",
+          "commonName": "Acton Central Rail Station"
+         }
+        },
+        {
+         "ordinal": 19,
+         "stopPoint": {
+          "naptanId": "910GSACTON",
+          "commonName": "South Acton Rail Station"
+         }
+        },
+        {
+         "ordinal": 20,
+         "stopPoint": {
+          "naptanId": "910GGNRSBRY",
+          "commonName": "Gunnersbury Rail Station"
+         }
+        },
+        {
+         "ordinal": 21,
+         "stopPoint": {
+          "naptanId": "910GKEWGRDN",
+          "commonName": "Kew Gardens Rail Station"
+         }
+        },
+        {
+         "ordinal": 22,
+         "stopPoint": {
+          "naptanId": "910GRICHMND",
+          "commonName": "Richmond (London) Rail Station"
+         }
+        }
+       ]
+      },
+      {
+       "id": "483",
+       "name": "Stratford (London) Rail Station - Clapham Junction Rail Station",
+       "direction": "outbound",
+       "originationName": "Stratford (London) Rail Station",
+       "destinationName": "Clapham Junction Rail Station",
+       "isEntireRouteSection": false,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 0,
+         "stopPoint": {
+          "naptanId": "910GSTFD",
+          "commonName": "Stratford (London) Rail Station"
+         }
+        },
+        {
+         "ordinal": 1,
+         "stopPoint": {
+          "naptanId": "910GHACKNYW",
+          "commonName": "Hackney Wick Rail Station"
+         }
+        },
+        {
+         "ordinal": 2,
+         "stopPoint": {
+          "naptanId": "910GHOMRTON",
+          "commonName": "Homerton Rail Station"
+         }
+        },
+        {
+         "ordinal": 3,
+         "stopPoint": {
+          "naptanId": "910GHACKNYC",
+          "commonName": "Hackney Central Rail Station"
+         }
+        },
+        {
+         "ordinal": 4,
+         "stopPoint": {
+          "naptanId": "910GDALSKLD",
+          "commonName": "Dalston Kingsland Rail Station"
+         }
+        },
+        {
+         "ordinal": 5,
+         "stopPoint": {
+          "naptanId": "910GCNNB",
+          "commonName": "Canonbury Rail Station"
+         }
+        },
+        {
+         "ordinal": 6,
+         "stopPoint": {
+          "naptanId": "910GHGHI",
+          "commonName": "Highbury & Islington Rail Station"
+         }
+        },
+        {
+         "ordinal": 7,
+         "stopPoint": {
+          "naptanId": "910GCLDNNRB",
+          "commonName": "Caledonian Road & Barnsbury Rail Station"
+         }
+        },
+        {
+         "ordinal": 8,
+         "stopPoint": {
+          "naptanId": "910GCMDNRD",
+          "commonName": "Camden Road Rail Station"
+         }
+        },
+        {
+         "ordinal": 9,
+         "stopPoint": {
+          "naptanId": "910GKNTSHTW",
+          "commonName": "Kentish Town West Rail Station"
+         }
+        },
+        {
+         "ordinal": 10,
+         "stopPoint": {
+          "naptanId": "910GGOSPLOK",
+          "commonName": "Gospel Oak Rail Station"
+         }
+        },
+        {
+         "ordinal": 11,
+         "stopPoint": {
+          "naptanId": "910GHMPSTDH",
+          "commonName": "Hampstead Heath Rail Station"
+         }
+        },
+        {
+         "ordinal": 12,
+         "stopPoint": {
+          "naptanId": "910GFNCHLYR",
+          "commonName": "Finchley Road & Frognal Rail Station"
+         }
+        },
+        {
+         "ordinal": 13,
+         "stopPoint": {
+          "naptanId": "910GWHMDSTD",
+          "commonName": "West Hampstead Rail Station"
+         }
+        },
+        {
+         "ordinal": 14,
+         "stopPoint": {
+          "naptanId": "910GBRBY",
+          "commonName": "Brondesbury Rail Station"
+         }
+        },
+        {
+         "ordinal": 15,
+         "stopPoint": {
+          "naptanId": "910GBRBYPK",
+          "commonName": "Brondesbury Park Rail Station"
+         }
+        },
+        {
+         "ordinal": 16,
+         "stopPoint": {
+          "naptanId": "910GKENR",
+          "commonName": "Kensal Rise Rail Station"
+         }
+        },
+        {
+         "ordinal": 17,
+         "stopPoint": {
+          "naptanId": "910GWLSDJHL",
+          "commonName": "Willesden Junction Rail Station"
+         }
+        }
+       ]
+      }
+     ],
+     "affectedStops": [
+      {
+       "naptanId": "910GACTNCTL",
+       "commonName": "Acton Central Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GBRBY",
+       "commonName": "Brondesbury Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GBRBYPK",
+       "commonName": "Brondesbury Park Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GCLDNNRB",
+       "commonName": "Caledonian Road & Barnsbury Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GCMDNRD",
+       "commonName": "Camden Road Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GCNNB",
+       "commonName": "Canonbury Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GDALSKLD",
+       "commonName": "Dalston Kingsland Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GFNCHLYR",
+       "commonName": "Finchley Road & Frognal Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GGNRSBRY",
+       "commonName": "Gunnersbury Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GGOSPLOK",
+       "commonName": "Gospel Oak Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GHACKNYC",
+       "commonName": "Hackney Central Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GHACKNYW",
+       "commonName": "Hackney Wick Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GHGHI",
+       "commonName": "Highbury & Islington Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GHMPSTDH",
+       "commonName": "Hampstead Heath Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GHOMRTON",
+       "commonName": "Homerton Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GKENR",
+       "commonName": "Kensal Rise Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GKEWGRDN",
+       "commonName": "Kew Gardens Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GKNTSHTW",
+       "commonName": "Kentish Town West Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GRICHMND",
+       "commonName": "Richmond (London) Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GSACTON",
+       "commonName": "South Acton Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GSTFD",
+       "commonName": "Stratford (London) Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GWHMDSTD",
+       "commonName": "West Hampstead Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GWLSDJHL",
+       "commonName": "Willesden Junction Rail Station",
+       "hubNaptanCode": null
+      }
+     ]
+    }
+   },
+   {
+    "id": 0,
+    "lineId": "mildmay",
+    "statusSeverity": 7,
+    "statusSeverityDescription": "Reduced Service",
+    "reason": "MILDMAY LINE: Sunday 6 December, a reduced service will operate between Camden Road and Willesden Junction (via West Hampstead). Some trains will be diverted after Camden Road to/from Willesden Junction (Low Level) via South Hampstead, Kilburn High Road, Queens Park and Kensal Green.",
+    "created": "0001-01-01T00:00:00",
+    "validityPeriods": [
+     {
+      "fromDate": "2026-12-06T04:30:00Z",
+      "toDate": "2026-12-07T01:29:00Z",
+      "isNow": false
+     }
+    ],
+    "disruption": {
+     "category": "PlannedWork",
+     "categoryDescription": "PlannedWork",
+     "description": "MILDMAY LINE: Sunday 6 December, a reduced service will operate between Camden Road and Willesden Junction (via West Hampstead). Some trains will be diverted after Camden Road to/from Willesden Junction (Low Level) via South Hampstead, Kilburn High Road, Queens Park and Kensal Green.",
+     "created": "2026-10-26T13:41:00Z",
+     "affectedRoutes": [
+      {
+       "id": "448",
+       "name": "Richmond (London) Rail Station - Stratford (London) Rail Station",
+       "direction": "inbound",
+       "originationName": "Richmond (London) Rail Station",
+       "destinationName": "Stratford (London) Rail Station",
+       "isEntireRouteSection": false,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 5,
+         "stopPoint": {
+          "naptanId": "910GWLSDJHL",
+          "commonName": "Willesden Junction Rail Station"
+         }
+        },
+        {
+         "ordinal": 6,
+         "stopPoint": {
+          "naptanId": "910GKENR",
+          "commonName": "Kensal Rise Rail Station"
+         }
+        },
+        {
+         "ordinal": 7,
+         "stopPoint": {
+          "naptanId": "910GBRBYPK",
+          "commonName": "Brondesbury Park Rail Station"
+         }
+        },
+        {
+         "ordinal": 8,
+         "stopPoint": {
+          "naptanId": "910GBRBY",
+          "commonName": "Brondesbury Rail Station"
+         }
+        },
+        {
+         "ordinal": 9,
+         "stopPoint": {
+          "naptanId": "910GWHMDSTD",
+          "commonName": "West Hampstead Rail Station"
+         }
+        },
+        {
+         "ordinal": 10,
+         "stopPoint": {
+          "naptanId": "910GFNCHLYR",
+          "commonName": "Finchley Road & Frognal Rail Station"
+         }
+        },
+        {
+         "ordinal": 11,
+         "stopPoint": {
+          "naptanId": "910GHMPSTDH",
+          "commonName": "Hampstead Heath Rail Station"
+         }
+        },
+        {
+         "ordinal": 12,
+         "stopPoint": {
+          "naptanId": "910GGOSPLOK",
+          "commonName": "Gospel Oak Rail Station"
+         }
+        },
+        {
+         "ordinal": 13,
+         "stopPoint": {
+          "naptanId": "910GKNTSHTW",
+          "commonName": "Kentish Town West Rail Station"
+         }
+        },
+        {
+         "ordinal": 14,
+         "stopPoint": {
+          "naptanId": "910GCMDNRD",
+          "commonName": "Camden Road Rail Station"
+         }
+        }
+       ]
+      },
+      {
+       "id": "461",
+       "name": "Clapham Junction Rail Station - Stratford (London) Rail Station",
+       "direction": "inbound",
+       "originationName": "Clapham Junction Rail Station",
+       "destinationName": "Stratford (London) Rail Station",
+       "isEntireRouteSection": false,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 5,
+         "stopPoint": {
+          "naptanId": "910GWLSDJHL",
+          "commonName": "Willesden Junction Rail Station"
+         }
+        },
+        {
+         "ordinal": 6,
+         "stopPoint": {
+          "naptanId": "910GKENR",
+          "commonName": "Kensal Rise Rail Station"
+         }
+        },
+        {
+         "ordinal": 7,
+         "stopPoint": {
+          "naptanId": "910GBRBYPK",
+          "commonName": "Brondesbury Park Rail Station"
+         }
+        },
+        {
+         "ordinal": 8,
+         "stopPoint": {
+          "naptanId": "910GBRBY",
+          "commonName": "Brondesbury Rail Station"
+         }
+        },
+        {
+         "ordinal": 9,
+         "stopPoint": {
+          "naptanId": "910GWHMDSTD",
+          "commonName": "West Hampstead Rail Station"
+         }
+        },
+        {
+         "ordinal": 10,
+         "stopPoint": {
+          "naptanId": "910GFNCHLYR",
+          "commonName": "Finchley Road & Frognal Rail Station"
+         }
+        },
+        {
+         "ordinal": 11,
+         "stopPoint": {
+          "naptanId": "910GHMPSTDH",
+          "commonName": "Hampstead Heath Rail Station"
+         }
+        },
+        {
+         "ordinal": 12,
+         "stopPoint": {
+          "naptanId": "910GGOSPLOK",
+          "commonName": "Gospel Oak Rail Station"
+         }
+        },
+        {
+         "ordinal": 13,
+         "stopPoint": {
+          "naptanId": "910GKNTSHTW",
+          "commonName": "Kentish Town West Rail Station"
+         }
+        },
+        {
+         "ordinal": 14,
+         "stopPoint": {
+          "naptanId": "910GCMDNRD",
+          "commonName": "Camden Road Rail Station"
+         }
+        }
+       ]
+      },
+      {
+       "id": "470",
+       "name": "Stratford (London) Rail Station - Richmond (London) Rail Station",
+       "direction": "outbound",
+       "originationName": "Stratford (London) Rail Station",
+       "destinationName": "Richmond (London) Rail Station",
+       "isEntireRouteSection": false,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 8,
+         "stopPoint": {
+          "naptanId": "910GCMDNRD",
+          "commonName": "Camden Road Rail Station"
+         }
+        },
+        {
+         "ordinal": 9,
+         "stopPoint": {
+          "naptanId": "910GKNTSHTW",
+          "commonName": "Kentish Town West Rail Station"
+         }
+        },
+        {
+         "ordinal": 10,
+         "stopPoint": {
+          "naptanId": "910GGOSPLOK",
+          "commonName": "Gospel Oak Rail Station"
+         }
+        },
+        {
+         "ordinal": 11,
+         "stopPoint": {
+          "naptanId": "910GHMPSTDH",
+          "commonName": "Hampstead Heath Rail Station"
+         }
+        },
+        {
+         "ordinal": 12,
+         "stopPoint": {
+          "naptanId": "910GFNCHLYR",
+          "commonName": "Finchley Road & Frognal Rail Station"
+         }
+        },
+        {
+         "ordinal": 13,
+         "stopPoint": {
+          "naptanId": "910GWHMDSTD",
+          "commonName": "West Hampstead Rail Station"
+         }
+        },
+        {
+         "ordinal": 14,
+         "stopPoint": {
+          "naptanId": "910GBRBY",
+          "commonName": "Brondesbury Rail Station"
+         }
+        },
+        {
+         "ordinal": 15,
+         "stopPoint": {
+          "naptanId": "910GBRBYPK",
+          "commonName": "Brondesbury Park Rail Station"
+         }
+        },
+        {
+         "ordinal": 16,
+         "stopPoint": {
+          "naptanId": "910GKENR",
+          "commonName": "Kensal Rise Rail Station"
+         }
+        },
+        {
+         "ordinal": 17,
+         "stopPoint": {
+          "naptanId": "910GWLSDJHL",
+          "commonName": "Willesden Junction Rail Station"
+         }
+        }
+       ]
+      },
+      {
+       "id": "483",
+       "name": "Stratford (London) Rail Station - Clapham Junction Rail Station",
+       "direction": "outbound",
+       "originationName": "Stratford (London) Rail Station",
+       "destinationName": "Clapham Junction Rail Station",
+       "isEntireRouteSection": false,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 8,
+         "stopPoint": {
+          "naptanId": "910GCMDNRD",
+          "commonName": "Camden Road Rail Station"
+         }
+        },
+        {
+         "ordinal": 9,
+         "stopPoint": {
+          "naptanId": "910GKNTSHTW",
+          "commonName": "Kentish Town West Rail Station"
+         }
+        },
+        {
+         "ordinal": 10,
+         "stopPoint": {
+          "naptanId": "910GGOSPLOK",
+          "commonName": "Gospel Oak Rail Station"
+         }
+        },
+        {
+         "ordinal": 11,
+         "stopPoint": {
+          "naptanId": "910GHMPSTDH",
+          "commonName": "Hampstead Heath Rail Station"
+         }
+        },
+        {
+         "ordinal": 12,
+         "stopPoint": {
+          "naptanId": "910GFNCHLYR",
+          "commonName": "Finchley Road & Frognal Rail Station"
+         }
+        },
+        {
+         "ordinal": 13,
+         "stopPoint": {
+          "naptanId": "910GWHMDSTD",
+          "commonName": "West Hampstead Rail Station"
+         }
+        },
+        {
+         "ordinal": 14,
+         "stopPoint": {
+          "naptanId": "910GBRBY",
+          "commonName": "Brondesbury Rail Station"
+         }
+        },
+        {
+         "ordinal": 15,
+         "stopPoint": {
+          "naptanId": "910GBRBYPK",
+          "commonName": "Brondesbury Park Rail Station"
+         }
+        },
+        {
+         "ordinal": 16,
+         "stopPoint": {
+          "naptanId": "910GKENR",
+          "commonName": "Kensal Rise Rail Station"
+         }
+        },
+        {
+         "ordinal": 17,
+         "stopPoint": {
+          "naptanId": "910GWLSDJHL",
+          "commonName": "Willesden Junction Rail Station"
+         }
+        }
+       ]
+      }
+     ],
+     "affectedStops": [
+      {
+       "naptanId": "910GBRBY",
+       "commonName": "Brondesbury Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GBRBYPK",
+       "commonName": "Brondesbury Park Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GCMDNRD",
+       "commonName": "Camden Road Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GFNCHLYR",
+       "commonName": "Finchley Road & Frognal Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GGOSPLOK",
+       "commonName": "Gospel Oak Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GHMPSTDH",
+       "commonName": "Hampstead Heath Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GKENR",
+       "commonName": "Kensal Rise Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GKNTSHTW",
+       "commonName": "Kentish Town West Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GWHMDSTD",
+       "commonName": "West Hampstead Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GWLSDJHL",
+       "commonName": "Willesden Junction Rail Station",
+       "hubNaptanCode": null
+      }
+     ]
+    }
+   },
+   {
+    "id": 0,
+    "lineId": "mildmay",
+    "statusSeverity": 5,
+    "statusSeverityDescription": "Part Closure",
+    "reason": "MILDMAY LINE: Sunday 6 December, no service between Willesden Junction and Richmond. There will also be no DISTRICT LINE service between Turnham Green and Richmond. Replacement bus service DL3 operates between Willesden Junction and Richmond via Acton Central (The Vale), South Acton (Acton Lane), Turnham Green Station, Chiswick Park (Chiswick High Road), Gunnersbury and Kew Gardens (Royal Botanic Gardens).",
+    "created": "0001-01-01T00:00:00",
+    "validityPeriods": [
+     {
+      "fromDate": "2026-12-06T04:30:00Z",
+      "toDate": "2026-12-07T01:29:00Z",
+      "isNow": false
+     }
+    ],
+    "disruption": {
+     "category": "PlannedWork",
+     "categoryDescription": "PlannedWork",
+     "description": "MILDMAY LINE: Sunday 6 December, no service between Willesden Junction and Richmond. There will also be no DISTRICT LINE service between Turnham Green and Richmond. Replacement bus service DL3 operates between Willesden Junction and Richmond via Acton Central (The Vale), South Acton (Acton Lane), Turnham Green Station, Chiswick Park (Chiswick High Road), Gunnersbury and Kew Gardens (Royal Botanic Gardens).",
+     "created": "2026-10-26T13:38:00Z",
+     "affectedRoutes": [
+      {
+       "id": "448",
+       "name": "Richmond (London) Rail Station - Stratford (London) Rail Station",
+       "direction": "inbound",
+       "originationName": "Richmond (London) Rail Station",
+       "destinationName": "Stratford (London) Rail Station",
+       "isEntireRouteSection": false,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 0,
+         "stopPoint": {
+          "naptanId": "910GRICHMND",
+          "commonName": "Richmond (London) Rail Station"
+         }
+        },
+        {
+         "ordinal": 1,
+         "stopPoint": {
+          "naptanId": "910GKEWGRDN",
+          "commonName": "Kew Gardens Rail Station"
+         }
+        },
+        {
+         "ordinal": 2,
+         "stopPoint": {
+          "naptanId": "910GGNRSBRY",
+          "commonName": "Gunnersbury Rail Station"
+         }
+        },
+        {
+         "ordinal": 3,
+         "stopPoint": {
+          "naptanId": "910GSACTON",
+          "commonName": "South Acton Rail Station"
+         }
+        },
+        {
+         "ordinal": 4,
+         "stopPoint": {
+          "naptanId": "910GACTNCTL",
+          "commonName": "Acton Central Rail Station"
+         }
+        },
+        {
+         "ordinal": 5,
+         "stopPoint": {
+          "naptanId": "910GWLSDJHL",
+          "commonName": "Willesden Junction Rail Station"
+         }
+        }
+       ]
+      },
+      {
+       "id": "470",
+       "name": "Stratford (London) Rail Station - Richmond (London) Rail Station",
+       "direction": "outbound",
+       "originationName": "Stratford (London) Rail Station",
+       "destinationName": "Richmond (London) Rail Station",
+       "isEntireRouteSection": false,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 17,
+         "stopPoint": {
+          "naptanId": "910GWLSDJHL",
+          "commonName": "Willesden Junction Rail Station"
+         }
+        },
+        {
+         "ordinal": 18,
+         "stopPoint": {
+          "naptanId": "910GACTNCTL",
+          "commonName": "Acton Central Rail Station"
+         }
+        },
+        {
+         "ordinal": 19,
+         "stopPoint": {
+          "naptanId": "910GSACTON",
+          "commonName": "South Acton Rail Station"
+         }
+        },
+        {
+         "ordinal": 20,
+         "stopPoint": {
+          "naptanId": "910GGNRSBRY",
+          "commonName": "Gunnersbury Rail Station"
+         }
+        },
+        {
+         "ordinal": 21,
+         "stopPoint": {
+          "naptanId": "910GKEWGRDN",
+          "commonName": "Kew Gardens Rail Station"
+         }
+        },
+        {
+         "ordinal": 22,
+         "stopPoint": {
+          "naptanId": "910GRICHMND",
+          "commonName": "Richmond (London) Rail Station"
+         }
+        }
+       ]
+      }
+     ],
+     "affectedStops": [
+      {
+       "naptanId": "910GACTNCTL",
+       "commonName": "Acton Central Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GGNRSBRY",
+       "commonName": "Gunnersbury Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GKEWGRDN",
+       "commonName": "Kew Gardens Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GRICHMND",
+       "commonName": "Richmond (London) Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GSACTON",
+       "commonName": "South Acton Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GWLSDJHL",
+       "commonName": "Willesden Junction Rail Station",
+       "hubNaptanCode": null
+      }
+     ]
+    }
+   }
+  ],
+  "routeSections": [
+   {
+    "name": "Richmond (London) Rail Station - Stratford (London) Rail Station",
+    "direction": "inbound",
+    "originationName": "Richmond (London) Rail Station",
+    "destinationName": "Stratford (London) Rail Station",
+    "originator": "910GRICHMND",
+    "destination": "910GSTFD",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Clapham Junction Rail Station - Stratford (London) Rail Station",
+    "direction": "inbound",
+    "originationName": "Clapham Junction Rail Station",
+    "destinationName": "Stratford (London) Rail Station",
+    "originator": "910GCLPHMJ1",
+    "destination": "910GSTFD",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Stratford (London) Rail Station - Richmond (London) Rail Station",
+    "direction": "outbound",
+    "originationName": "Stratford (London) Rail Station",
+    "destinationName": "Richmond (London) Rail Station",
+    "originator": "910GSTFD",
+    "destination": "910GRICHMND",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Stratford (London) Rail Station - Clapham Junction Rail Station",
+    "direction": "outbound",
+    "originationName": "Stratford (London) Rail Station",
+    "destinationName": "Clapham Junction Rail Station",
+    "originator": "910GSTFD",
+    "destination": "910GCLPHMJC",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   }
+  ],
+  "serviceTypes": [
+   {
+    "name": "Regular",
+    "uri": "/Line/Route?ids=Mildmay&serviceTypes=Regular"
+   }
+  ],
+  "crowding": {}
+ },
+ {
+  "id": "northern",
+  "name": "Northern",
+  "modeName": "tube",
+  "disruptions": [],
+  "created": "2026-11-25T12:58:43.277Z",
+  "modified": "2026-11-25T12:58:43.277Z",
+  "lineStatuses": [
+   {
+    "id": 0,
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
+    "created": "0001-01-01T00:00:00",
+    "validityPeriods": []
+   }
+  ],
+  "routeSections": [],
+  "serviceTypes": [
+   {
+    "name": "Regular",
+    "uri": "/Line/Route?ids=Northern&serviceTypes=Regular"
+   },
+   {
+    "name": "Night",
+    "uri": "/Line/Route?ids=Northern&serviceTypes=Night"
+   }
+  ],
+  "crowding": {}
+ },
+ {
+  "id": "piccadilly",
+  "name": "Piccadilly",
+  "modeName": "tube",
+  "disruptions": [],
+  "created": "2026-11-25T12:58:43.277Z",
+  "modified": "2026-11-25T12:58:43.277Z",
+  "lineStatuses": [
+   {
+    "id": 0,
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
+    "created": "0001-01-01T00:00:00",
+    "validityPeriods": []
+   }
+  ],
+  "routeSections": [],
+  "serviceTypes": [
+   {
+    "name": "Regular",
+    "uri": "/Line/Route?ids=Piccadilly&serviceTypes=Regular"
+   },
+   {
+    "name": "Night",
+    "uri": "/Line/Route?ids=Piccadilly&serviceTypes=Night"
+   }
+  ],
+  "crowding": {}
+ },
+ {
+  "id": "suffragette",
+  "name": "Suffragette",
+  "modeName": "overground",
+  "disruptions": [],
+  "created": "2026-11-25T12:58:43.277Z",
+  "modified": "2026-11-25T12:58:43.277Z",
+  "lineStatuses": [
+   {
+    "id": 0,
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
+    "created": "0001-01-01T00:00:00",
+    "validityPeriods": []
+   }
+  ],
+  "routeSections": [],
+  "serviceTypes": [
+   {
+    "name": "Regular",
+    "uri": "/Line/Route?ids=Suffragette&serviceTypes=Regular"
+   }
+  ],
+  "crowding": {}
+ },
+ {
+  "id": "tram",
+  "name": "Tram",
+  "modeName": "tram",
+  "disruptions": [],
+  "created": "2026-11-25T12:58:43.277Z",
+  "modified": "2026-11-25T12:58:43.277Z",
+  "lineStatuses": [
+   {
+    "id": 0,
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
+    "created": "0001-01-01T00:00:00",
+    "validityPeriods": []
+   }
+  ],
+  "routeSections": [],
+  "serviceTypes": [
+   {
+    "name": "Regular",
+    "uri": "/Line/Route?ids=Tram&serviceTypes=Regular"
+   }
+  ],
+  "crowding": {}
+ },
+ {
+  "id": "victoria",
+  "name": "Victoria",
+  "modeName": "tube",
+  "disruptions": [],
+  "created": "2026-11-25T12:58:43.293Z",
+  "modified": "2026-11-25T12:58:43.293Z",
+  "lineStatuses": [
+   {
+    "id": 0,
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
+    "created": "0001-01-01T00:00:00",
+    "validityPeriods": []
+   }
+  ],
+  "routeSections": [],
+  "serviceTypes": [
+   {
+    "name": "Regular",
+    "uri": "/Line/Route?ids=Victoria&serviceTypes=Regular"
+   },
+   {
+    "name": "Night",
+    "uri": "/Line/Route?ids=Victoria&serviceTypes=Night"
+   }
+  ],
+  "crowding": {}
+ },
+ {
+  "id": "waterloo-city",
+  "name": "Waterloo & City",
+  "modeName": "tube",
+  "disruptions": [],
+  "created": "2026-11-25T12:58:43.293Z",
+  "modified": "2026-11-25T12:58:43.293Z",
+  "lineStatuses": [
+   {
+    "id": 0,
+    "lineId": "waterloo-city",
+    "statusSeverity": 4,
+    "statusSeverityDescription": "Planned Closure",
+    "reason": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays.",
+    "created": "0001-01-01T00:00:00",
+    "validityPeriods": [
+     {
+      "fromDate": "2026-12-05T04:15:00Z",
+      "toDate": "2026-12-05T23:59:00Z",
+      "isNow": false
+     },
+     {
+      "fromDate": "2026-12-06T00:00:00Z",
+      "toDate": "2026-12-06T01:15:00Z",
+      "isNow": false
+     },
+     {
+      "fromDate": "2026-12-06T04:15:00Z",
+      "toDate": "2026-12-06T23:59:00Z",
+      "isNow": false
+     }
+    ],
+    "disruption": {
+     "category": "Information",
+     "categoryDescription": "Information",
+     "description": "Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays.",
+     "created": "2026-01-04T01:21:00Z",
+     "affectedRoutes": [
+      {
+       "id": "303",
+       "name": "Bank Underground Station - Waterloo Underground Station",
+       "direction": "inbound",
+       "originationName": "Bank Underground Station",
+       "destinationName": "Waterloo Underground Station",
+       "isEntireRouteSection": true,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 0,
+         "stopPoint": {
+          "naptanId": "940GZZLUBNK",
+          "commonName": "Bank Underground Station"
+         }
+        },
+        {
+         "ordinal": 1,
+         "stopPoint": {
+          "naptanId": "940GZZLUWLO",
+          "commonName": "Waterloo Underground Station"
+         }
+        }
+       ]
+      },
+      {
+       "id": "304",
+       "name": "Waterloo Underground Station - Bank Underground Station",
+       "direction": "outbound",
+       "originationName": "Waterloo Underground Station",
+       "destinationName": "Bank Underground Station",
+       "isEntireRouteSection": true,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 0,
+         "stopPoint": {
+          "naptanId": "940GZZLUWLO",
+          "commonName": "Waterloo Underground Station"
+         }
+        },
+        {
+         "ordinal": 1,
+         "stopPoint": {
+          "naptanId": "940GZZLUBNK",
+          "commonName": "Bank Underground Station"
+         }
+        }
+       ]
+      }
+     ],
+     "affectedStops": []
+    }
+   }
+  ],
+  "routeSections": [
+   {
+    "name": "Bank Underground Station - Waterloo Underground Station",
+    "direction": "inbound",
+    "originationName": "Bank Underground Station",
+    "destinationName": "Waterloo Underground Station",
+    "originator": "940GZZLUBNK",
+    "destination": "940GZZLUWLO",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Waterloo Underground Station - Bank Underground Station",
+    "direction": "outbound",
+    "originationName": "Waterloo Underground Station",
+    "destinationName": "Bank Underground Station",
+    "originator": "940GZZLUWLO",
+    "destination": "940GZZLUBNK",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   }
+  ],
+  "serviceTypes": [
+   {
+    "name": "Regular",
+    "uri": "/Line/Route?ids=Waterloo & City&serviceTypes=Regular"
+   }
+  ],
+  "crowding": {}
+ },
+ {
+  "id": "weaver",
+  "name": "Weaver",
+  "modeName": "overground",
+  "disruptions": [],
+  "created": "2026-11-25T12:58:43.277Z",
+  "modified": "2026-11-25T12:58:43.277Z",
+  "lineStatuses": [
+   {
+    "id": 0,
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
+    "created": "0001-01-01T00:00:00",
+    "validityPeriods": []
+   }
+  ],
+  "routeSections": [],
+  "serviceTypes": [
+   {
+    "name": "Regular",
+    "uri": "/Line/Route?ids=Weaver&serviceTypes=Regular"
+   }
+  ],
+  "crowding": {}
+ },
+ {
+  "id": "windrush",
+  "name": "Windrush",
+  "modeName": "overground",
+  "disruptions": [],
+  "created": "2026-11-25T12:58:43.277Z",
+  "modified": "2026-11-25T12:58:43.277Z",
+  "lineStatuses": [
+   {
+    "id": 0,
+    "lineId": "windrush",
+    "statusSeverity": 5,
+    "statusSeverityDescription": "Part Closure",
+    "reason": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate.",
+    "created": "0001-01-01T00:00:00",
+    "validityPeriods": [
+     {
+      "fromDate": "2026-12-05T01:00:00Z",
+      "toDate": "2026-12-07T01:29:00Z",
+      "isNow": false
+     }
+    ],
+    "disruption": {
+     "category": "PlannedWork",
+     "categoryDescription": "PlannedWork",
+     "description": "WINDRUSH LINE: From 0100 Saturday 5 and all day Sunday 6 December, including Friday and Saturday Night Overground, no service between Highbury & Islington and Battersea Park / Clapham Junction / New Cross / New Cross Gate. Use MILDMAY LINE services between Highbury & Islington, Canonbury and Dalston Kingsland. Replacement bus services operate.",
+     "additionalInfo": "Replacement bus services operate:Service M: Canada Water - Surrey Quays - Queens Road Peckham - Peckham Rye - Denmark Hill - Clapham High Street - Wandsworth Road - Clapham Junction;Service X: Dalston Kingsland (for Mildmay line) - Dalston Junction - Haggerston (Kingsland Road) - Hoxton (Kingsland Road) - Shoreditch High Street - Whitechapel (for London Buses route D3 to/from Shadwell and Wapping) - Tower Gateway (for Docklands Light Railway to/from Shadwell) - Bermondsey (for Jubilee line and London Buses routes 381 and C10 to/from Rotherhithe) - Canada Water - Deptford Bridge (for Docklands Light Railway) - New Cross - New Cross Gate;",
+     "created": "2026-10-26T13:37:00Z",
+     "affectedRoutes": [
+      {
+       "id": "1289",
+       "name": "West Croydon Rail Station - Highbury & Islington Rail Station",
+       "direction": "inbound",
+       "originationName": "West Croydon Rail Station",
+       "destinationName": "Highbury & Islington Rail Station",
+       "isEntireRouteSection": false,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 8,
+         "stopPoint": {
+          "naptanId": "910GNEWXGTE",
+          "commonName": "New Cross Gate Rail Station"
+         }
+        },
+        {
+         "ordinal": 9,
+         "stopPoint": {
+          "naptanId": "910GSURREYQ",
+          "commonName": "Surrey Quays Rail Station"
+         }
+        },
+        {
+         "ordinal": 10,
+         "stopPoint": {
+          "naptanId": "910GCNDAW",
+          "commonName": "Canada Water Rail Station"
+         }
+        },
+        {
+         "ordinal": 11,
+         "stopPoint": {
+          "naptanId": "910GRTHERHI",
+          "commonName": "Rotherhithe Rail Station"
+         }
+        },
+        {
+         "ordinal": 12,
+         "stopPoint": {
+          "naptanId": "910GWAPPING",
+          "commonName": "Wapping Rail Station"
+         }
+        },
+        {
+         "ordinal": 13,
+         "stopPoint": {
+          "naptanId": "910GSHADWEL",
+          "commonName": "Shadwell Rail Station"
+         }
+        },
+        {
+         "ordinal": 14,
+         "stopPoint": {
+          "naptanId": "910GWCHAPEL",
+          "commonName": "Whitechapel Rail Station"
+         }
+        },
+        {
+         "ordinal": 15,
+         "stopPoint": {
+          "naptanId": "910GSHRDHST",
+          "commonName": "Shoreditch High Street Rail Station"
+         }
+        },
+        {
+         "ordinal": 16,
+         "stopPoint": {
+          "naptanId": "910GHOXTON",
+          "commonName": "Hoxton Rail Station"
+         }
+        },
+        {
+         "ordinal": 17,
+         "stopPoint": {
+          "naptanId": "910GHAGGERS",
+          "commonName": "Haggerston Rail Station"
+         }
+        },
+        {
+         "ordinal": 18,
+         "stopPoint": {
+          "naptanId": "910GDALS",
+          "commonName": "Dalston Junction Rail Station"
+         }
+        },
+        {
+         "ordinal": 19,
+         "stopPoint": {
+          "naptanId": "910GCNNB",
+          "commonName": "Canonbury Rail Station"
+         }
+        },
+        {
+         "ordinal": 20,
+         "stopPoint": {
+          "naptanId": "910GHGHI",
+          "commonName": "Highbury & Islington Rail Station"
+         }
+        }
+       ]
+      },
+      {
+       "id": "1293",
+       "name": "Highbury & Islington Rail Station - West Croydon Rail Station",
+       "direction": "outbound",
+       "originationName": "Highbury & Islington Rail Station",
+       "destinationName": "West Croydon Rail Station",
+       "isEntireRouteSection": false,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 0,
+         "stopPoint": {
+          "naptanId": "910GHGHI",
+          "commonName": "Highbury & Islington Rail Station"
+         }
+        },
+        {
+         "ordinal": 1,
+         "stopPoint": {
+          "naptanId": "910GCNNB",
+          "commonName": "Canonbury Rail Station"
+         }
+        },
+        {
+         "ordinal": 2,
+         "stopPoint": {
+          "naptanId": "910GDALS",
+          "commonName": "Dalston Junction Rail Station"
+         }
+        },
+        {
+         "ordinal": 3,
+         "stopPoint": {
+          "naptanId": "910GHAGGERS",
+          "commonName": "Haggerston Rail Station"
+         }
+        },
+        {
+         "ordinal": 4,
+         "stopPoint": {
+          "naptanId": "910GHOXTON",
+          "commonName": "Hoxton Rail Station"
+         }
+        },
+        {
+         "ordinal": 5,
+         "stopPoint": {
+          "naptanId": "910GSHRDHST",
+          "commonName": "Shoreditch High Street Rail Station"
+         }
+        },
+        {
+         "ordinal": 6,
+         "stopPoint": {
+          "naptanId": "910GWCHAPEL",
+          "commonName": "Whitechapel Rail Station"
+         }
+        },
+        {
+         "ordinal": 7,
+         "stopPoint": {
+          "naptanId": "910GSHADWEL",
+          "commonName": "Shadwell Rail Station"
+         }
+        },
+        {
+         "ordinal": 8,
+         "stopPoint": {
+          "naptanId": "910GWAPPING",
+          "commonName": "Wapping Rail Station"
+         }
+        },
+        {
+         "ordinal": 9,
+         "stopPoint": {
+          "naptanId": "910GRTHERHI",
+          "commonName": "Rotherhithe Rail Station"
+         }
+        },
+        {
+         "ordinal": 10,
+         "stopPoint": {
+          "naptanId": "910GCNDAW",
+          "commonName": "Canada Water Rail Station"
+         }
+        },
+        {
+         "ordinal": 11,
+         "stopPoint": {
+          "naptanId": "910GSURREYQ",
+          "commonName": "Surrey Quays Rail Station"
+         }
+        },
+        {
+         "ordinal": 12,
+         "stopPoint": {
+          "naptanId": "910GNEWXGTE",
+          "commonName": "New Cross Gate Rail Station"
+         }
+        }
+       ]
+      },
+      {
+       "id": "1305",
+       "name": "Clapham Junction Rail Station - Highbury & Islington Rail Station",
+       "direction": "inbound",
+       "originationName": "Clapham Junction Rail Station",
+       "destinationName": "Highbury & Islington Rail Station",
+       "isEntireRouteSection": true,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 0,
+         "stopPoint": {
+          "naptanId": "910GCLPHMJ1",
+          "commonName": "Clapham Junction Rail Station"
+         }
+        },
+        {
+         "ordinal": 1,
+         "stopPoint": {
+          "naptanId": "910GWNDSWRD",
+          "commonName": "Wandsworth Road Rail Station"
+         }
+        },
+        {
+         "ordinal": 2,
+         "stopPoint": {
+          "naptanId": "910GCLPHHS",
+          "commonName": "Clapham High Street Rail Station"
+         }
+        },
+        {
+         "ordinal": 3,
+         "stopPoint": {
+          "naptanId": "910GDENMRKH",
+          "commonName": "Denmark Hill Rail Station"
+         }
+        },
+        {
+         "ordinal": 4,
+         "stopPoint": {
+          "naptanId": "910GPCKHMRY",
+          "commonName": "Peckham Rye Rail Station"
+         }
+        },
+        {
+         "ordinal": 5,
+         "stopPoint": {
+          "naptanId": "910GPCKHMQD",
+          "commonName": "Queens Road Peckham Rail Station"
+         }
+        },
+        {
+         "ordinal": 6,
+         "stopPoint": {
+          "naptanId": "910GSURREYQ",
+          "commonName": "Surrey Quays Rail Station"
+         }
+        },
+        {
+         "ordinal": 7,
+         "stopPoint": {
+          "naptanId": "910GCNDAW",
+          "commonName": "Canada Water Rail Station"
+         }
+        },
+        {
+         "ordinal": 8,
+         "stopPoint": {
+          "naptanId": "910GRTHERHI",
+          "commonName": "Rotherhithe Rail Station"
+         }
+        },
+        {
+         "ordinal": 9,
+         "stopPoint": {
+          "naptanId": "910GWAPPING",
+          "commonName": "Wapping Rail Station"
+         }
+        },
+        {
+         "ordinal": 10,
+         "stopPoint": {
+          "naptanId": "910GSHADWEL",
+          "commonName": "Shadwell Rail Station"
+         }
+        },
+        {
+         "ordinal": 11,
+         "stopPoint": {
+          "naptanId": "910GWCHAPEL",
+          "commonName": "Whitechapel Rail Station"
+         }
+        },
+        {
+         "ordinal": 12,
+         "stopPoint": {
+          "naptanId": "910GSHRDHST",
+          "commonName": "Shoreditch High Street Rail Station"
+         }
+        },
+        {
+         "ordinal": 13,
+         "stopPoint": {
+          "naptanId": "910GHOXTON",
+          "commonName": "Hoxton Rail Station"
+         }
+        },
+        {
+         "ordinal": 14,
+         "stopPoint": {
+          "naptanId": "910GHAGGERS",
+          "commonName": "Haggerston Rail Station"
+         }
+        },
+        {
+         "ordinal": 15,
+         "stopPoint": {
+          "naptanId": "910GDALS",
+          "commonName": "Dalston Junction Rail Station"
+         }
+        },
+        {
+         "ordinal": 16,
+         "stopPoint": {
+          "naptanId": "910GCNNB",
+          "commonName": "Canonbury Rail Station"
+         }
+        },
+        {
+         "ordinal": 17,
+         "stopPoint": {
+          "naptanId": "910GHGHI",
+          "commonName": "Highbury & Islington Rail Station"
+         }
+        }
+       ]
+      },
+      {
+       "id": "1314",
+       "name": "Crystal Palace Rail Station - Highbury & Islington Rail Station",
+       "direction": "inbound",
+       "originationName": "Crystal Palace Rail Station",
+       "destinationName": "Highbury & Islington Rail Station",
+       "isEntireRouteSection": false,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 5,
+         "stopPoint": {
+          "naptanId": "910GNEWXGTE",
+          "commonName": "New Cross Gate Rail Station"
+         }
+        },
+        {
+         "ordinal": 6,
+         "stopPoint": {
+          "naptanId": "910GSURREYQ",
+          "commonName": "Surrey Quays Rail Station"
+         }
+        },
+        {
+         "ordinal": 7,
+         "stopPoint": {
+          "naptanId": "910GCNDAW",
+          "commonName": "Canada Water Rail Station"
+         }
+        },
+        {
+         "ordinal": 8,
+         "stopPoint": {
+          "naptanId": "910GRTHERHI",
+          "commonName": "Rotherhithe Rail Station"
+         }
+        },
+        {
+         "ordinal": 9,
+         "stopPoint": {
+          "naptanId": "910GWAPPING",
+          "commonName": "Wapping Rail Station"
+         }
+        },
+        {
+         "ordinal": 10,
+         "stopPoint": {
+          "naptanId": "910GSHADWEL",
+          "commonName": "Shadwell Rail Station"
+         }
+        },
+        {
+         "ordinal": 11,
+         "stopPoint": {
+          "naptanId": "910GWCHAPEL",
+          "commonName": "Whitechapel Rail Station"
+         }
+        },
+        {
+         "ordinal": 12,
+         "stopPoint": {
+          "naptanId": "910GSHRDHST",
+          "commonName": "Shoreditch High Street Rail Station"
+         }
+        },
+        {
+         "ordinal": 13,
+         "stopPoint": {
+          "naptanId": "910GHOXTON",
+          "commonName": "Hoxton Rail Station"
+         }
+        },
+        {
+         "ordinal": 14,
+         "stopPoint": {
+          "naptanId": "910GHAGGERS",
+          "commonName": "Haggerston Rail Station"
+         }
+        },
+        {
+         "ordinal": 15,
+         "stopPoint": {
+          "naptanId": "910GDALS",
+          "commonName": "Dalston Junction Rail Station"
+         }
+        },
+        {
+         "ordinal": 16,
+         "stopPoint": {
+          "naptanId": "910GCNNB",
+          "commonName": "Canonbury Rail Station"
+         }
+        },
+        {
+         "ordinal": 17,
+         "stopPoint": {
+          "naptanId": "910GHGHI",
+          "commonName": "Highbury & Islington Rail Station"
+         }
+        }
+       ]
+      },
+      {
+       "id": "1317",
+       "name": "Highbury & Islington Rail Station - Clapham Junction Rail Station",
+       "direction": "outbound",
+       "originationName": "Highbury & Islington Rail Station",
+       "destinationName": "Clapham Junction Rail Station",
+       "isEntireRouteSection": true,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 0,
+         "stopPoint": {
+          "naptanId": "910GHGHI",
+          "commonName": "Highbury & Islington Rail Station"
+         }
+        },
+        {
+         "ordinal": 1,
+         "stopPoint": {
+          "naptanId": "910GCNNB",
+          "commonName": "Canonbury Rail Station"
+         }
+        },
+        {
+         "ordinal": 2,
+         "stopPoint": {
+          "naptanId": "910GDALS",
+          "commonName": "Dalston Junction Rail Station"
+         }
+        },
+        {
+         "ordinal": 3,
+         "stopPoint": {
+          "naptanId": "910GHAGGERS",
+          "commonName": "Haggerston Rail Station"
+         }
+        },
+        {
+         "ordinal": 4,
+         "stopPoint": {
+          "naptanId": "910GHOXTON",
+          "commonName": "Hoxton Rail Station"
+         }
+        },
+        {
+         "ordinal": 5,
+         "stopPoint": {
+          "naptanId": "910GSHRDHST",
+          "commonName": "Shoreditch High Street Rail Station"
+         }
+        },
+        {
+         "ordinal": 6,
+         "stopPoint": {
+          "naptanId": "910GWCHAPEL",
+          "commonName": "Whitechapel Rail Station"
+         }
+        },
+        {
+         "ordinal": 7,
+         "stopPoint": {
+          "naptanId": "910GSHADWEL",
+          "commonName": "Shadwell Rail Station"
+         }
+        },
+        {
+         "ordinal": 8,
+         "stopPoint": {
+          "naptanId": "910GWAPPING",
+          "commonName": "Wapping Rail Station"
+         }
+        },
+        {
+         "ordinal": 9,
+         "stopPoint": {
+          "naptanId": "910GRTHERHI",
+          "commonName": "Rotherhithe Rail Station"
+         }
+        },
+        {
+         "ordinal": 10,
+         "stopPoint": {
+          "naptanId": "910GCNDAW",
+          "commonName": "Canada Water Rail Station"
+         }
+        },
+        {
+         "ordinal": 11,
+         "stopPoint": {
+          "naptanId": "910GSURREYQ",
+          "commonName": "Surrey Quays Rail Station"
+         }
+        },
+        {
+         "ordinal": 12,
+         "stopPoint": {
+          "naptanId": "910GPCKHMQD",
+          "commonName": "Queens Road Peckham Rail Station"
+         }
+        },
+        {
+         "ordinal": 13,
+         "stopPoint": {
+          "naptanId": "910GPCKHMRY",
+          "commonName": "Peckham Rye Rail Station"
+         }
+        },
+        {
+         "ordinal": 14,
+         "stopPoint": {
+          "naptanId": "910GDENMRKH",
+          "commonName": "Denmark Hill Rail Station"
+         }
+        },
+        {
+         "ordinal": 15,
+         "stopPoint": {
+          "naptanId": "910GCLPHHS",
+          "commonName": "Clapham High Street Rail Station"
+         }
+        },
+        {
+         "ordinal": 16,
+         "stopPoint": {
+          "naptanId": "910GWNDSWRD",
+          "commonName": "Wandsworth Road Rail Station"
+         }
+        },
+        {
+         "ordinal": 17,
+         "stopPoint": {
+          "naptanId": "910GCLPHMJ1",
+          "commonName": "Clapham Junction Rail Station"
+         }
+        }
+       ]
+      },
+      {
+       "id": "1329",
+       "name": "Highbury & Islington Rail Station - Crystal Palace Rail Station",
+       "direction": "outbound",
+       "originationName": "Highbury & Islington Rail Station",
+       "destinationName": "Crystal Palace Rail Station",
+       "isEntireRouteSection": false,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 0,
+         "stopPoint": {
+          "naptanId": "910GHGHI",
+          "commonName": "Highbury & Islington Rail Station"
+         }
+        },
+        {
+         "ordinal": 1,
+         "stopPoint": {
+          "naptanId": "910GCNNB",
+          "commonName": "Canonbury Rail Station"
+         }
+        },
+        {
+         "ordinal": 2,
+         "stopPoint": {
+          "naptanId": "910GDALS",
+          "commonName": "Dalston Junction Rail Station"
+         }
+        },
+        {
+         "ordinal": 3,
+         "stopPoint": {
+          "naptanId": "910GHAGGERS",
+          "commonName": "Haggerston Rail Station"
+         }
+        },
+        {
+         "ordinal": 4,
+         "stopPoint": {
+          "naptanId": "910GHOXTON",
+          "commonName": "Hoxton Rail Station"
+         }
+        },
+        {
+         "ordinal": 5,
+         "stopPoint": {
+          "naptanId": "910GSHRDHST",
+          "commonName": "Shoreditch High Street Rail Station"
+         }
+        },
+        {
+         "ordinal": 6,
+         "stopPoint": {
+          "naptanId": "910GWCHAPEL",
+          "commonName": "Whitechapel Rail Station"
+         }
+        },
+        {
+         "ordinal": 7,
+         "stopPoint": {
+          "naptanId": "910GSHADWEL",
+          "commonName": "Shadwell Rail Station"
+         }
+        },
+        {
+         "ordinal": 8,
+         "stopPoint": {
+          "naptanId": "910GWAPPING",
+          "commonName": "Wapping Rail Station"
+         }
+        },
+        {
+         "ordinal": 9,
+         "stopPoint": {
+          "naptanId": "910GRTHERHI",
+          "commonName": "Rotherhithe Rail Station"
+         }
+        },
+        {
+         "ordinal": 10,
+         "stopPoint": {
+          "naptanId": "910GCNDAW",
+          "commonName": "Canada Water Rail Station"
+         }
+        },
+        {
+         "ordinal": 11,
+         "stopPoint": {
+          "naptanId": "910GSURREYQ",
+          "commonName": "Surrey Quays Rail Station"
+         }
+        },
+        {
+         "ordinal": 12,
+         "stopPoint": {
+          "naptanId": "910GNEWXGTE",
+          "commonName": "New Cross Gate Rail Station"
+         }
+        }
+       ]
+      },
+      {
+       "id": "1342",
+       "name": "New Cross ELL Rail Station - Highbury & Islington Rail Station",
+       "direction": "inbound",
+       "originationName": "New Cross ELL Rail Station",
+       "destinationName": "Highbury & Islington Rail Station",
+       "isEntireRouteSection": true,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 0,
+         "stopPoint": {
+          "naptanId": "910GNWCRELL",
+          "commonName": "New Cross ELL Rail Station"
+         }
+        },
+        {
+         "ordinal": 1,
+         "stopPoint": {
+          "naptanId": "910GSURREYQ",
+          "commonName": "Surrey Quays Rail Station"
+         }
+        },
+        {
+         "ordinal": 2,
+         "stopPoint": {
+          "naptanId": "910GCNDAW",
+          "commonName": "Canada Water Rail Station"
+         }
+        },
+        {
+         "ordinal": 3,
+         "stopPoint": {
+          "naptanId": "910GRTHERHI",
+          "commonName": "Rotherhithe Rail Station"
+         }
+        },
+        {
+         "ordinal": 4,
+         "stopPoint": {
+          "naptanId": "910GWAPPING",
+          "commonName": "Wapping Rail Station"
+         }
+        },
+        {
+         "ordinal": 5,
+         "stopPoint": {
+          "naptanId": "910GSHADWEL",
+          "commonName": "Shadwell Rail Station"
+         }
+        },
+        {
+         "ordinal": 6,
+         "stopPoint": {
+          "naptanId": "910GWCHAPEL",
+          "commonName": "Whitechapel Rail Station"
+         }
+        },
+        {
+         "ordinal": 7,
+         "stopPoint": {
+          "naptanId": "910GSHRDHST",
+          "commonName": "Shoreditch High Street Rail Station"
+         }
+        },
+        {
+         "ordinal": 8,
+         "stopPoint": {
+          "naptanId": "910GHOXTON",
+          "commonName": "Hoxton Rail Station"
+         }
+        },
+        {
+         "ordinal": 9,
+         "stopPoint": {
+          "naptanId": "910GHAGGERS",
+          "commonName": "Haggerston Rail Station"
+         }
+        },
+        {
+         "ordinal": 10,
+         "stopPoint": {
+          "naptanId": "910GDALS",
+          "commonName": "Dalston Junction Rail Station"
+         }
+        },
+        {
+         "ordinal": 11,
+         "stopPoint": {
+          "naptanId": "910GCNNB",
+          "commonName": "Canonbury Rail Station"
+         }
+        },
+        {
+         "ordinal": 12,
+         "stopPoint": {
+          "naptanId": "910GHGHI",
+          "commonName": "Highbury & Islington Rail Station"
+         }
+        }
+       ]
+      },
+      {
+       "id": "1352",
+       "name": "Highbury & Islington Rail Station - New Cross ELL Rail Station",
+       "direction": "outbound",
+       "originationName": "Highbury & Islington Rail Station",
+       "destinationName": "New Cross ELL Rail Station",
+       "isEntireRouteSection": true,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 0,
+         "stopPoint": {
+          "naptanId": "910GHGHI",
+          "commonName": "Highbury & Islington Rail Station"
+         }
+        },
+        {
+         "ordinal": 1,
+         "stopPoint": {
+          "naptanId": "910GCNNB",
+          "commonName": "Canonbury Rail Station"
+         }
+        },
+        {
+         "ordinal": 2,
+         "stopPoint": {
+          "naptanId": "910GDALS",
+          "commonName": "Dalston Junction Rail Station"
+         }
+        },
+        {
+         "ordinal": 3,
+         "stopPoint": {
+          "naptanId": "910GHAGGERS",
+          "commonName": "Haggerston Rail Station"
+         }
+        },
+        {
+         "ordinal": 4,
+         "stopPoint": {
+          "naptanId": "910GHOXTON",
+          "commonName": "Hoxton Rail Station"
+         }
+        },
+        {
+         "ordinal": 5,
+         "stopPoint": {
+          "naptanId": "910GSHRDHST",
+          "commonName": "Shoreditch High Street Rail Station"
+         }
+        },
+        {
+         "ordinal": 6,
+         "stopPoint": {
+          "naptanId": "910GWCHAPEL",
+          "commonName": "Whitechapel Rail Station"
+         }
+        },
+        {
+         "ordinal": 7,
+         "stopPoint": {
+          "naptanId": "910GSHADWEL",
+          "commonName": "Shadwell Rail Station"
+         }
+        },
+        {
+         "ordinal": 8,
+         "stopPoint": {
+          "naptanId": "910GWAPPING",
+          "commonName": "Wapping Rail Station"
+         }
+        },
+        {
+         "ordinal": 9,
+         "stopPoint": {
+          "naptanId": "910GRTHERHI",
+          "commonName": "Rotherhithe Rail Station"
+         }
+        },
+        {
+         "ordinal": 10,
+         "stopPoint": {
+          "naptanId": "910GCNDAW",
+          "commonName": "Canada Water Rail Station"
+         }
+        },
+        {
+         "ordinal": 11,
+         "stopPoint": {
+          "naptanId": "910GSURREYQ",
+          "commonName": "Surrey Quays Rail Station"
+         }
+        },
+        {
+         "ordinal": 12,
+         "stopPoint": {
+          "naptanId": "910GNWCRELL",
+          "commonName": "New Cross ELL Rail Station"
+         }
+        }
+       ]
+      }
+     ],
+     "affectedStops": [
+      {
+       "naptanId": "910GCNDAW",
+       "commonName": "Canada Water Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GCNNB",
+       "commonName": "Canonbury Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GDALS",
+       "commonName": "Dalston Junction Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GHAGGERS",
+       "commonName": "Haggerston Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GHGHI",
+       "commonName": "Highbury & Islington Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GHOXTON",
+       "commonName": "Hoxton Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GNEWXGTE",
+       "commonName": "New Cross Gate Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GRTHERHI",
+       "commonName": "Rotherhithe Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GSHADWEL",
+       "commonName": "Shadwell Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GSHRDHST",
+       "commonName": "Shoreditch High Street Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GSURREYQ",
+       "commonName": "Surrey Quays Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GWAPPING",
+       "commonName": "Wapping Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GWCHAPEL",
+       "commonName": "Whitechapel Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GCLPHHS",
+       "commonName": "Clapham High Street Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GCLPHMJ1",
+       "commonName": "Clapham Junction Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GDENMRKH",
+       "commonName": "Denmark Hill Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GPCKHMQD",
+       "commonName": "Queens Road Peckham Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GPCKHMRY",
+       "commonName": "Peckham Rye Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GWNDSWRD",
+       "commonName": "Wandsworth Road Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GNWCRELL",
+       "commonName": "New Cross ELL Rail Station",
+       "hubNaptanCode": null
+      }
+     ]
+    }
+   },
+   {
+    "id": 0,
+    "lineId": "windrush",
+    "statusSeverity": 7,
+    "statusSeverityDescription": "Reduced Service",
+    "reason": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon.",
+    "created": "0001-01-01T00:00:00",
+    "validityPeriods": [
+     {
+      "fromDate": "2026-12-05T04:30:00Z",
+      "toDate": "2026-12-07T01:29:00Z",
+      "isNow": false
+     }
+    ],
+    "disruption": {
+     "category": "PlannedWork",
+     "categoryDescription": "PlannedWork",
+     "description": "WINDRUSH LINE: Saturday 5 and Sunday 6 December, a reduced service operates between New Cross Gate and Crystal Palace / West Croydon.",
+     "created": "2026-10-26T13:40:00Z",
+     "affectedRoutes": [
+      {
+       "id": "1289",
+       "name": "West Croydon Rail Station - Highbury & Islington Rail Station",
+       "direction": "inbound",
+       "originationName": "West Croydon Rail Station",
+       "destinationName": "Highbury & Islington Rail Station",
+       "isEntireRouteSection": false,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 0,
+         "stopPoint": {
+          "naptanId": "910GWCROYDN",
+          "commonName": "West Croydon Rail Station"
+         }
+        },
+        {
+         "ordinal": 1,
+         "stopPoint": {
+          "naptanId": "910GNORWDJ",
+          "commonName": "Norwood Junction Rail Station"
+         }
+        },
+        {
+         "ordinal": 2,
+         "stopPoint": {
+          "naptanId": "910GANERLEY",
+          "commonName": "Anerley Rail Station"
+         }
+        },
+        {
+         "ordinal": 3,
+         "stopPoint": {
+          "naptanId": "910GPENEW",
+          "commonName": "Penge West Rail Station"
+         }
+        },
+        {
+         "ordinal": 4,
+         "stopPoint": {
+          "naptanId": "910GSYDENHM",
+          "commonName": "Sydenham Rail Station"
+         }
+        },
+        {
+         "ordinal": 5,
+         "stopPoint": {
+          "naptanId": "910GFORESTH",
+          "commonName": "Forest Hill Rail Station"
+         }
+        },
+        {
+         "ordinal": 6,
+         "stopPoint": {
+          "naptanId": "910GHONROPK",
+          "commonName": "Honor Oak Park Rail Station"
+         }
+        },
+        {
+         "ordinal": 7,
+         "stopPoint": {
+          "naptanId": "910GBROCKLY",
+          "commonName": "Brockley Rail Station"
+         }
+        },
+        {
+         "ordinal": 8,
+         "stopPoint": {
+          "naptanId": "910GNEWXGTE",
+          "commonName": "New Cross Gate Rail Station"
+         }
+        }
+       ]
+      },
+      {
+       "id": "1293",
+       "name": "Highbury & Islington Rail Station - West Croydon Rail Station",
+       "direction": "outbound",
+       "originationName": "Highbury & Islington Rail Station",
+       "destinationName": "West Croydon Rail Station",
+       "isEntireRouteSection": false,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 12,
+         "stopPoint": {
+          "naptanId": "910GNEWXGTE",
+          "commonName": "New Cross Gate Rail Station"
+         }
+        },
+        {
+         "ordinal": 13,
+         "stopPoint": {
+          "naptanId": "910GBROCKLY",
+          "commonName": "Brockley Rail Station"
+         }
+        },
+        {
+         "ordinal": 14,
+         "stopPoint": {
+          "naptanId": "910GHONROPK",
+          "commonName": "Honor Oak Park Rail Station"
+         }
+        },
+        {
+         "ordinal": 15,
+         "stopPoint": {
+          "naptanId": "910GFORESTH",
+          "commonName": "Forest Hill Rail Station"
+         }
+        },
+        {
+         "ordinal": 16,
+         "stopPoint": {
+          "naptanId": "910GSYDENHM",
+          "commonName": "Sydenham Rail Station"
+         }
+        },
+        {
+         "ordinal": 17,
+         "stopPoint": {
+          "naptanId": "910GPENEW",
+          "commonName": "Penge West Rail Station"
+         }
+        },
+        {
+         "ordinal": 18,
+         "stopPoint": {
+          "naptanId": "910GANERLEY",
+          "commonName": "Anerley Rail Station"
+         }
+        },
+        {
+         "ordinal": 19,
+         "stopPoint": {
+          "naptanId": "910GNORWDJ",
+          "commonName": "Norwood Junction Rail Station"
+         }
+        },
+        {
+         "ordinal": 20,
+         "stopPoint": {
+          "naptanId": "910GWCROYDN",
+          "commonName": "West Croydon Rail Station"
+         }
+        }
+       ]
+      },
+      {
+       "id": "1314",
+       "name": "Crystal Palace Rail Station - Highbury & Islington Rail Station",
+       "direction": "inbound",
+       "originationName": "Crystal Palace Rail Station",
+       "destinationName": "Highbury & Islington Rail Station",
+       "isEntireRouteSection": false,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 0,
+         "stopPoint": {
+          "naptanId": "910GCRYSTLP",
+          "commonName": "Crystal Palace Rail Station"
+         }
+        },
+        {
+         "ordinal": 1,
+         "stopPoint": {
+          "naptanId": "910GSYDENHM",
+          "commonName": "Sydenham Rail Station"
+         }
+        },
+        {
+         "ordinal": 2,
+         "stopPoint": {
+          "naptanId": "910GFORESTH",
+          "commonName": "Forest Hill Rail Station"
+         }
+        },
+        {
+         "ordinal": 3,
+         "stopPoint": {
+          "naptanId": "910GHONROPK",
+          "commonName": "Honor Oak Park Rail Station"
+         }
+        },
+        {
+         "ordinal": 4,
+         "stopPoint": {
+          "naptanId": "910GBROCKLY",
+          "commonName": "Brockley Rail Station"
+         }
+        },
+        {
+         "ordinal": 5,
+         "stopPoint": {
+          "naptanId": "910GNEWXGTE",
+          "commonName": "New Cross Gate Rail Station"
+         }
+        }
+       ]
+      },
+      {
+       "id": "1329",
+       "name": "Highbury & Islington Rail Station - Crystal Palace Rail Station",
+       "direction": "outbound",
+       "originationName": "Highbury & Islington Rail Station",
+       "destinationName": "Crystal Palace Rail Station",
+       "isEntireRouteSection": false,
+       "routeSectionNaptanEntrySequence": [
+        {
+         "ordinal": 12,
+         "stopPoint": {
+          "naptanId": "910GNEWXGTE",
+          "commonName": "New Cross Gate Rail Station"
+         }
+        },
+        {
+         "ordinal": 13,
+         "stopPoint": {
+          "naptanId": "910GBROCKLY",
+          "commonName": "Brockley Rail Station"
+         }
+        },
+        {
+         "ordinal": 14,
+         "stopPoint": {
+          "naptanId": "910GHONROPK",
+          "commonName": "Honor Oak Park Rail Station"
+         }
+        },
+        {
+         "ordinal": 15,
+         "stopPoint": {
+          "naptanId": "910GFORESTH",
+          "commonName": "Forest Hill Rail Station"
+         }
+        },
+        {
+         "ordinal": 16,
+         "stopPoint": {
+          "naptanId": "910GSYDENHM",
+          "commonName": "Sydenham Rail Station"
+         }
+        },
+        {
+         "ordinal": 17,
+         "stopPoint": {
+          "naptanId": "910GCRYSTLP",
+          "commonName": "Crystal Palace Rail Station"
+         }
+        }
+       ]
+      }
+     ],
+     "affectedStops": [
+      {
+       "naptanId": "910GANERLEY",
+       "commonName": "Anerley Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GBROCKLY",
+       "commonName": "Brockley Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GFORESTH",
+       "commonName": "Forest Hill Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GHONROPK",
+       "commonName": "Honor Oak Park Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GNEWXGTE",
+       "commonName": "New Cross Gate Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GNORWDJ",
+       "commonName": "Norwood Junction Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GPENEW",
+       "commonName": "Penge West Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GSYDENHM",
+       "commonName": "Sydenham Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GWCROYDN",
+       "commonName": "West Croydon Rail Station",
+       "hubNaptanCode": null
+      },
+      {
+       "naptanId": "910GCRYSTLP",
+       "commonName": "Crystal Palace Rail Station",
+       "hubNaptanCode": null
+      }
+     ]
+    }
+   }
+  ],
+  "routeSections": [
+   {
+    "name": "West Croydon Rail Station - Highbury & Islington Rail Station",
+    "direction": "inbound",
+    "originationName": "West Croydon Rail Station",
+    "destinationName": "Highbury & Islington Rail Station",
+    "originator": "910GWCROYDN",
+    "destination": "910GHGHI",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Highbury & Islington Rail Station - West Croydon Rail Station",
+    "direction": "outbound",
+    "originationName": "Highbury & Islington Rail Station",
+    "destinationName": "West Croydon Rail Station",
+    "originator": "910GHGHI",
+    "destination": "910GWCROYDN",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Clapham Junction Rail Station - Highbury & Islington Rail Station",
+    "direction": "inbound",
+    "originationName": "Clapham Junction Rail Station",
+    "destinationName": "Highbury & Islington Rail Station",
+    "originator": "910GCLPHMJ1",
+    "destination": "910GHGHI",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Crystal Palace Rail Station - Highbury & Islington Rail Station",
+    "direction": "inbound",
+    "originationName": "Crystal Palace Rail Station",
+    "destinationName": "Highbury & Islington Rail Station",
+    "originator": "910GCRYSTLP",
+    "destination": "910GHGHI",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Highbury & Islington Rail Station - Clapham Junction Rail Station",
+    "direction": "outbound",
+    "originationName": "Highbury & Islington Rail Station",
+    "destinationName": "Clapham Junction Rail Station",
+    "originator": "910GHGHI",
+    "destination": "910GCLPHMJ1",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Highbury & Islington Rail Station - Crystal Palace Rail Station",
+    "direction": "outbound",
+    "originationName": "Highbury & Islington Rail Station",
+    "destinationName": "Crystal Palace Rail Station",
+    "originator": "910GHGHI",
+    "destination": "910GCRYSTLP",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "New Cross ELL Rail Station - Highbury & Islington Rail Station",
+    "direction": "inbound",
+    "originationName": "New Cross ELL Rail Station",
+    "destinationName": "Highbury & Islington Rail Station",
+    "originator": "910GNWCRELL",
+    "destination": "910GHGHI",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   },
+   {
+    "name": "Highbury & Islington Rail Station - New Cross ELL Rail Station",
+    "direction": "outbound",
+    "originationName": "Highbury & Islington Rail Station",
+    "destinationName": "New Cross ELL Rail Station",
+    "originator": "910GHGHI",
+    "destination": "910GNWCRELL",
+    "serviceType": "Regular",
+    "validTo": "2027-12-23T00:00:00Z",
+    "validFrom": "2026-11-20T00:00:00Z"
+   }
+  ],
+  "serviceTypes": [
+   {
+    "name": "Regular",
+    "uri": "/Line/Route?ids=Windrush&serviceTypes=Regular"
+   },
+   {
+    "name": "Night",
+    "uri": "/Line/Route?ids=Windrush&serviceTypes=Night"
+   }
+  ],
+  "crowding": {}
+ }
+]

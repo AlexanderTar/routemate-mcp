@@ -1,0 +1,18 @@
+{{define "main"}}{{$site := .Site}}{{with .Body}}<div class="card">
+{{template "consent-head" .Initial}}
+<h1 class="h2 center">Choose a plan to connect {{.Client}}</h1>
+<p class="muted center" style="margin-top:var(--space-2)">The journey tools need a plan. After paying, you come back here to allow {{.Client}}.</p>
+<form method="post" action="/billing/checkout">
+<input type="hidden" name="csrf_token" value="{{.CSRF}}">
+<input type="hidden" name="pending" value="{{.Pending}}">
+<fieldset class="plan-picker"><legend>Plan</legend>{{template "plan-picker" (picker $site "")}}</fieldset>
+<button class="btn btn--primary btn--lg btn--block" type="submit" style="margin-top:var(--space-5)">Continue to payment {{icon "arrow"}}</button>
+<p class="hint center">You pay on Stripe's secure page. Cancel any time.</p>
+</form>
+<div class="btn-row" style="justify-content:center;margin-top:var(--space-4)"><form method="post" action="/authorize">
+{{range .Params}}<input type="hidden" name="{{.Name}}" value="{{.Value}}">
+{{end}}<input type="hidden" name="csrf_token" value="{{.CSRF}}">
+<button class="btn btn--ghost" type="submit" name="decision" value="deny">Cancel and go back to {{.Client}}</button>
+</form></div>
+<p class="hint center">Signed in as <strong>{{.Email}}</strong> · <a href="{{.SwitchURL}}">Not you?</a></p>
+</div>{{end}}{{end}}
