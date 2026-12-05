@@ -40,7 +40,7 @@ var textLimits = []int{240, 120}
 const recheckHint = "These times come from timetables and published works. Call check_route with the chosen option's route_token shortly before leaving."
 
 type planInput struct {
-	From        string            `json:"from" jsonschema:"station or stop id or name, UK postcode, street address or lat,lon (preferred when known)"`
+	From        string            `json:"from" jsonschema:"a location, or a station or stop id; lat,lon is preferred when known"`
 	To          string            `json:"to" jsonschema:"as from; for a calendar event, the venue"`
 	Via         string            `json:"via,omitempty" jsonschema:"optional place to pass through, as from"`
 	DepartAt    string            `json:"depart_at,omitempty" jsonschema:"ISO 8601, London time without an offset; default now"`

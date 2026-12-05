@@ -48,7 +48,7 @@ All tools only read.
 |---|---|
 | `plan_journey` | Route options between two places, now, by a given time, or leaving at one, with the issues on each leg |
 | `check_route` | Re-checks a planned route shortly before leaving |
-| `find_places` | Finds stations, stops, postcodes, addresses, and bike hire docks |
+| `find_places` | Finds stations, stops, postcodes, addresses, venues, and bike hire docks |
 | `get_departures` | Next live departures at a stop or station |
 | `get_line_status` | Line status now or for later dates, and network notices |
 | `get_station_access` | Step-free access, lift faults, and crowding at one station |

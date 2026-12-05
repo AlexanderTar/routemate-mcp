@@ -26,7 +26,7 @@ const (
 )
 
 type findInput struct {
-	Query string   `json:"query" jsonschema:"station or stop name or id, UK postcode, street address, point of interest or lat,lon"`
+	Query string   `json:"query" jsonschema:"a location, or a station or stop id"`
 	Near  string   `json:"near,omitempty" jsonschema:"lat,lon; nearest matches come first"`
 	Types []string `json:"types,omitempty" jsonschema:"keep only these types: station, stop, postcode, address, coordinates, poi, bike_dock; bike docks are listed only when asked for"`
 	Limit int      `json:"limit,omitzero" jsonschema:"most places to return, 1 to 10 (default 5)"`

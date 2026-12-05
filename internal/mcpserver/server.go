@@ -20,6 +20,10 @@ const (
 	nationalRailCredit = " National Rail data from National Rail Enquiries."
 )
 
+// locationForms is what a location can be, said the same way wherever a
+// description mentions one.
+const locationForms = "a postcode, place or station name, street address, venue or business name, or lat,lon coordinates"
+
 // instructions is what a client reads about the server as a whole.
 const instructions = "London journey planning with every known issue on each leg. " +
 	"To let you re-check a route, the lines, stations, stops, and times of a planned journey are kept in server memory for up to 2 hours. " +
@@ -27,7 +31,7 @@ const instructions = "London journey planning with every known issue on each leg
 	"They are never written to disk or logs and are lost when the server restarts. " +
 	"Pass the traveller's standing preferences on every plan_journey call. " +
 	"plan_journey options span time, changes and cost: fastest, fewest changes and cheapest are labelled. " +
-	"Prefer lat,lon for places when you have it. " + attribution +
+	"A location can be " + locationForms + "; prefer lat,lon when you have it. " + attribution +
 	" Not affiliated with or endorsed by Transport for London."
 
 // Config is what the tools run on.
@@ -77,13 +81,13 @@ func New(cfg Config) *mcp.Server {
 		tokens:   plan.NewTokenStore(cfg.TokenKey),
 	}
 	mcp.AddTool(server, readOnly("find_places", "Find places",
-		"Resolve text to London stations, stops, postcodes, addresses or points, to get the id other tools take. "+
-			"Not needed before plan_journey, which takes names and addresses itself. "+
+		"Find a London location, given as "+locationForms+", to get the id other tools take. "+
+			"Not needed before plan_journey, which takes any of these itself. "+
 			`For hire bike docks give the place as query and types ["bike_dock"]: bikes, e-bikes and empty docks now.`),
 		t.findPlaces)
 	mcp.AddTool(server, readOnly("plan_journey", "Plan a journey",
 		"Route options between two London places with every known issue on each leg, now or for a later time. "+
-			"from and to take a station name, postcode, address or lat,lon directly. "+
+			"from, to, and via each take "+locationForms+", directly. "+
 			"Options span time, changes and cost: fastest, fewest changes and cheapest are labelled; "+
 			"ask preferences optimise cheapest or fewest_changes when the traveller wants those. "+
 			"Each leg already carries its closures, delays, diversions in that direction, lift faults, road works and crowding, "+
@@ -96,11 +100,13 @@ func New(cfg Config) *mcp.Server {
 	mcp.AddTool(server, readOnly("check_route", "Check a planned route",
 		"Re-check a planned route shortly before leaving: pass the option's route_token copied exactly "+
 			"(a short id, kept for up to 2 hours and lost on restart), "+
-			"or legs (mode, line, from, to, start) if you do not have it. Read the issue texts, not only the status."),
+			"or legs (mode, line, from, to, start) if you do not have it. Read the issue texts, not only the status. "+
+			"A leg's from and to take station or stop ids or station names: find_places gets one from "+locationForms+"."),
 		t.checkRoute)
 	mcp.AddTool(server, readOnly("get_departures", "Live departures",
-		"Next live departures at a London stop or station, soonest first: pass the id from find_places, "+
-			"and narrow with line (a line id such as northern or 133) or towards (part of a destination)."),
+		"Next live departures at a London stop or station, soonest first. Pass its id: find_places gets it from "+
+			locationForms+". "+
+			"Narrow with line (a line id such as northern or 133) or towards (part of a destination)."),
 		t.getDepartures)
 	mcp.AddTool(server, readOnly("get_line_status", "Line and network status",
 		"Status of London lines with our severity, now or for later dates (published works), plus network-wide notices such as strikes. "+
