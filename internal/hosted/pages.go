@@ -250,6 +250,17 @@ func (s *Server) serveStatic(w http.ResponseWriter, r *http.Request) {
 	http.ServeFileFS(w, r, staticFiles, name)
 }
 
+// serveRootIcon serves an icon at the root, where browsers and crawlers ask
+// for it, with the bytes of the file under /static/img/. The ICO's type is
+// set here because not every system's MIME table has it.
+func (s *Server) serveRootIcon(w http.ResponseWriter, r *http.Request) {
+	if path.Ext(r.URL.Path) == ".ico" {
+		w.Header().Set("Content-Type", "image/x-icon")
+	}
+	w.Header().Set("Cache-Control", "public, max-age=3600")
+	http.ServeFileFS(w, r, staticFiles, "static/img"+r.URL.Path)
+}
+
 // appHost is how pages name a client, with the letter of its tile: the host
 // that published its metadata document (an https id), or for a client that
 // registered itself, which is unverified, the host it sends the user back to.

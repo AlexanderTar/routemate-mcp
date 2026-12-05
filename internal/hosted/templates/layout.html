@@ -19,6 +19,7 @@
 {{end}}{{else}}<meta name="robots" content="noindex">
 {{end}}{{with .Refresh}}<meta http-equiv="refresh" content="{{if $.RefreshSeconds}}{{$.RefreshSeconds}}{{else}}3{{end}};url={{.}}">
 {{end}}<title>{{.Title}}</title>
+<link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/static/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/static/img/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">

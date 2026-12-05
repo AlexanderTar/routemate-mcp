@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Added
+
+- The hosted server serves `/favicon.ico` (16, 32 and 48 px), `/favicon.svg` and `/apple-touch-icon.png` at the root.
+
 ## [1.0.0] - 2026-12-05
 
 First release.

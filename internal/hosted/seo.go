@@ -151,11 +151,15 @@ func (s *Server) serveManifest(w http.ResponseWriter, _ *http.Request) {
 	icon := func(size string) map[string]string {
 		return map[string]string{"src": "/static/img/icon-" + size + ".png", "sizes": size + "x" + size, "type": "image/png"}
 	}
+	// The large icon is full bleed with its mark inside the safe zone, so
+	// launchers may also crop it to their own shape.
+	large := icon("512")
+	large["purpose"] = "any maskable"
 	out, err := json.Marshal(map[string]any{
 		"name": site.Name, "short_name": site.Name, "description": tagline,
 		"start_url": "/", "display": "browser",
 		"background_color": "#ffffff", "theme_color": "#ffffff",
-		"icons": []any{icon("192"), icon("512")},
+		"icons": []any{icon("192"), large},
 	}, json.Deterministic(true))
 	if err != nil {
 		http.Error(w, "something went wrong", http.StatusInternalServerError)

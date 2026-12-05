@@ -1,8 +1,11 @@
 package hosted
 
 import (
+	"bytes"
+	"encoding/binary"
 	"encoding/json/v2"
 	"encoding/xml"
+	"fmt"
 	"image/png"
 	"net/http"
 	"net/http/httptest"
@@ -121,8 +124,17 @@ func TestPublicPageMetadata(t *testing.T) {
 			if size, err := png.DecodeConfig(image.Body); err != nil || size.Width != 1200 || size.Height != 630 {
 				t.Errorf("sharing image = %dx%d, %v; want a 1200x630 PNG", size.Width, size.Height, err)
 			}
-			for _, rel := range []string{"icon", "apple-touch-icon", "manifest"} {
+			for _, rel := range []string{"apple-touch-icon", "manifest"} {
 				wantServed(t, srv, crawlBase+d.link(t, rel))
+			}
+			// The ICO comes first, for browsers that read no SVG.
+			var icons []string
+			for _, link := range d.with("link", "rel", "icon") {
+				icons = append(icons, attr(link, "href")+" "+attr(link, "sizes"))
+				wantServed(t, srv, crawlBase+attr(link, "href"))
+			}
+			if want := []string{"/favicon.ico any", "/static/img/favicon.svg "}; !slices.Equal(icons, want) {
+				t.Errorf("icon links = %q, want %q", icons, want)
 			}
 		})
 	}
@@ -130,7 +142,9 @@ func TestPublicPageMetadata(t *testing.T) {
 	var manifest struct {
 		Name  string `json:"name"`
 		Icons []struct {
-			Src string `json:"src"`
+			Src     string `json:"src"`
+			Sizes   string `json:"sizes"`
+			Purpose string `json:"purpose"`
 		} `json:"icons"`
 	}
 	rec := fetch(t, srv, crawlBase+"/site.webmanifest")
@@ -139,6 +153,62 @@ func TestPublicPageMetadata(t *testing.T) {
 	}
 	for _, icon := range manifest.Icons {
 		wantServed(t, srv, crawlBase+icon.Src)
+		// The large art is full bleed with its mark inside the safe zone.
+		if icon.Sizes == "512x512" && icon.Purpose != "any maskable" {
+			t.Errorf("512 icon purpose = %q", icon.Purpose)
+		}
+	}
+}
+
+// Browsers and crawlers ask for icons at the root whatever the pages link.
+func TestRootIcons(t *testing.T) {
+	srv := seoServer(t)
+	for _, tt := range []struct{ path, contentType, sameAs string }{
+		{path: "/favicon.ico", contentType: "image/x-icon"},
+		{path: "/favicon.svg", contentType: "image/svg+xml", sameAs: "/static/img/favicon.svg"},
+		{path: "/apple-touch-icon.png", contentType: "image/png", sameAs: "/static/img/apple-touch-icon.png"},
+	} {
+		t.Run(tt.path, func(t *testing.T) {
+			rec := fetch(t, srv, crawlBase+tt.path)
+			if rec.Code != http.StatusOK || rec.Header().Get("Content-Type") != tt.contentType {
+				t.Fatalf("%s = %d %q, want 200 %q", tt.path, rec.Code, rec.Header().Get("Content-Type"), tt.contentType)
+			}
+			if got := rec.Header().Get("Cache-Control"); got != "public, max-age=3600" {
+				t.Errorf("Cache-Control = %q", got)
+			}
+			if rec.Body.Len() == 0 {
+				t.Fatal("empty body")
+			}
+			if tt.sameAs != "" && !bytes.Equal(rec.Body.Bytes(), fetch(t, srv, crawlBase+tt.sameAs).Body.Bytes()) {
+				t.Errorf("%s differs from %s", tt.path, tt.sameAs)
+			}
+		})
+	}
+}
+
+// An ICO is a six-byte header (reserved, type 1, count), then a sixteen-byte
+// entry per image: width, height, ..., length at 8 and offset at 12.
+func TestFaviconSizes(t *testing.T) {
+	ico := fetch(t, seoServer(t), crawlBase+"/favicon.ico").Body.Bytes()
+	if len(ico) < 6 || !bytes.Equal(ico[:4], []byte{0, 0, 1, 0}) {
+		t.Fatalf("not an ICO: % x", ico[:min(len(ico), 16)])
+	}
+	count := int(binary.LittleEndian.Uint16(ico[4:]))
+	if len(ico) < 6+16*count {
+		t.Fatalf("directory of %d images is cut short", count)
+	}
+	var sizes []string
+	for i := range count {
+		entry := ico[6+16*i:]
+		sizes = append(sizes, fmt.Sprintf("%dx%d", entry[0], entry[1]))
+		length, offset := binary.LittleEndian.Uint32(entry[8:]), binary.LittleEndian.Uint32(entry[12:])
+		if length == 0 || uint64(offset)+uint64(length) > uint64(len(ico)) {
+			t.Errorf("image %d: %d bytes at %d in a file of %d", i, length, offset, len(ico))
+		}
+	}
+	slices.Sort(sizes)
+	if want := []string{"16x16", "32x32", "48x48"}; !slices.Equal(sizes, want) {
+		t.Errorf("sizes = %v, want %v", sizes, want)
 	}
 }
 
