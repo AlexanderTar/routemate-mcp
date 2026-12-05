@@ -117,3 +117,48 @@ func TestServeHostedMount(t *testing.T) {
 		}
 	})
 }
+
+// A person who opens the connector address in a browser goes to the home
+// page. An MCP client, or anything carrying credentials, keeps the 401 that
+// starts sign-in.
+func TestMCPRedirectsBrowsers(t *testing.T) {
+	mux := hostedMount(t, mailServer(t, "https://routemate.city"))
+	const browser = "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+	for _, tt := range []struct {
+		name, method, accept, authorization string
+		redirect                            bool
+	}{
+		{name: "browser", method: http.MethodGet, accept: browser, redirect: true},
+		{name: "event stream", method: http.MethodGet, accept: "text/event-stream"},
+		{name: "html and event stream", method: http.MethodGet, accept: "text/html, text/event-stream"},
+		{name: "no Accept", method: http.MethodGet},
+		{name: "any type", method: http.MethodGet, accept: "*/*"},
+		{name: "bearer token", method: http.MethodGet, accept: browser, authorization: "Bearer nope"},
+		{name: "other credentials", method: http.MethodGet, accept: browser, authorization: "Basic bm9wZQ=="},
+		{name: "POST", method: http.MethodPost, accept: browser},
+		{name: "DELETE", method: http.MethodDelete, accept: browser},
+	} {
+		t.Run(tt.name, func(t *testing.T) {
+			req := httptest.NewRequest(tt.method, "https://routemate.city/mcp", nil)
+			if tt.accept != "" {
+				req.Header.Set("Accept", tt.accept)
+			}
+			if tt.authorization != "" {
+				req.Header.Set("Authorization", tt.authorization)
+			}
+			rec := httptest.NewRecorder()
+			mux.ServeHTTP(rec, req)
+			if tt.redirect {
+				if rec.Code != http.StatusFound || rec.Header().Get("Location") != "/" {
+					t.Fatalf("%s /mcp = %d to %q, want 302 to /", tt.method, rec.Code, rec.Header().Get("Location"))
+				}
+				return
+			}
+			challenge := rec.Header().Get("WWW-Authenticate")
+			if rec.Code != http.StatusUnauthorized || !strings.Contains(challenge, "resource_metadata=") ||
+				!strings.Contains(challenge, "/.well-known/oauth-protected-resource") {
+				t.Fatalf("%s /mcp = %d %q, want 401 with the metadata link", tt.method, rec.Code, challenge)
+			}
+		})
+	}
+}

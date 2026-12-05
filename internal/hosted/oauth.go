@@ -108,13 +108,28 @@ func (s *Server) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 // MountMCP mounts handler as /mcp behind the bearer guard beside the
 // hosted pages server, the way serve --hosted listens. Unknown paths still
 // get the not-found page, and /mcp and the discovery routes are never
-// swallowed by it. The command and the tests share this wiring so they
-// cannot drift apart.
+// swallowed by it. A browser that opens /mcp goes to the home page instead.
+// The command and the tests share this wiring so they cannot drift apart.
 func (s *Server) MountMCP(next http.Handler) http.Handler {
 	mux := http.NewServeMux()
-	mux.Handle("/mcp", http.NewCrossOriginProtection().Handler(s.RequireAuth(next)))
+	mux.Handle("/mcp", redirectBrowsers(http.NewCrossOriginProtection().Handler(s.RequireAuth(next))))
 	mux.Handle("/", s)
 	return mux
+}
+
+// redirectBrowsers sends a plain browser navigation to the home page. It
+// asks for HTML, not an event stream, and carries no credentials; everything
+// else is an MCP client's and goes on to next, whose 401 starts sign-in.
+func redirectBrowsers(next http.Handler) http.Handler {
+	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		accept := strings.ToLower(strings.Join(r.Header.Values("Accept"), ","))
+		if r.Method == http.MethodGet && len(r.Header.Values("Authorization")) == 0 &&
+			strings.Contains(accept, "text/html") && !strings.Contains(accept, "text/event-stream") {
+			http.Redirect(w, r, "/", http.StatusFound)
+			return
+		}
+		next.ServeHTTP(w, r)
+	})
 }
 
 // unknownPath reports that no route has the request's path, so the site's own
