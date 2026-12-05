@@ -1,6 +1,6 @@
 # Agent evaluation
 
-`eval/` plays fifteen fixed tasks (a calendar arrival, a time window, step-free travel, weekend
+`eval/` plays seventeen fixed tasks (a calendar arrival, a time window, step-free travel, weekend
 works, a bus diversion, an address destination, Christmas Day and others) over recorded data. A
 language model drives the six tools in-process, with the clock fixed per task, then submits an
 answer that a rule-based scorer checks: which calls it made, which option it chose, and what it
@@ -11,6 +11,19 @@ Reports in this folder: this one, and [cold-plan-timings.md](cold-plan-timings.m
 request counts and speed.
 
 Note: this eval ran before the final description changes, so its quoted tool text predates them.
+
+## Added later: a calendar venue with a business name
+
+The task gives a calendar event at "Gymboree O2 Centre, London" and asks for a route from King's
+Cross St. Pancras that arrives 10 minutes early. Place search finds nothing under that name, so it
+passes only if the venue still resolves. It runs over a journey to the O2 Centre stop recorded on
+2026-12-05.
+
+deepseek-v4.1-flash, 3 runs on 2026-12-05: **3 / 3**, none errored. 27 tool calls, 8 refused; plan
+answers averaged 958 tokens, 1,137 at most; 187 k tokens read and 17 k written. `plan_journey`
+took the venue name as given in two runs. The third looked places up first and then explored well
+past the question: all 8 refused calls were its own, for vague text ("Gymboree", "station") or
+places the recordings do not hold.
 
 ## Result: deepseek-v4.1-flash, 3 runs of each task, before and after tuning
 
