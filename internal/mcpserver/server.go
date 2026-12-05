@@ -1,4 +1,5 @@
-// Package mcpserver exposes the journey planner as read-only MCP tools.
+// Package mcpserver exposes the journey planner as read-only MCP tools and
+// ready-made prompts.
 package mcpserver
 
 import (
@@ -61,8 +62,8 @@ func New(cfg Config) *mcp.Server {
 	if cfg.Now == nil {
 		cfg.Now = time.Now
 	}
-	// The tool list is static, so the server does not advertise tools
-	// listChanged: a non-nil Tools capability overrides the SDK's inferred
+	// The tool and prompt lists are static, so the server advertises no
+	// listChanged for either: a non-nil Tools or Prompts capability overrides the SDK's inferred
 	// {listChanged:true}, which would invite clients to hold a
 	// subscriptions/listen stream open for the whole session. Logging stays
 	// unadvertised too: the feature is deprecated (SEP-2577), the server
@@ -71,7 +72,8 @@ func New(cfg Config) *mcp.Server {
 		&mcp.Implementation{Name: "routemate", Title: "RouteMate", Version: "1.0.1"},
 		&mcp.ServerOptions{Instructions: instructions,
 			Capabilities: &mcp.ServerCapabilities{
-				Tools: &mcp.ToolCapabilities{},
+				Tools:   &mcp.ToolCapabilities{},
+				Prompts: &mcp.PromptCapabilities{},
 			}},
 	)
 	t := &tools{
@@ -119,6 +121,7 @@ func New(cfg Config) *mcp.Server {
 			"a platform id from an issue leads to its station. "+
 			"For a step-free journey, give plan_journey the accessibility preference instead."),
 		t.getStationAccess)
+	addPrompts(server)
 	return server
 }
 

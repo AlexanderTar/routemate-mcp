@@ -53,6 +53,21 @@ All tools only read.
 | `get_line_status` | Line status now or for later dates, and network notices |
 | `get_station_access` | Step-free access, lift faults, and crowding at one station |
 
+## Example prompts
+
+Ask in your own words. A place can be a postcode, a place or station name, a street address, a venue or business name, or coordinates.
+
+- "I need to be at the British Museum by 10:30 on Saturday, coming from SW1A 1AA. Which way should I go?"
+- "My calendar has a talk at the Royal Festival Hall at 19:00 on Thursday. Get me there from Paddington, 15 minutes early."
+- "Plan a step-free route from King's Cross to Greenwich. I have a pushchair."
+- "What's the cheapest way from Heathrow Terminal 5 to Covent Garden, and which route has the fewest changes?"
+- "I'm leaving in ten minutes. Check that the route you planned for me still works."
+- "When are the next Victoria line trains from Oxford Circus towards Brixton?"
+- "Is the Elizabeth line running normally this weekend?"
+- "Can I get from the street to the train step-free at Westminster station right now?"
+
+Assistants that show MCP prompts also offer ready-made ones, often as slash commands: `plan_trip`, `next_departures`, `line_status`, `station_access`, and `recheck_route`.
+
 ## Self-host
 
 You need [Go](https://go.dev/dl/) 1.27.1 or later and your own API key from the [TfL API portal](https://api-portal.tfl.gov.uk/).

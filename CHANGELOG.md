@@ -6,6 +6,20 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Added
+
+- Ready-made MCP prompts for clients that show them: `plan_trip`, `next_departures`, `line_status`, `station_access`, and `recheck_route`.
+- Example prompts in the README and on the hosted home page.
+
+### Changed
+
+- The server instructions and tool descriptions say what a location can be: a postcode, place or station name, street address, venue or business name, or coordinates.
+- A place that cannot be resolved is answered with the closest match found and what to give instead. `find_places` lists the matches when a name fits several.
+
+### Fixed
+
+- A venue with a business name or the city around it, such as a calendar location, now resolves to the venue.
+
 ## [1.0.1] - 2026-12-05
 
 ### Fixed
