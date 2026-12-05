@@ -6,6 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-05
+
+### Fixed
+
+- Icons are served at the standard root addresses: `/favicon.ico` (16, 32, and 48 px), `/favicon.svg`, and `/apple-touch-icon.png`.
+- Opening the connector address (`/mcp`) in a browser now goes to the home page. Assistants connecting to it are unaffected.
+
 ### Added
 
 - The hosted server serves `/favicon.ico` (16, 32 and 48 px), `/favicon.svg` and `/apple-touch-icon.png` at the root.
@@ -30,5 +37,6 @@ First release.
 
 - The TfL key is sent only as a request header, and keys, tokens, places, and coordinates are removed from logs.
 
-[Unreleased]: https://github.com/AlexanderTar/routemate-mcp/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/AlexanderTar/routemate-mcp/compare/v1.0.1...HEAD
+[1.0.1]: https://github.com/AlexanderTar/routemate-mcp/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/AlexanderTar/routemate-mcp/releases/tag/v1.0.0
