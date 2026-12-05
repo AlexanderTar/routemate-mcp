@@ -74,6 +74,8 @@ func TestFindPlacesErrorsSayHowToFix(t *testing.T) {
 		{name: "near is not a point", args: map[string]any{"query": "brixton", "near": "x"}, want: []string{"near", "51.5308,-0.1219"}},
 		{name: "empty query", args: map[string]any{"query": " "}, want: []string{"query", "postcode"}},
 		{name: "unresolvable query", args: map[string]any{"query": "zzz-no-such-place"}, want: []string{"query", "postcode", "lat,lon"}},
+		// Docks are never listed around a guess at which place was meant.
+		{name: "docks near an ambiguous venue", args: map[string]any{"query": "Gymboree Twin Hall", "types": []string{"bike_dock"}}, want: []string{"query", "did you mean Twin Hall?"}},
 	} {
 		t.Run(tc.name, func(t *testing.T) {
 			backend := newBackend(t)

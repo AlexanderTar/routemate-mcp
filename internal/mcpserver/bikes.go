@@ -41,13 +41,14 @@ func (t *tools) findDocks(ctx context.Context, query string, matches []ref.Resol
 			return named, nil, nil
 		}
 		if len(matches) == 0 {
-			if matches, err = ref.NewResolver(t.cfg.Client).Find(ctx, query); err != nil {
+			// Resolve, not Find: its candidates for an unclear name are
+			// not a place to list docks around.
+			one, err := ref.NewResolver(t.cfg.Client).Resolve(ctx, query)
+			if err != nil {
 				return nil, nil, fmt.Errorf("query: %w", err)
 			}
+			matches = []ref.Resolution{one}
 			looked = matches
-		}
-		if len(matches) == 0 {
-			return nil, looked, nil
 		}
 		lat, lon = matches[0].Place.Lat, matches[0].Place.Lon
 	}

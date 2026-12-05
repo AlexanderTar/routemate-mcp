@@ -25,6 +25,10 @@ func placeBackend(t *testing.T) *httptest.Server {
 	dishoom := tfltest.Load(t, "journey_resolve_dishoom.json")
 	baker := tfltest.Load(t, "journey_resolve_221b.json")
 	garbage := tfltest.Load(t, "journey_resolve_garbage.json")
+	o2Search := tfltest.Load(t, "stop_search_o2_centre.json")
+	gymboreeSearch := tfltest.Load(t, "stop_search_gymboree_o2.json")
+	gymboreePlan := tfltest.Load(t, "journey_resolve_gymboree_o2.json")
+	kilburn := tfltest.Load(t, "journey_resolve_kilburn_grange.json")
 	return httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		switch r.URL.Path {
 		case "/StopPoint/Search/Brixton":
@@ -56,10 +60,127 @@ func placeBackend(t *testing.T) *httptest.Server {
 		case "/Journey/JourneyResults/zzz-no-such-place/to/940GZZLUKSX":
 			w.WriteHeader(http.StatusMultipleChoices)
 			_, _ = w.Write(garbage)
+		case "/StopPoint/Search/Gymboree O2 Centre":
+			_, _ = w.Write(gymboreeSearch)
+		case "/Journey/JourneyResults/Gymboree O2 Centre/to/940GZZLUKSX":
+			w.WriteHeader(http.StatusMultipleChoices)
+			_, _ = w.Write(gymboreePlan)
+		case "/StopPoint/Search/O2 Centre":
+			_, _ = w.Write(o2Search)
+		case "/Journey/JourneyResults/Kilburn Grange/to/940GZZLUKSX":
+			w.WriteHeader(http.StatusMultipleChoices)
+			_, _ = w.Write(kilburn)
+		// Two same-named places 8 km apart: no single answer.
+		case "/StopPoint/Search/Twin Hall":
+			_, _ = io.WriteString(w, `{"matches":[{"id":"490A","name":"Twin Hall","lat":51.50,"lon":-0.12},{"id":"490B","name":"Twin Hall","lat":51.57,"lon":-0.12}]}`)
+		// An exact street name, which must not stand in for an address on it.
+		case "/StopPoint/Search/Baker Street":
+			_, _ = io.WriteString(w, `{"matches":[{"id":"940GZZLUBST","name":"Baker Street","lat":51.5226,"lon":-0.1571}]}`)
+		// The planner "identifies" a phrase as an unrelated place, as it
+		// does live for 'Gymboree' (Jamboree).
+		case "/Journey/JourneyResults/Little Gymboree/to/940GZZLUKSX":
+			_, _ = io.WriteString(w, `{"journeys":[{"legs":[{"departurePoint":{"commonName":"Southwark, Jamboree","lat":51.5,"lon":-0.1}}]}]}`)
+		case "/StopPoint/Search/Outage Hall":
+			http.Error(w, "boom", http.StatusInternalServerError)
 		default:
 			http.Error(w, "not found", http.StatusNotFound)
 		}
 	}))
+}
+
+// A business inside a venue, or a trailing city, still names the venue;
+// what cannot be pinned to one place says what was found and what to try.
+func TestResolveVenueNames(t *testing.T) {
+	srv := placeBackend(t)
+	t.Cleanup(srv.Close)
+	resolver := ref.NewResolver(tfl.New("test-key", tfl.WithBaseURL(srv.URL)))
+
+	resolved := []struct{ input, id string }{
+		{"Gymboree O2 Centre", "490G00000307"},
+		{"Gymboree O2 Centre, London", "490G00000307"},
+		{"Gymboree, O2 Centre, London, UK", "490G00000307"},
+		{"O2 Centre, London", "490G00000307"},
+		{"Baby sensory class at O2 Centre", "490G00000307"},
+		{"O2 Centre soft play", "490G00000307"},
+	}
+	for _, tc := range resolved {
+		t.Run(tc.input, func(t *testing.T) {
+			got, err := resolver.Resolve(t.Context(), tc.input)
+			if err != nil {
+				t.Fatalf("Resolve(%q): %v", tc.input, err)
+			}
+			if got.Place.ID != tc.id || got.Place.Name != "O2 Centre" {
+				t.Errorf("Resolve(%q) = %+v, want the O2 Centre", tc.input, got.Place)
+			}
+		})
+	}
+
+	t.Run("a dropped business name is reported as an assumption", func(t *testing.T) {
+		got, err := resolver.Resolve(t.Context(), "Gymboree O2 Centre")
+		if err != nil {
+			t.Fatalf("Resolve: %v", err)
+		}
+		if !got.Assumed || !strings.Contains(got.Note, `"O2 Centre"`) || !strings.Contains(got.Note, `"Gymboree O2 Centre"`) {
+			t.Errorf("Resolve = %+v, want the shortened match reported as assumed", got)
+		}
+	})
+
+	unresolved := []struct{ input, hint string }{
+		{"Gymboree Kilburn Grange", "did you mean Kilburn Grange Park, "},
+		{"Gymboree Twin Hall", "did you mean Twin Hall?"},
+		{"221B Baker Street", "did you mean Baker Street?"},
+		{"12 O2 Centre", "did you mean O2 Centre?"},
+		{"Dishoom Shoreditch", "did you mean Shoreditch"},
+	}
+	for _, tc := range unresolved {
+		t.Run(tc.input, func(t *testing.T) {
+			got, err := resolver.Resolve(t.Context(), tc.input)
+			if err == nil {
+				t.Fatalf("Resolve(%q) = %+v, want an error", tc.input, got.Place)
+			}
+			for _, want := range []string{tc.hint, "postcode", "street address"} {
+				if !strings.Contains(err.Error(), want) {
+					t.Errorf("Resolve(%q) error = %q, want it to hold %q", tc.input, err, want)
+				}
+			}
+		})
+	}
+
+	t.Run("nothing alike gives no guess", func(t *testing.T) {
+		for _, input := range []string{"zzz-no-such-place", "Little Gymboree Classes"} {
+			got, err := resolver.Resolve(t.Context(), input)
+			if err == nil {
+				t.Fatalf("Resolve(%q) = %+v, want an error", input, got.Place)
+			}
+			if strings.Contains(err.Error(), "did you mean") || !strings.Contains(err.Error(), "postcode") {
+				t.Errorf("Resolve(%q) error = %q, want a postcode asked for and no guess", input, err)
+			}
+		}
+	})
+
+	t.Run("find lists the candidates for an ambiguous venue", func(t *testing.T) {
+		for input, want := range map[string]string{"Gymboree Twin Hall": "Twin Hall", "Gymboree Kilburn Grange": "Kilburn Grange"} {
+			got, err := resolver.Find(t.Context(), input)
+			if err != nil {
+				t.Fatalf("Find(%q): %v", input, err)
+			}
+			if len(got) < 2 {
+				t.Fatalf("Find(%q) = %+v, want several candidates", input, got)
+			}
+			for _, one := range got {
+				if !strings.Contains(one.Place.Name, want) || !one.Assumed {
+					t.Errorf("Find(%q) holds %+v, want only assumed %s candidates", input, one, want)
+				}
+			}
+		}
+	})
+
+	t.Run("an outage while shortening asks to retry", func(t *testing.T) {
+		_, err := resolver.Resolve(t.Context(), "Gymboree Outage Hall")
+		if err == nil || !strings.Contains(err.Error(), "unavailable") {
+			t.Errorf("Resolve error = %v, want it to say the lookup is unavailable", err)
+		}
+	})
 }
 
 func TestResolvePlaces(t *testing.T) {

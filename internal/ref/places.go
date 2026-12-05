@@ -164,29 +164,39 @@ func (r *Resolver) resolveWithPostcode(ctx context.Context, query, postcode stri
 	}
 }
 
-// planResolve resolves one input through the journey planner with a query
-// from the input to the anchor. A 200 answer identifies the input and its
-// departure point carries the resolved coordinates; a 300 answer lists
-// disambiguation candidates to pick from; anything else is no match, except
-// that no answer from the backend at all is passed on as it is.
+// planResolve resolves one input through the journey planner: the point it
+// identifies, or the pick among its disambiguation candidates.
 func (r *Resolver) planResolve(ctx context.Context, input, kind string) (Resolution, error) {
+	found, opts, err := r.locate(ctx, input, kind)
+	if err != nil || opts == nil {
+		return found, err
+	}
+	return PickDisambiguation(input, opts)
+}
+
+// locate asks the journey planner for one input with a query from the input
+// to the anchor. A 200 answer identifies the input and its departure point
+// carries the resolved coordinates; a 300 answer lists disambiguation
+// candidates; anything else is no match, except that no answer from the
+// backend at all is passed on as it is.
+func (r *Resolver) locate(ctx context.Context, input, kind string) (Resolution, []Candidate, error) {
 	resp, err := r.client.Get(ctx, "/Journey/JourneyResults/"+url.PathEscape(input)+"/to/"+resolveAnchor)
 	if err == nil {
 		resolved, err := journeyDeparture(resp.Body, kind)
-		return resolved.from(resp), err
+		return resolved.from(resp), nil, err
 	}
 	if errors.Is(err, tfl.ErrUnavailable) {
-		return Resolution{}, err
+		return Resolution{}, nil, err
 	}
 	statusErr, ok := errors.AsType[*tfl.StatusError](err)
 	if !ok || statusErr.Status != http.StatusMultipleChoices {
-		return Resolution{}, errNoMatch
+		return Resolution{}, nil, errNoMatch
 	}
 	opts, err := ParseDisambiguation(statusErr.Body, "from")
-	if err != nil {
-		return Resolution{}, errNoMatch
+	if err != nil || len(opts) == 0 {
+		return Resolution{}, nil, errNoMatch
 	}
-	return PickDisambiguation(input, opts)
+	return Resolution{}, opts, nil
 }
 
 // journeyDeparture reads the resolved input's coordinates from a 200 journey
@@ -239,21 +249,6 @@ func (r *Resolver) resolveID(ctx context.Context, id string) (Resolution, error)
 	}}.from(resp), nil
 }
 
-// resolveName resolves free text without a postcode: station names to the top
-// search match, anything else (addresses, points of interest) through the
-// planner's disambiguation.
-func (r *Resolver) resolveName(ctx context.Context, query string) (Resolution, error) {
-	places, resp, searchErr := r.search(ctx, query)
-	if searchErr == nil {
-		return Resolution{Place: places[0]}.from(resp), nil
-	}
-	resolved, planErr := r.planResolve(ctx, query, "address")
-	if planErr == nil {
-		return resolved, nil
-	}
-	return Resolution{}, failed(query, searchErr, planErr)
-}
-
 // errNoMatch marks a well-formed search with no candidates.
 var errNoMatch = fmt.Errorf("no match")
 
@@ -292,7 +287,8 @@ func (r *Resolver) search(ctx context.Context, query string) ([]Place, tfl.Respo
 
 // Find lists the places an input may mean: every station and stop match
 // for a name, and otherwise the one place Resolve gives (coordinates, a
-// postcode, an id, or the planner's address match).
+// postcode, an id, or the planner's address match). Text that cannot be
+// pinned to one place but names part of several lists those instead.
 func (r *Resolver) Find(ctx context.Context, input string) ([]Resolution, error) {
 	query := strings.TrimSpace(input)
 	_, _, coordinates := parseCoordinates(query)
@@ -307,6 +303,9 @@ func (r *Resolver) Find(ctx context.Context, input string) ([]Resolution, error)
 	}
 	one, err := r.Resolve(ctx, query)
 	if err != nil {
+		if miss, ok := errors.AsType[*unresolvedError](err); ok && len(miss.candidates) > 0 {
+			return miss.candidates, nil
+		}
 		return nil, err
 	}
 	return []Resolution{one}, nil
@@ -324,10 +323,13 @@ func failed(input string, causes ...error) error {
 	return instructive(input)
 }
 
-// instructive asks for a postcode or coordinates, naming the input.
+// instructive asks for a better input, naming the one given.
 func instructive(input string) error {
-	return fmt.Errorf("ref: could not resolve %q: give a postcode or lat,lon coordinates", input)
+	return &unresolvedError{input: input}
 }
+
+// whatToGive is the advice every unresolved place carries.
+const whatToGive = "a postcode, a street address with its postcode, or lat,lon coordinates"
 
 // coordinatesRe matches a bare lat,lon pair.
 var coordinatesRe = regexp.MustCompile(`^(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)$`)
@@ -507,18 +509,22 @@ func PickDisambiguation(query string, opts []Candidate) (Resolution, error) {
 	if !usablePick(query, top) {
 		return Resolution{}, fmt.Errorf("ref: no usable match for %q: give a postcode or lat,lon coordinates", query)
 	}
+	resolved := candidatePlace(top)
+	resolved.Assumed = true
+	resolved.Note = fmt.Sprintf("assuming %q for %q", top.Name, query)
+	return resolved, nil
+}
+
+// candidatePlace is the place a disambiguation candidate stands for.
+func candidatePlace(top Candidate) Resolution {
 	kind := strings.ToLower(top.PlaceType)
 	if kind == "stoppoint" {
 		kind = "station"
 	}
-	return Resolution{
-		Place: Place{
-			ID: top.ParameterValue, Name: top.Name, Kind: kind,
-			Borough: top.Borough, Lat: top.Lat, Lon: top.Lon,
-		},
-		Assumed: true,
-		Note:    fmt.Sprintf("assuming %q for %q", top.Name, query),
-	}, nil
+	return Resolution{Place: Place{
+		ID: top.ParameterValue, Name: top.Name, Kind: kind,
+		Borough: top.Borough, Lat: top.Lat, Lon: top.Lon,
+	}}
 }
 
 // usablePick reports whether the picked candidate actually names something

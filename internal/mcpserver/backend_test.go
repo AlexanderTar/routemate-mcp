@@ -124,6 +124,10 @@ func (f *fakeBackend) serve(req *http.Request) *http.Response {
 		if strings.EqualFold(req.URL.Path, "/StopPoint/Search/brixton") {
 			return answer(http.StatusOK, f.fixture("stop_search_brixton.json"))
 		}
+		// Two same-named places 8 km apart.
+		if req.URL.Path == "/StopPoint/Search/Twin Hall" {
+			return answer(http.StatusOK, []byte(`{"matches":[{"id":"490A","name":"Twin Hall","lat":51.50,"lon":-0.12},{"id":"490B","name":"Twin Hall","lat":51.57,"lon":-0.12}]}`))
+		}
 		return answer(http.StatusOK, []byte(`{"matches":[]}`))
 	case path == "/status/yellowbannermessages":
 		return answer(http.StatusOK, f.fixture("yellowbanner.json"))
