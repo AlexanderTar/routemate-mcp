@@ -3,7 +3,7 @@
   "name": "io.github.AlexanderTar/routemate",
   "title": "RouteMate",
   "description": "London journey options with live and planned disruption, lift and step-free issues on each leg.",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "websiteUrl": "https://routemate.city",
   "repository": {
     "url": "https://github.com/AlexanderTar/routemate-mcp",

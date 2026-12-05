@@ -85,7 +85,7 @@ func New(cfg Config) *mcp.Server {
 		tokens:   plan.NewTokenStore(cfg.TokenKey),
 	}
 	server := mcp.NewServer(
-		&mcp.Implementation{Name: "routemate", Title: "RouteMate", Version: "1.0.1", WebsiteURL: website, Icons: icons},
+		&mcp.Implementation{Name: "routemate", Title: "RouteMate", Version: "1.1.0", WebsiteURL: website, Icons: icons},
 		&mcp.ServerOptions{Instructions: instructions,
 			CompletionHandler: t.complete,
 			Capabilities: &mcp.ServerCapabilities{

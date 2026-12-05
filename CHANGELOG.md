@@ -6,6 +6,19 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-05
+
+### Added
+
+- Ready-made prompts that assistants can offer as shortcuts, with suggestions for station and line names as you type.
+- Tool annotations (all tools are read-only) and server icons.
+- Example prompts in the README and on the home page.
+
+### Fixed
+
+- Venue names with a business or city around them, such as a shop inside a centre, now resolve to the venue. When nothing matches, the error names the closest match and suggests a postcode or address.
+- Tool descriptions say plainly that a location can be a postcode, a place or station name, a street address, a venue or business, or coordinates.
+
 ### Added
 
 - Ready-made MCP prompts for clients that show them: `plan_trip`, `next_departures`, `line_status`, `station_access`, and `recheck_route`.
@@ -53,6 +66,7 @@ First release.
 
 - The TfL key is sent only as a request header, and keys, tokens, places, and coordinates are removed from logs.
 
-[Unreleased]: https://github.com/AlexanderTar/routemate-mcp/compare/v1.0.1...HEAD
+[Unreleased]: https://github.com/AlexanderTar/routemate-mcp/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/AlexanderTar/routemate-mcp/compare/v1.0.1...v1.1.0
 [1.0.1]: https://github.com/AlexanderTar/routemate-mcp/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/AlexanderTar/routemate-mcp/releases/tag/v1.0.0
