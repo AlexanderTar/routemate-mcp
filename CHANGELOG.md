@@ -10,6 +10,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 - Ready-made MCP prompts for clients that show them: `plan_trip`, `next_departures`, `line_status`, `station_access`, and `recheck_route`.
 - Example prompts in the README and on the hosted home page.
+- Suggestions for station and line names while you fill in a prompt (MCP completions).
+- Server and tool icons, a website link, and fuller tool annotations (not destructive, safe to repeat).
 
 ### Changed
 

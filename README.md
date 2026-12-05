@@ -66,7 +66,7 @@ Ask in your own words. A place can be a postcode, a place or station name, a str
 - "Is the Elizabeth line running normally this weekend?"
 - "Can I get from the street to the train step-free at Westminster station right now?"
 
-Assistants that show MCP prompts also offer ready-made ones, often as slash commands: `plan_trip`, `next_departures`, `line_status`, `station_access`, and `recheck_route`.
+Assistants that show MCP prompts also offer ready-made ones, often as slash commands: `plan_trip`, `next_departures`, `line_status`, `station_access`, and `recheck_route`. Clients that support completions suggest station and line names as you type.
 
 ## Self-host
 

@@ -1,5 +1,5 @@
-// Package mcpserver exposes the journey planner as read-only MCP tools and
-// ready-made prompts.
+// Package mcpserver exposes the journey planner as read-only MCP tools,
+// ready-made prompts, and completions for their arguments.
 package mcpserver
 
 import (
@@ -43,6 +43,16 @@ type Config struct {
 	Now func() time.Time
 }
 
+// website and icons are how a client may show the server and its tools.
+// Icons and websiteUrl arrived in protocol 2025-11-25; older clients skip
+// fields they do not know.
+const website = "https://routemate.city"
+
+var icons = []mcp.Icon{
+	{Source: website + "/static/img/icon-512.png", MIMEType: "image/png", Sizes: []string{"512x512"}},
+	{Source: website + "/favicon.svg", MIMEType: "image/svg+xml", Sizes: []string{"any"}},
+}
+
 // ToolNames lists every tool New registers. The hosted MCP log line checks
 // tool names against it, so an attacker-chosen tools/call name can never
 // reach the log; keep it beside AddTool.
@@ -68,20 +78,22 @@ func New(cfg Config) *mcp.Server {
 	// subscriptions/listen stream open for the whole session. Logging stays
 	// unadvertised too: the feature is deprecated (SEP-2577), the server
 	// never sends log messages, and naming it trips staticcheck SA1019.
-	server := mcp.NewServer(
-		&mcp.Implementation{Name: "routemate", Title: "RouteMate", Version: "1.0.1"},
-		&mcp.ServerOptions{Instructions: instructions,
-			Capabilities: &mcp.ServerCapabilities{
-				Tools:   &mcp.ToolCapabilities{},
-				Prompts: &mcp.PromptCapabilities{},
-			}},
-	)
 	t := &tools{
 		cfg:      cfg,
 		stations: ref.NewStationLoader(cfg.Client, clock(cfg.Now)),
 		crowd:    issues.NewCrowdCache(cfg.Client, clock(cfg.Now)),
 		tokens:   plan.NewTokenStore(cfg.TokenKey),
 	}
+	server := mcp.NewServer(
+		&mcp.Implementation{Name: "routemate", Title: "RouteMate", Version: "1.0.1", WebsiteURL: website, Icons: icons},
+		&mcp.ServerOptions{Instructions: instructions,
+			CompletionHandler: t.complete,
+			Capabilities: &mcp.ServerCapabilities{
+				Completions: &mcp.CompletionCapabilities{},
+				Tools:       &mcp.ToolCapabilities{},
+				Prompts:     &mcp.PromptCapabilities{},
+			}},
+	)
 	mcp.AddTool(server, readOnly("find_places", "Find places",
 		"Find a London location, given as "+locationForms+", to get the id other tools take. "+
 			"Not needed before plan_journey, which takes any of these itself. "+
@@ -125,13 +137,22 @@ func New(cfg Config) *mcp.Server {
 	return server
 }
 
-// readOnly describes a tool that only reads from the outside world.
+// readOnly describes a tool that only reads from the outside world: it
+// changes nothing there, so repeating a call is safe. (plan_journey keeps
+// the routes it planned in memory for check_route, and nothing else.)
 func readOnly(name, title, description string) *mcp.Tool {
 	return &mcp.Tool{
 		Name:        name,
 		Title:       title,
 		Description: description,
-		Annotations: &mcp.ToolAnnotations{ReadOnlyHint: true, OpenWorldHint: new(true)},
+		Icons:       icons,
+		Annotations: &mcp.ToolAnnotations{
+			Title:           title,
+			ReadOnlyHint:    true,
+			DestructiveHint: new(false),
+			IdempotentHint:  true,
+			OpenWorldHint:   new(true),
+		},
 	}
 }
 

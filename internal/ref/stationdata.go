@@ -7,6 +7,7 @@ import (
 	"encoding/csv"
 	"fmt"
 	"io"
+	"slices"
 	"strings"
 	"sync"
 	"time"
@@ -31,6 +32,7 @@ type StationData struct {
 	stations map[string]*Station
 	points   map[string]point
 	paths    map[string][]string
+	lines    []string
 }
 
 // Lift is one lift at a station with every area code it serves.
@@ -155,6 +157,13 @@ func ParseStationData(zipBytes []byte) (*StationData, error) {
 		})
 	}
 	data.addStepFree(tables, hubOf)
+	// Optional: without it no line names are offered.
+	for _, row := range tables["ModesAndLines.csv"] {
+		if line := row["Name"]; line != "" {
+			data.lines = append(data.lines, line)
+		}
+	}
+	slices.Sort(data.lines)
 	return data, nil
 }
 
@@ -223,6 +232,21 @@ func (s *StationData) HubForName(name string) (string, bool) {
 	hub, ok := s.byName[normalizeStationName(name)]
 	return hub, ok
 }
+
+// StationNames lists every station's name, sorted, each once.
+func (s *StationData) StationNames() []string {
+	names := make([]string, 0, len(s.stations))
+	for _, station := range s.stations {
+		if station.Name != "" {
+			names = append(names, station.Name)
+		}
+	}
+	slices.Sort(names)
+	return slices.Compact(names)
+}
+
+// LineNames lists the line ids the data covers, sorted.
+func (s *StationData) LineNames() []string { return slices.Clone(s.lines) }
 
 // Lifts returns the lifts at the station for a NaPTAN, platform code or
 // hub id, or nil when the station has none.
