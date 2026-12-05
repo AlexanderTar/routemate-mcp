@@ -33,11 +33,16 @@ var cityRe = regexp.MustCompile(`(?i)(\s*,\s*(greater london|london|england|unit
 // houseNumberRe is a word that numbers a building: '12', '221B'.
 var houseNumberRe = regexp.MustCompile(`^\d+[A-Za-z]?\W*$`)
 
-// commonWords are shared by too many names to suggest one on their own.
+// commonWords, like street words, are shared by too many names to tell one
+// place from another on their own.
 var commonWords = map[string]bool{
 	"centre": true, "center": true, "london": true, "park": true,
-	"school": true, "station": true,
+	"school": true, "station": true, "underground": true, "rail": true,
+	"tube": true, "the": true,
 }
+
+// generic reports whether a word says nothing about which place is meant.
+func generic(word string) bool { return commonWords[word] || streetWords[word] }
 
 // match is a place a lookup offered, with its name less the area label.
 type match struct {
@@ -126,6 +131,10 @@ func (r *Resolver) resolvePart(ctx context.Context, query, core string, offered 
 	for n := min(len(words)-1, maxPartWords); n >= 2; n-- {
 		for _, at := range []int{len(words) - n, 0} {
 			part := strings.Trim(strings.Join(words[at:at+n], " "), ",;.")
+			// 'Road Underground Station' names no particular place.
+			if !slices.ContainsFunc(wordsOf(part), func(w string) bool { return !generic(w) }) {
+				continue
+			}
 			matches, exact, err := r.lookupPart(ctx, part)
 			if err != nil {
 				return Resolution{}, failed(query, err)
@@ -229,7 +238,7 @@ func namesVenue(part string, dropped []string) bool {
 // those sharing at least one telling word; the first of equals wins.
 func closest(query string, offered []match) string {
 	asked := wordsOf(query)
-	telling := slices.DeleteFunc(distinctiveTokens(query), func(w string) bool { return commonWords[w] })
+	telling := slices.DeleteFunc(distinctiveTokens(query), generic)
 	best, bestShared := "", 0
 	for _, m := range offered {
 		words := wordsOf(m.name)

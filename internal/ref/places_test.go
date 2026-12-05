@@ -80,6 +80,9 @@ func placeBackend(t *testing.T) *httptest.Server {
 		// does live for 'Gymboree' (Jamboree).
 		case "/Journey/JourneyResults/Little Gymboree/to/940GZZLUKSX":
 			_, _ = io.WriteString(w, `{"journeys":[{"legs":[{"departurePoint":{"commonName":"Southwark, Jamboree","lat":51.5,"lon":-0.1}}]}]}`)
+		// A generic ending matches an unrelated station.
+		case "/StopPoint/Search/Road Underground Station":
+			_, _ = io.WriteString(w, `{"matches":[{"id":"940GZZLUTCR","name":"Tottenham Court Road Underground Station","lat":51.5165,"lon":-0.1306}]}`)
 		case "/StopPoint/Search/Outage Hall":
 			http.Error(w, "boom", http.StatusInternalServerError)
 		default:
@@ -147,7 +150,7 @@ func TestResolveVenueNames(t *testing.T) {
 	}
 
 	t.Run("nothing alike gives no guess", func(t *testing.T) {
-		for _, input := range []string{"zzz-no-such-place", "Little Gymboree Classes"} {
+		for _, input := range []string{"zzz-no-such-place", "Little Gymboree Classes", "Finchley Road Underground Station"} {
 			got, err := resolver.Resolve(t.Context(), input)
 			if err == nil {
 				t.Fatalf("Resolve(%q) = %+v, want an error", input, got.Place)
