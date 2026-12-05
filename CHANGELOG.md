@@ -6,7 +6,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
-## [0.1.0] - 2026-12-04
+## [1.0.0] - 2026-12-05
 
 First release.
 
@@ -21,3 +21,6 @@ First release.
 ### Security
 
 - The TfL key is sent only as a request header, and keys, tokens, places, and coordinates are removed from logs.
+
+[Unreleased]: https://github.com/AlexanderTar/routemate-mcp/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/AlexanderTar/routemate-mcp/releases/tag/v1.0.0

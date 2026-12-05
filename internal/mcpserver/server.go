@@ -64,7 +64,7 @@ func New(cfg Config) *mcp.Server {
 	// unadvertised too: the feature is deprecated (SEP-2577), the server
 	// never sends log messages, and naming it trips staticcheck SA1019.
 	server := mcp.NewServer(
-		&mcp.Implementation{Name: "routemate", Title: "RouteMate", Version: "0.1.0"},
+		&mcp.Implementation{Name: "routemate", Title: "RouteMate", Version: "1.0.0"},
 		&mcp.ServerOptions{Instructions: instructions,
 			Capabilities: &mcp.ServerCapabilities{
 				Tools: &mcp.ToolCapabilities{},

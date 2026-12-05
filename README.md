@@ -8,6 +8,7 @@
 
 [![CI](https://github.com/AlexanderTar/routemate-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/AlexanderTar/routemate-mcp/actions/workflows/ci.yml)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/AlexanderTar/routemate-mcp)](https://github.com/AlexanderTar/routemate-mcp/releases/latest)
 [![Go Reference](https://pkg.go.dev/badge/github.com/AlexanderTar/routemate-mcp.svg)](https://pkg.go.dev/github.com/AlexanderTar/routemate-mcp)
 [![Go version](https://img.shields.io/github/go-mod/go-version/AlexanderTar/routemate-mcp)](go.mod)
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.AlexanderTar%2Froutemate-informational)](https://registry.modelcontextprotocol.io/?q=io.github.AlexanderTar%2Froutemate)
