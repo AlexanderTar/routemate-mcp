@@ -7,7 +7,7 @@
 # via RAILWAY_RUN_UID=0 (set in the runbook), still distroless with no
 # shell. The chown below only covers the empty-volume copy-up case for
 # local runs; it does not make a root-owned Railway volume writable.
-FROM golang:1.27.1-bookworm AS build
+FROM golang:1.27.4-bookworm AS build
 WORKDIR /src
 COPY go.mod go.sum ./
 RUN go mod download
