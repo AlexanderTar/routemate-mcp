@@ -87,9 +87,17 @@ func (s *Server) structuredData() any {
 	}
 }
 
-// robots.txt keeps crawlers to the public pages.
+// robots.txt keeps crawlers off pages about one person. /signin and /account,
+// which redirects there, stay open so crawlers can read their noindex; the
+// steps below them stay closed. /account/delete covers /account/deleted.
 func (s *Server) serveRobots(w http.ResponseWriter, _ *http.Request) {
-	private := []string{"/account", "/apps", "/authorize", "/signin"}
+	private := []string{"/account/delete", "/apps", "/authorize", "/signin/sent", "/signin/email/complete"}
+	if s.idp != nil {
+		// Each provider's start and, below it, its callback.
+		for _, p := range s.idp.providers {
+			private = append(private, "/signin/"+p.name)
+		}
+	}
 	if s.billing != nil {
 		private = append(private, "/billing/return", "/billing/cancelled")
 	}

@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Fixed
+
+- Search engines can read the sign-in and account pages' request not to be listed, instead of being blocked from them.
+
 ## [1.1.0] - 2026-12-05
 
 ### Added
