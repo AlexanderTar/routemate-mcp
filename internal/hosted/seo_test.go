@@ -22,7 +22,8 @@ var publicPaths = []string{"/", "/privacy", "/terms"}
 // privatePaths are pages about one person.
 var privatePaths = []string{
 	"/account", "/account/delete", "/account/deleted", "/apps", "/authorize",
-	"/signin", "/billing/return", "/billing/cancelled",
+	"/signin", "/signin/google", "/signin/sent", "/signin/email/complete",
+	"/billing/return", "/billing/cancelled",
 }
 
 // seoServer is a server with prices unlike the real ones, so a price written
@@ -41,6 +42,10 @@ func seoServer(t *testing.T) *Server {
 		BaseURL: crawlBase,
 		Pricing: Pricing{Monthly: 345, Yearly: 3450},
 		Stripe:  StripeConfig{SecretKey: "sk_test_x", apiURL: "http://127.0.0.1:0"},
+		SignIn: SignInConfig{
+			FirebaseAPIKey: "test-key",
+			Google:         GoogleConfig{ClientID: "test-client", ClientSecret: "test-secret"},
+		},
 	})
 }
 
@@ -314,13 +319,33 @@ func TestCrawlFiles(t *testing.T) {
 		if !slices.Equal(sitemaps, []string{crawlBase + "/sitemap.xml"}) {
 			t.Errorf("sitemaps = %v", sitemaps)
 		}
+		closed := func(path string) bool {
+			return slices.ContainsFunc(disallowed, func(rule string) bool { return strings.HasPrefix(path, rule) })
+		}
+		// A crawler has to read these to see that they ask not to be kept.
+		// /account sends one that is not signed in on to /signin.
+		readable := []string{"/signin", "/account"}
+		for _, path := range readable {
+			address, rec := path, fetch(t, srv, crawlBase+path)
+			if rec.Code == http.StatusFound {
+				address = rec.Header().Get("Location")
+				rec = fetch(t, srv, crawlBase+address)
+			}
+			if closed(path) || closed(address) {
+				t.Errorf("%s (%s) is closed to crawlers: %v", path, address, disallowed)
+			}
+			robots := parseDOM(t, rec).with("meta", "name", "robots")
+			if len(robots) != 1 || attr(robots[0], "content") != "noindex" {
+				t.Errorf("%s does not ask to be left out of the index", path)
+			}
+		}
 		for _, path := range privatePaths {
-			if !slices.ContainsFunc(disallowed, func(rule string) bool { return strings.HasPrefix(path, rule) }) {
+			if !slices.Contains(readable, path) && !closed(path) {
 				t.Errorf("%s is open to crawlers: %v", path, disallowed)
 			}
 		}
 		for _, path := range publicPaths {
-			if slices.ContainsFunc(disallowed, func(rule string) bool { return strings.HasPrefix(path, rule) }) {
+			if closed(path) {
 				t.Errorf("%s is closed to crawlers: %v", path, disallowed)
 			}
 		}

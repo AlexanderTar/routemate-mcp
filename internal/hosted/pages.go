@@ -221,7 +221,7 @@ func (s *Server) writeBadAuthorize(w http.ResponseWriter) {
 func (s *Server) serveHome(w http.ResponseWriter, _ *http.Request) {
 	site := s.site()
 	s.writePage(w, http.StatusOK, "landing", page{
-		Title: site.Name + " · " + tagline, Layout: "landing", Nav: "landing", Head: s.headOf(publicPages[0]),
+		Title: site.Name + " · MCP server for London journey planning", Layout: "landing", Nav: "landing", Head: s.headOf(publicPages[0]),
 	})
 }
 

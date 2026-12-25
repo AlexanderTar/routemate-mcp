@@ -87,9 +87,17 @@ func (s *Server) structuredData() any {
 	}
 }
 
-// robots.txt keeps crawlers to the public pages.
+// robots.txt keeps crawlers off pages about one person. /signin and /account,
+// which redirects there, stay open so crawlers can read their noindex; the
+// steps below them stay closed. /account/delete covers /account/deleted.
 func (s *Server) serveRobots(w http.ResponseWriter, _ *http.Request) {
-	private := []string{"/account", "/apps", "/authorize", "/signin"}
+	private := []string{"/account/delete", "/apps", "/authorize", "/signin/sent", "/signin/email/complete"}
+	if s.idp != nil {
+		// Each provider's start and, below it, its callback.
+		for _, p := range s.idp.providers {
+			private = append(private, "/signin/"+p.name)
+		}
+	}
 	if s.billing != nil {
 		private = append(private, "/billing/return", "/billing/cancelled")
 	}
@@ -130,7 +138,7 @@ func (s *Server) serveLLMs(w http.ResponseWriter, _ *http.Request) {
 
 > `+summary+`
 
-`+site.Name+` is a connector (an MCP server) for assistants such as Claude, ChatGPT, Grok, and Muse. It is independent: it is not affiliated with or endorsed by Transport for London. It uses TfL open data, and journey times and issues can be wrong or late. Planned routes stay in memory for up to 2 hours and are never written to disk or logs.
+`+site.Name+` is an MCP server and connector for London journey planning. It works with assistants that support MCP connectors, such as Claude, ChatGPT, Grok, and Muse. It is independent: it is not affiliated with or endorsed by Transport for London. It uses TfL open data, and journey times and issues can be wrong or late. Planned routes stay in memory for up to 2 hours and are never written to disk or logs.
 
 ## Pricing
 
