@@ -138,7 +138,7 @@ func (s *Server) serveLLMs(w http.ResponseWriter, _ *http.Request) {
 
 > `+summary+`
 
-`+site.Name+` is a connector (an MCP server) for assistants such as Claude, ChatGPT, Grok, and Muse. It is independent: it is not affiliated with or endorsed by Transport for London. It uses TfL open data, and journey times and issues can be wrong or late. Planned routes stay in memory for up to 2 hours and are never written to disk or logs.
+`+site.Name+` is an MCP server and connector for London journey planning. It works with assistants that support MCP connectors, such as Claude, ChatGPT, Grok, and Muse. It is independent: it is not affiliated with or endorsed by Transport for London. It uses TfL open data, and journey times and issues can be wrong or late. Planned routes stay in memory for up to 2 hours and are never written to disk or logs.
 
 ## Pricing
 
