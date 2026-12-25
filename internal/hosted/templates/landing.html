@@ -133,18 +133,21 @@
 </div>
 </section>
 
-<section class="section section--subtle" id="faq" aria-labelledby="faq-h">
+<div class="section section--subtle">
 <div class="container" style="max-width:calc(var(--container-narrow) + 2 * var(--gutter))">
-<h2 class="h2">{{$site.Name}} in brief</h2>
+<section id="brief" aria-labelledby="brief-h">
+<h2 class="h2" id="brief-h">{{$site.Name}} in brief</h2>
 <dl class="facts">
 <dt>What it is</dt><dd>An MCP server and connector for London journey planning</dd>
 <dt>Works with</dt><dd>Claude, ChatGPT, Grok, Muse, and other MCP clients</dd>
 <dt>Checks</dt><dd>Broken lifts, step-free access, diversions, closures, and crowding</dd>
-<dt>Data</dt><dd>Transport for London open data</dd>
+<dt>Data</dt><dd>Transport for London open data, plus National Rail data for train trips</dd>
 <dt>Price</dt><dd>Hosted {{$site.Monthly}} a month or {{$site.Yearly}} a year, or free to run yourself</dd>
 <dt>Source</dt><dd>Open source, Apache-2.0</dd>
 <dt>Affiliation</dt><dd>Independent, not affiliated with Transport for London</dd>
 </dl>
+</section>
+<section id="faq" aria-labelledby="faq-h">
 <h2 class="h2" id="faq-h" style="margin:var(--space-7) 0 var(--space-5)">Questions</h2>
 <div class="disclosures">
 <details><summary>Can Claude or ChatGPT plan a London journey?</summary><div class="answer"><p>Yes, once you add {{$site.Name}} as a custom connector. Your assistant then gets route options with the known problems on each one. <a href="#connect">See how to connect</a>.</p></div></details>
@@ -158,5 +161,6 @@
 <details><summary>Can I run it myself for free?</summary><div class="answer"><p>Yes. The server is open source under Apache-2.0, and you need your own TfL API key, which is free. Build it with Go, then run it on your own computer or server. The <a href="{{$site.SourceURL}}#self-host">self-hosting steps are on GitHub</a>.</p></div></details>
 <details><summary>How do I cancel?</summary><div class="answer"><p>Go to your <a href="/account">account page</a> and choose <b>Manage billing</b>. The plan carries on until the end of the period you've paid for.</p></div></details>
 </div>
+</section>
 </div>
-</section>{{end}}
+</div>{{end}}
